@@ -1,4 +1,4 @@
-import {PLAN_FILE,PLAN_METADATA,renderWorkPlanPdf,NEXT_PLAN_FILE,NEXT_PLAN_METADATA,renderNextPlanPdf,isNextPlanAvailable,NEXT_PLAN_AVAILABLE_LABEL,planRotation,isNextPlanPreview,getPlanState} from './plan-pdf.js?v=20261012-monday-release';
+import {PLAN_FILE,PLAN_METADATA,renderWorkPlanPdf,NEXT_PLAN_FILE,NEXT_PLAN_METADATA,renderNextPlanPdf,isNextPlanAvailable,NEXT_PLAN_AVAILABLE_LABEL,planRotation,isNextPlanPreview,getPlanState} from './plan-pdf.js?v=20261130-piano-dicembre';
 'use client';
 import {useEffect,useLayoutEffect,useState,useRef,createElement as rainElement} from 'react';
 import {Cloud,Sun,CloudSun,CloudRain,CloudLightning,Snowflake,Droplets} from 'lucide-react';
@@ -174,7 +174,7 @@ function renderTodayRain(hourly,now){
 
 function renderPlanSeason(month,year,now=new Date()){
  const day=now.toLocaleDateString('sv-SE',{timeZone:'Europe/Zurich'});
- const theme=month===12&&day<String(year)+'-12-11'&&new URLSearchParams(window.location.search).get('decorazioni')!=='natale'?'winter':['winter','winter','spring','spring','spring','summer','summer','summer','autumn','halloween','autumn','christmas'][month-1];
+ const theme=month===12&&day<String(year)+'-12-11'&&new URLSearchParams(window.location.search).get('decorazioni')!=='natale'?'december':['winter','winter','spring','spring','spring','summer','summer','summer','autumn','halloween','autumn','christmas'][month-1];
  return rainElement('img',{className:'plan-season-scene',src:'./season-decoration-'+theme+'.png?v=20261020',alt:'','aria-hidden':true,loading:'eager',decoding:'async'});
 }
 
