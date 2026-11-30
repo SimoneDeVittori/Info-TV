@@ -3,8 +3,8 @@
     "current": {
       "icon": 1,
       "iconV2": 1,
-      "temperature": 8.8,
-      "time": 1796044200000
+      "temperature": 8.7,
+      "time": 1796044800000
     },
     "forecast": [
       {
@@ -48,7 +48,7 @@
         "temperatureMin": 0
       }
     ],
-    "updatedAt": "2026-11-30T13:16:12.467411+00:00"
+    "updatedAt": "2026-11-30T13:29:30.424890+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,11 +1203,27 @@
       }
     ],
     "model": "202611301300",
-    "updatedAt": "2026-11-30T13:16:12.486772+00:00"
+    "updatedAt": "2026-11-30T13:29:30.534156+00:00"
   },
   "weekError": false,
   "news": {
     "items": [
+      {
+        "title": "Due opere contro il littering al Piano la Stampa e sul San Lucio",
+        "description": "Le installazioni sono le prime due delle quattro previste nel comprensorio del Consorzio Valle del Cassarate e golfo di Lugano",
+        "link": "https://www.tio.ch/ticino/attualita/1965960/due-opere-contro-il-littering-al-piano-la-stampa-e-sul-san-lucio",
+        "date": "Mon, 30 Nov 2026 14:24:53 +0100",
+        "category": "LUGANESE",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0he.jpg"
+      },
+      {
+        "title": "Per i nuovi 18enni di Airolo una visita al Centro Intervento Gottardo",
+        "description": "Il tradizionale incontro si è tenuto questo sabato 28 novembre, presenti le autorità e una rappresentanza del Corpo Pompieri Alta Leventina.",
+        "link": "https://www.tio.ch/ticino/attualita/1965957/intervento-corpo-pompieri-leventina-centro-airolo-gottardo",
+        "date": "Mon, 30 Nov 2026 14:18:50 +0100",
+        "category": "AIROLO",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0ha.jpg?v=1"
+      },
       {
         "title": "Alliance Française Locarno, eletto il nuovo Comitato direttivo",
         "description": "A presiederlo è Jacques Lauer",
@@ -1215,25 +1231,9 @@
         "date": "Mon, 30 Nov 2026 14:05:56 +0100",
         "category": "LOCARNO",
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0h7.jpg?v=1"
-      },
-      {
-        "title": "Contro le polveri sottili invernali: «Usate i mezzi, andate a piedi o in bici»",
-        "description": "Dall'uso del veicolo al riscaldamento (a nafta o legna). I consigli del Dipartimento del territorio (DT) del cantone su come limitare le emissioni e mantenere la nostra aria un poco più respirabile.",
-        "link": "https://www.tio.ch/ticino/attualita/1965953/aria-polveri-emissioni-cantone-legna",
-        "date": "Mon, 30 Nov 2026 13:58:31 +0100",
-        "category": "CANTONE",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0h1.jpg?v=1"
-      },
-      {
-        "title": "Coop di Piazza Grande, nuovo look e apertura anche la domenica",
-        "description": "Servizi rinnovati, sostenibilità e promozioni speciali segnano il ritorno del punto vendita storico.",
-        "link": "https://www.tio.ch/ticino/attualita/1965949/punto-piazza-vendita-coop-domenica",
-        "date": "Mon, 30 Nov 2026 13:09:15 +0100",
-        "category": "LOCARNO",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0gr.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-11-30T13:16:12.467411+00:00",
+    "updatedAt": "2026-11-30T13:29:30.424890+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -2130,7 +2130,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-30T13:16:12.467411+00:00",
+    "updatedAt": "2026-11-30T13:29:30.424890+00:00",
     "version": "20261130_1310"
   },
   "swissWeatherError": false,
@@ -2246,7 +2246,7 @@
       }
     ],
     "total": 31,
-    "updatedAt": "2026-11-30T13:16:12.467411+00:00",
+    "updatedAt": "2026-11-30T13:29:30.424890+00:00",
     "source": "Viasuisse"
   }
 }
