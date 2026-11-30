@@ -1482,3 +1482,8 @@ main>.screen{transition:none}
 @media (pointer:coarse) and (max-width:1024px),(pointer:coarse) and (max-height:600px){
  .dashboard.home-screen>header>.header-clock::before{width:1.2em;height:1.2em}
 }
+
+/* January reserves a narrow column for the month, year and winter decoration. */
+.plan.screen .january-plan .plan-month-title{left:4.6%}
+.plan.screen:not(.van-screen) .january-plan .plan-season-scene{left:.4%;width:10.4%;max-height:26%}
+.january-plan .plan-release-note{left:.4%;width:10.4%;height:auto;min-height:4.5%;box-sizing:border-box}
