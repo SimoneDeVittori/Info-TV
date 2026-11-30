@@ -1476,9 +1476,9 @@ main>.screen{transition:none}
 
 .dashboard.home-screen>header>.header-clock{display:inline-flex;align-items:center;gap:.14em}
 .dashboard.home-screen>header>.header-clock::before{
- content:"";flex:none;width:.65em;height:.65em;
+ content:"";flex:none;width:1.3em;height:1.3em;
  background:url('./home-pallina-rossa.png') center / contain no-repeat;
 }
 @media (pointer:coarse) and (max-width:1024px),(pointer:coarse) and (max-height:600px){
- .dashboard.home-screen>header>.header-clock::before{width:.5em;height:.5em}
+ .dashboard.home-screen>header>.header-clock::before{width:1.2em;height:1.2em}
 }
