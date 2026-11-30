@@ -138,7 +138,10 @@ function renderElfScene(cottage) {
  // The mittens meet the branches while the boots rest on the ladder.
  const footX = cottage ? 41 : 77;
  const railX = y => footX - (97-y)*.25;
- const rows = cottage ? [[3,62],[7,44],[6,25]] : [[12,64],[17,44],[25,26]];
+ // Left edge, right edge, height and bulb count, following each tree's silhouette.
+ const rows = cottage
+  ? [[5,20,57,9],[4,22,51,10],[5,24,46,9],[5,27,40,10],[6,30,34,11],[8,34,28,9],[10,33,22,7],[16,30,15,6],[19,27,8,4]]
+  : [[5,77,68,16],[7,78,61,15],[10,73,54,14],[12,70,47,13],[16,66,41,12],[19,62,35,11],[23,57,28,9],[27,53,21,7],[30,46,15,6]];
  const stops = {'--ladder-foot':(footX-10)+'%, 74%'};
  const rungs = [];
  for(let y=45;y<97;y+=6.5){
@@ -146,21 +149,33 @@ function renderElfScene(cottage) {
  }
  const ladder=h('g',{className:'elf-ladder',fill:'none',stroke:'#996e45',strokeWidth:1.1,strokeLinecap:'round'},
   ...[-3.5,3.5].map(dx=>h('line',{key:dx,x1:railX(40)+dx,y1:40,x2:footX+dx,y2:97})),...rungs);
- const strands = [], litBulbs = [];
- rows.forEach(([end,y],row)=>{
-  const feet = y+18.5, start=railX(feet)-9;
-  const span=end-start, middle=(start+end)/2;
-  const begins=[4.68,7.2,9.72][row];
-  stops['--branch-'+row]=(start-1)+'%, '+(y-4.5)+'%';
-  const bulbs = [];
-  for (let i=0; i<5; i++) {
-   const t=(i+0.5)/5, cx=start+span*t, cy=y+8*t*(1-t)+1;
-   bulbs.push(h('circle',{key:i,cx,cy,r:.95,fill:'#64564b',className:'elf-unlit-bulb',style:{animationDelay:(begins+1.25*t)+'s'}}));
-   const color=['#ffce68','#ff8e79','#fff0a0','#9ee2be','#ffc26a'][(row+i)%5];
-   litBulbs.push(h('g',{key:row+'-'+i},h('circle',{cx,cy,r:2.15,fill:color,opacity:.35}),h('circle',{cx,cy,r:1.15,fill:color}),h('circle',{cx,cy,r:.48,fill:'#fff8d8'})));
-  }
-  strands.push(h('g',{key:row},h('path',{d:'M'+start+' '+y+' Q'+middle+' '+(y+4)+' '+end+' '+y,fill:'none',stroke:'#385345',strokeWidth:.5,pathLength:1,className:'elf-light-wire',style:{animationDelay:begins+'s'}}),...bulbs));
+ const attachmentHeights=cottage?[62,44,25]:[64,44,26];
+ attachmentHeights.forEach((y,stop)=>{
+  stops['--branch-'+stop]=(railX(y+18.5)-10)+'%, '+(y-4.5)+'%';
  });
+ const colors=['#ffcf70','#ff917d','#fff0ab','#b3edc9','#ffc47e'];
+ const byColor=colors.map(()=>'');
+ const strands=rows.map(([left,right,y,count],row)=>{
+  const stop=Math.floor(row/3), begins=[4.68,7.2,9.72][stop]+(row%3)*.28;
+  const tilt=row%2===0?1.6:-1.2, sag=1.9;
+  const wire='M'+right+' '+y+' Q'+(left+right)/2+' '+(y+tilt/2+sag*2)+' '+left+' '+(y+tilt);
+  let sockets='';
+  for(let i=0;i<count;i++){
+   const t=(i+.5)/count;
+   const x=right+(left-right)*t, bulbY=y+tilt*t+4*sag*t*(1-t)+.32;
+   const dot='M'+x.toFixed(2)+' '+bulbY.toFixed(2)+'h.02';
+   sockets+=dot;
+   byColor[(i+2*row)%colors.length]+=dot;
+  }
+  return h('g',{key:row,fill:'none',strokeLinecap:'round'},
+   h('path',{d:wire,stroke:'#385345',strokeWidth:.35,pathLength:1,className:'elf-light-wire',style:{animationDelay:begins+'s',animationDuration:'.66s'}}),
+   h('path',{d:sockets,stroke:'#756855',strokeWidth:.83,className:'elf-unlit-bulb',style:{animationDelay:(begins+.52)+'s'}}));
+ });
+ // Batch all bulbs of a color into one path per layer. Only their parent fades in.
+ const litBulbs=colors.map((color,i)=>h('g',{key:color,fill:'none',strokeLinecap:'round'},
+  h('path',{d:byColor[i],stroke:color,strokeWidth:cottage?2.15:2.8,opacity:.38}),
+  h('path',{d:byColor[i],stroke:color,strokeWidth:cottage?1.05:1.55}),
+  h('path',{d:byColor[i],stroke:'#fff7da',strokeWidth:cottage ? .42 : .6})));
  function leg(side) {
   return h('span',{className:'elf-leg '+side},
    h('span',{className:'elf-knee'},
