@@ -135,18 +135,23 @@ function Dg(a){let e=k.createElement,t=l=>e("span",{className:"travel-van-wheel 
 }
 function renderElfScene(cottage) {
  const h = k.createElement;
- // Each strand starts where the elf reaches the branch (bottom to top).
- const branches = cottage
-  ? [[21, 3, 62], [6, 28, 44], [38, 13, 25]]
-  : [[74, 12, 64], [17, 63, 44], [55, 25, 26]];
- const stops = {};
+ // The mittens meet the branches while the boots rest on the ladder.
+ const footX = cottage ? 41 : 77;
+ const railX = y => footX - (97-y)*.25;
+ const rows = cottage ? [[3,62],[7,44],[6,25]] : [[12,64],[17,44],[25,26]];
+ const stops = {'--ladder-foot':(footX-10)+'%, 74%'};
+ const rungs = [];
+ for(let y=45;y<97;y+=6.5){
+  rungs.push(h('line',{key:y,x1:railX(y)-3.5,x2:railX(y)+3.5,y1:y,y2:y}));
+ }
+ const ladder=h('g',{className:'elf-ladder',fill:'none',stroke:'#996e45',strokeWidth:1.1,strokeLinecap:'round'},
+  ...[-3.5,3.5].map(dx=>h('line',{key:dx,x1:railX(40)+dx,y1:40,x2:footX+dx,y2:97})),...rungs);
  const strands = [], litBulbs = [];
- branches.forEach(([start, end, y], row) => {
-  const span = end - start, middle = (start + end) / 2;
-  const begins = [2.75, 4.75, 6.75][row];
-  // Align the raised mitten with each end of the strand.
-  stops['--from-'+row] = (start-1)+'%, '+(y-4.5)+'%';
-  stops['--to-'+row] = (end-1)+'%, '+(y-4.5)+'%';
+ rows.forEach(([end,y],row)=>{
+  const feet = y+18.5, start=railX(feet)-9;
+  const span=end-start, middle=(start+end)/2;
+  const begins=[4.68,7.2,9.72][row];
+  stops['--branch-'+row]=(start-1)+'%, '+(y-4.5)+'%';
   const bulbs = [];
   for (let i=0; i<5; i++) {
    const t=(i+0.5)/5, cx=start+span*t, cy=y+8*t*(1-t)+1;
@@ -156,9 +161,17 @@ function renderElfScene(cottage) {
   }
   strands.push(h('g',{key:row},h('path',{d:'M'+start+' '+y+' Q'+middle+' '+(y+4)+' '+end+' '+y,fill:'none',stroke:'#385345',strokeWidth:.5,pathLength:1,className:'elf-light-wire',style:{animationDelay:begins+'s'}}),...bulbs));
  });
+ function leg(side) {
+  return h('span',{className:'elf-leg '+side},
+   h('span',{className:'elf-knee'},
+    h('span',{className:'elf-piece elf-shin'}),
+    h('span',{className:'elf-ankle'},h('span',{className:'elf-piece elf-boot'}))),
+   h('span',{className:'elf-piece elf-thigh'}));
+ }
  return h('span',{className:'elf-scene',style:stops},
-  h('svg',{className:'elf-garlands',viewBox:'0 0 100 100',preserveAspectRatio:'none',focusable:'false'},...strands,h('g',{className:'elf-lights-on'},...litBulbs)),
-  h('span',{className:'elf-journey'},h('span',{className:'elf-facing'},h('img',{className:'plan-elf',src:'./plan-decoration-elf.png',alt:'',decoding:'async'}))));
+  h('svg',{className:'elf-garlands',viewBox:'0 0 100 100',preserveAspectRatio:'none',focusable:'false'},ladder,...strands,h('g',{className:'elf-lights-on'},...litBulbs)),
+  h('span',{className:'elf-journey'},h('span',{className:'elf-facing'},
+   h('span',{className:'elf-rig'},leg('elf-far'),leg('elf-near'),h('span',{className:'elf-piece elf-coat'})))));
 }
 function Rg({children}){
  const ref=k.useRef(null);
