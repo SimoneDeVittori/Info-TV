@@ -4,7 +4,7 @@
       "icon": 1,
       "iconV2": 1,
       "temperature": 8.8,
-      "time": 1796043600000
+      "time": 1796044200000
     },
     "forecast": [
       {
@@ -48,7 +48,7 @@
         "temperatureMin": 0
       }
     ],
-    "updatedAt": "2026-11-30T13:09:03.631339+00:00"
+    "updatedAt": "2026-11-30T13:16:12.467411+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,11 +1203,19 @@
       }
     ],
     "model": "202611301300",
-    "updatedAt": "2026-11-30T13:09:03.695580+00:00"
+    "updatedAt": "2026-11-30T13:16:12.486772+00:00"
   },
   "weekError": false,
   "news": {
     "items": [
+      {
+        "title": "Alliance Française Locarno, eletto il nuovo Comitato direttivo",
+        "description": "A presiederlo è Jacques Lauer",
+        "link": "https://www.tio.ch/ticino/attualita/1965956/alliance-locarno-francaise-nuovo-comitato",
+        "date": "Mon, 30 Nov 2026 14:05:56 +0100",
+        "category": "LOCARNO",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0h7.jpg?v=1"
+      },
       {
         "title": "Contro le polveri sottili invernali: «Usate i mezzi, andate a piedi o in bici»",
         "description": "Dall'uso del veicolo al riscaldamento (a nafta o legna). I consigli del Dipartimento del territorio (DT) del cantone su come limitare le emissioni e mantenere la nostra aria un poco più respirabile.",
@@ -1223,17 +1231,9 @@
         "date": "Mon, 30 Nov 2026 13:09:15 +0100",
         "category": "LOCARNO",
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0gr.jpg?v=1"
-      },
-      {
-        "title": "Semafori sul Piano di Magadino, Quadri chiede di fare marcia indietro",
-        "description": "L'installazione dei semafori sul Piano di Magadino solleva critiche e richieste di un bilancio da parte delle autorità federali.",
-        "link": "https://www.tio.ch/ticino/attualita/1965944/semafori-sul-piano-di-magadino-quadri-chiede-di-fare-marcia-indietro",
-        "date": "Mon, 30 Nov 2026 12:53:27 +0100",
-        "category": "CADENAZZO",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0gp.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-11-30T13:09:03.631339+00:00",
+    "updatedAt": "2026-11-30T13:16:12.467411+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -1252,7 +1252,7 @@
         "coord_y": "1152444",
         "location_id": "100300",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1341,7 +1341,7 @@
         "coord_y": "1118423",
         "location_id": "120100",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1430,7 +1430,7 @@
         "coord_y": "1119910",
         "location_id": "195000",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1519,7 +1519,7 @@
         "coord_y": "1202399",
         "location_id": "300400",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1608,7 +1608,7 @@
         "coord_y": "1267348",
         "location_id": "400100",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1697,16 +1697,16 @@
         "coord_y": "1211120",
         "location_id": "600300",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
             "date_iso": "2026-11-30",
-            "weather_description": "symbol_id_3",
+            "weather_description": "symbol_id_2",
             "temp_high": 8,
             "weekday": "Heute",
             "temp_low": 3,
-            "weather_symbol_id": 3
+            "weather_symbol_id": 2
           },
           {
             "date": "1 dicembre 2026",
@@ -1786,7 +1786,7 @@
         "coord_y": "1096327",
         "location_id": "690000",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1875,7 +1875,7 @@
         "coord_y": "1191534",
         "location_id": "700000",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1964,13 +1964,13 @@
         "coord_y": "1247414",
         "location_id": "800100",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
             "date_iso": "2026-11-30",
             "weather_description": "symbol_id_3",
-            "temp_high": 6,
+            "temp_high": 7,
             "weekday": "Heute",
             "temp_low": 3,
             "weather_symbol_id": 3
@@ -2053,7 +2053,7 @@
         "coord_y": "1254370",
         "location_id": "900000",
         "location_type": "city",
-        "timestamp": 1796042408,
+        "timestamp": 1796044208,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -2130,8 +2130,8 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-30T13:09:03.631339+00:00",
-    "version": "20261130_1240"
+    "updatedAt": "2026-11-30T13:16:12.467411+00:00",
+    "version": "20261130_1310"
   },
   "swissWeatherError": false,
   "traffic": {
@@ -2144,15 +2144,6 @@
         "category": 21,
         "changedAt": "2026-11-30T14:01:52+01:00",
         "priority": 4
-      },
-      {
-        "id": "Viasuisser_FAVM/671367_TIC-Viasuisse/1",
-        "text": "A2 - S. Gottardo direzione Chiasso tra  Lugano Nord e galleria Tunnel Collina d'Oro colonna, veicolo in avaria, corsia di destra bloccata",
-        "location": "A2 - S. Gottardo direzione Chiasso",
-        "road": "A2",
-        "category": 12,
-        "changedAt": "2026-11-30T13:59:42+01:00",
-        "priority": 0
       },
       {
         "id": "Viasuisser_Viasuisse/2523590_TIC-Viasuisse/1",
@@ -2243,10 +2234,19 @@
         "category": 21,
         "changedAt": "2026-10-31T14:33:03+01:00",
         "priority": 4
+      },
+      {
+        "id": "Viasuisser_FAVM/620496_TIC-Viasuisse/1",
+        "text": "2 - Göschenen - Airolo tra Göschenen e Airolo in entrambe le direzioni problemi di traffico, lavori stradali durante il giorno per 0.1 km, limite temporaneo di larghezza di 3.50 m, fino a 18.12.2026, lun - ven tra 07:00 e 17:00 - ID112048",
+        "location": "2 - Göschenen - Airolo",
+        "road": "2",
+        "category": 31,
+        "changedAt": "2026-10-07T07:31:34+02:00",
+        "priority": 5
       }
     ],
-    "total": 32,
-    "updatedAt": "2026-11-30T13:09:03.631339+00:00",
+    "total": 31,
+    "updatedAt": "2026-11-30T13:16:12.467411+00:00",
     "source": "Viasuisse"
   }
 }
