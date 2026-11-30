@@ -178,7 +178,7 @@ function renderPlanSeason(month,year,now=new Date()){
  const cottage = theme === 'december';
  const festive = cottage || theme === 'christmas';
  const image = rainElement('img', {className: festive ? 'cottage-image' : 'plan-season-scene',
-  src: './season-decoration-'+theme+'.png?v=20261020', alt: '', 'aria-hidden': true, loading: 'eager', decoding: 'async'});
+  src: './season-decoration-'+theme+'.png?v='+(cottage?'20261130-natale-neve':'20261020'), alt: '', 'aria-hidden': true, loading: 'eager', decoding: 'async'});
  if (!festive) return image;
  return rainElement('span', {className:'plan-season-scene festive-plan'+(cottage?' plan-cottage':''), 'aria-hidden':true},
   image, cottage && rainElement('span', {className:'cottage-window-light'}), renderElfScene(cottage));
@@ -223,9 +223,10 @@ function renderElfScene(cottage:boolean) {
  });
  // Batch all bulbs of a color into one path per layer. Only their parent fades in.
  const litBulbs=colors.map((color,i)=>h('g',{key:color,fill:'none',strokeLinecap:'round'},
-  h('path',{d:byColor[i],stroke:color,strokeWidth:cottage?2.15:2.8,opacity:.38}),
-  h('path',{d:byColor[i],stroke:color,strokeWidth:cottage?1.05:1.55}),
-  h('path',{d:byColor[i],stroke:'#fff7da',strokeWidth:cottage ? .42 : .6})));
+  h('path',{d:byColor[i],stroke:color,strokeWidth:cottage?4.3:5.2,opacity:.22}),
+  h('path',{d:byColor[i],stroke:color,strokeWidth:cottage?2.5:3.3,opacity:.63}),
+  h('path',{d:byColor[i],stroke:color,strokeWidth:cottage?1.45:1.95}),
+  h('path',{d:byColor[i],stroke:'#fffef2',strokeWidth:cottage ? .76 : 1})));
  function leg(side:string) {
   return h('span',{className:'elf-leg '+side},
    h('span',{className:'elf-knee'},
@@ -303,7 +304,7 @@ function renderWorkPlan(now,nextMonth=false){
  const period=String(meta.year)+'-'+String(meta.month).padStart(2,'0');
  const current=day.slice(0,7)===period?Number(day.slice(-2)):0;
  const h=rainElement;
- return h('div',{className:'work-plan',role:'img','aria-label':'Piano dei turni '+meta.title+(nextMonth?'':'. Aggiornato al '+meta.updated)+(current?'. Giorno '+current+' evidenziato':'')},
+ return h('div',{className:meta.month===12?'work-plan december-plan':'work-plan',role:'img','aria-label':'Piano dei turni '+meta.title+(nextMonth?'':'. Aggiornato al '+meta.updated)+(current?'. Giorno '+current+' evidenziato':'')},
  h(WorkPlanStage,null,
  nextMonth?null:renderPlanReleaseNote(state),
  h('div',{className:'plan-pdf-surface','data-status':'loading'},

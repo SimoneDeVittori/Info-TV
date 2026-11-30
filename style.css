@@ -1460,3 +1460,12 @@ main>.screen{transition:none}
  87.5%{transform:rotate(calc(var(--rest) - 4deg))}
  100%{transform:rotate(var(--rest))}
 }
+
+/* The snow runs behind the schedule, across the full width of the December page. */
+.december-plan .work-plan-stage::before{
+ content:"";position:absolute;left:0;right:0;bottom:0;height:2.6%;pointer-events:none;
+ background:#e7edf5 url('./season-decoration-december.png?v=20261130-natale-neve') repeat-x left bottom / 16% auto;
+ -webkit-mask-image:linear-gradient(transparent,#000 36%);mask-image:linear-gradient(transparent,#000 36%);
+}
+.plan.screen:not(.van-screen) .plan-cottage{left:0;bottom:0;width:15.73%}
+.plan-cottage .cottage-image{object-fit:fill}
