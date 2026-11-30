@@ -4,7 +4,7 @@
       "icon": 1,
       "iconV2": 1,
       "temperature": 8.9,
-      "time": 1796046600000
+      "time": 1796047200000
     },
     "forecast": [
       {
@@ -48,7 +48,7 @@
         "temperatureMin": 0
       }
     ],
-    "updatedAt": "2026-11-30T14:01:04.212803+00:00"
+    "updatedAt": "2026-11-30T14:10:26.710173+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,7 +1203,7 @@
       }
     ],
     "model": "202611301300",
-    "updatedAt": "2026-11-30T14:01:04.304802+00:00"
+    "updatedAt": "2026-11-30T14:10:26.849836+00:00"
   },
   "weekError": false,
   "news": {
@@ -1233,7 +1233,7 @@
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0hk.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-11-30T14:01:04.212803+00:00",
+    "updatedAt": "2026-11-30T14:10:26.710173+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -1252,16 +1252,16 @@
         "coord_y": "1152444",
         "location_id": "100300",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
             "date_iso": "2026-11-30",
-            "weather_description": "symbol_id_2",
+            "weather_description": "symbol_id_1",
             "temp_high": 8,
             "weekday": "Heute",
             "temp_low": 4,
-            "weather_symbol_id": 2
+            "weather_symbol_id": 1
           },
           {
             "date": "1 dicembre 2026",
@@ -1341,7 +1341,7 @@
         "coord_y": "1118423",
         "location_id": "120100",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1430,7 +1430,7 @@
         "coord_y": "1119910",
         "location_id": "195000",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1519,7 +1519,7 @@
         "coord_y": "1202399",
         "location_id": "300400",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1608,7 +1608,7 @@
         "coord_y": "1267348",
         "location_id": "400100",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1697,7 +1697,7 @@
         "coord_y": "1211120",
         "location_id": "600300",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1786,7 +1786,7 @@
         "coord_y": "1096327",
         "location_id": "690000",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1875,7 +1875,7 @@
         "coord_y": "1191534",
         "location_id": "700000",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -1964,13 +1964,13 @@
         "coord_y": "1247414",
         "location_id": "800100",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
             "date_iso": "2026-11-30",
             "weather_description": "symbol_id_3",
-            "temp_high": 7,
+            "temp_high": 8,
             "weekday": "Heute",
             "temp_low": 3,
             "weather_symbol_id": 3
@@ -2053,7 +2053,7 @@
         "coord_y": "1254370",
         "location_id": "900000",
         "location_type": "city",
-        "timestamp": 1796046008,
+        "timestamp": 1796047808,
         "forecasts": [
           {
             "date": "30 novembre 2026",
@@ -2061,7 +2061,7 @@
             "weather_description": "symbol_id_4",
             "temp_high": 4,
             "weekday": "Heute",
-            "temp_low": 0,
+            "temp_low": 1,
             "weather_symbol_id": 4
           },
           {
@@ -2130,8 +2130,8 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-30T14:01:04.212803+00:00",
-    "version": "20261130_1340"
+    "updatedAt": "2026-11-30T14:10:26.710173+00:00",
+    "version": "20261130_1410"
   },
   "swissWeatherError": false,
   "traffic": {
@@ -2246,7 +2246,7 @@
       }
     ],
     "total": 33,
-    "updatedAt": "2026-11-30T14:01:04.212803+00:00",
+    "updatedAt": "2026-11-30T14:10:26.710173+00:00",
     "source": "Viasuisse"
   }
 }
