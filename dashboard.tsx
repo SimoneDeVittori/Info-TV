@@ -1,6 +1,6 @@
-import {ADVENT_SCREEN,scheduledAdvent} from './advent-calendar.js';
-import './advent-player.js';
-import {PLAN_FILE,PLAN_METADATA,renderWorkPlanPdf,NEXT_PLAN_FILE,NEXT_PLAN_METADATA,renderNextPlanPdf,isNextPlanAvailable,NEXT_PLAN_AVAILABLE_LABEL,planRotation,planTableLayout,isCurrentPlanPreview,isNextPlanPreview,getPlanState} from './plan-pdf.js?v=20261130-avvento-1';
+import {ADVENT_SCREEN,scheduledAdvent} from './advent-calendar.js?v=20261130-avvento-cartoline';
+import './advent-player.js?v=20261130-avvento-cartoline';
+import {PLAN_FILE,PLAN_METADATA,renderWorkPlanPdf,NEXT_PLAN_FILE,NEXT_PLAN_METADATA,renderNextPlanPdf,isNextPlanAvailable,NEXT_PLAN_AVAILABLE_LABEL,planRotation,planTableLayout,isCurrentPlanPreview,isNextPlanPreview,getPlanState} from './plan-pdf.js?v=20261130-avvento-cartoline';
 'use client';
 import {useEffect,useLayoutEffect,useState,useRef,createElement as rainElement} from 'react';
 import {Cloud,Sun,CloudSun,CloudRain,CloudLightning,Snowflake,Droplets} from 'lucide-react';

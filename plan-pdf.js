@@ -1,4 +1,4 @@
-import {ADVENT_SCREEN,scheduledAdvent} from './advent-calendar.js';
+import {ADVENT_SCREEN,scheduledAdvent} from './advent-calendar.js?v=20261130-avvento-cartoline';
 // Update these two values when a new plan is uploaded. The title follows its filename.
 export const PLAN_FILE = {name:'Piano Dicembre.pdf',url:'./Piano-Dicembre.pdf',uploadedAt:'2026-11-30T14:43:27+01:00',promoteEarly:true};
 export const NEXT_PLAN_FILE = {name:'Piano Gennaio 2027.pdf',url:'./Piano-Gennaio.pdf',uploadedAt:'2026-11-30T15:31:36+01:00'};
