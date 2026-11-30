@@ -30,7 +30,7 @@ export function isCurrentPlanPreview(){
 }
 export function planTableLayout(month){
  const january=month===1;
- const left=january?190:263,top=january?3:6,height=january?935:922;
+ const left=january?190:263,top=january?16:6,height=january?904:922;
  return {left,top,height,width:1663-left};
 }
 export function getPlanState(now=new Date()){
