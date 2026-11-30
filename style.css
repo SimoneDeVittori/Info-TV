@@ -1473,3 +1473,12 @@ main>.screen{transition:none}
  main:has(>.home-screen.active)>.phone-navigation .phone-plan-buttons button:not(:disabled){background:#94253c}
  main:has(>.home-screen.active)>.phone-pull-refresh{color:#94253c}
 }
+
+.dashboard.home-screen>header>.header-clock{display:inline-flex;align-items:center;gap:.14em}
+.dashboard.home-screen>header>.header-clock::before{
+ content:"";flex:none;width:.65em;height:.65em;
+ background:url('./home-pallina-rossa.png') center / contain no-repeat;
+}
+@media (pointer:coarse) and (max-width:1024px),(pointer:coarse) and (max-height:600px){
+ .dashboard.home-screen>header>.header-clock::before{width:.5em;height:.5em}
+}
