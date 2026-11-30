@@ -1,24 +1,24 @@
 // Advent 2026. Each score is its own phrase: scale degrees, with 0 for a rest.
 export const ADVENT_SCREEN = -24;
 export const windows = [
- [1,"Una stella di troppo","Un elfo è rimasto incastrato nella grande stella dell’albero. Spuntano solo faccia, mani e scarponi.",74,166,'1358087653501','1451'],
- [2,"Consegna fuori binario","Un elfo guida un trenino troppo piccolo, con le ginocchia sotto il mento e i regali sul vagone.",67,196,'1155153654321','1541'],
- [3,"Chi ha spento la candela?","Un soffio troppo forte ha coperto di zucchero a velo la faccia di una renna.",72,126,'135706543201','1641'],
- [4,"La coda con il fiocco","Una volpe cerca il suo regalo e scopre che l’elfo ha infiocchettato la sua coda.",69,190,'5313520614641','1461'],
- [7,"Pattini al contrario","Un pinguino seduto sul ghiaccio guarda stupito i pattini indossati sulle ali.",74,185,'3458532054321','2451'],
- [8,"Posta per il postino","Un elfo postino sbuca da una busta gigante già pronta per la spedizione.",70,155,'135683056531','1645'],
- [9,"Sotto la campana","Un elfo porta una campana in testa e cerca di capire da dove arrivi il suono.",72,180,'5853531465421','1514'],
- [10,"Una renna tutta illuminata","Una renna avvolta nelle lucine guarda l’elfo che ha finalmente trovato la spina.",65,138,'135606853201','1461'],
- [11,"La pallina indiscreta","Una renna vede il proprio naso gigantesco riflesso in una pallina rossa.",69,168,'853565034321','1561'],
- [14,"Il naso in prestito","Un coniglio mangia la punta della carota mentre il pupazzo di neve cerca di guardarsi il naso.",67,175,'1133558065421','1451'],
- [15,"La slitta in retromarcia","Una renna si è seduta sulla slitta e guarda Babbo Natale che la tira a fatica.",74,192,'5358653124541','1541'],
- [16,"Fuga dalla glassa","Un omino di pan di zenzero ha decorato il pasticcere con baffi di glassa.",72,184,'132435608531','1465'],
- [17,"La neve dalla parte sbagliata","Dentro la sfera è sereno. Fuori, un elfo siede sotto un mucchio di neve.",71,142,'853206435201','1641'],
- [18,"Il cavaliere distratto","Un elfo seduto al contrario sul cavallino tiene le redini dalla parte della coda.",65,174,'153563153421','1514'],
- [21,"L’albero con gli stivali","Da sotto l’abete addobbato spuntano gli scarponi dell’elfo e due occhi imbarazzati.",70,153,'123568075431','1451'],
- [22,"Un bagno di cioccolata","Un omino di pan di zenzero si rilassa nella cioccolata usando un marshmallow come salvagente.",67,148,'315305686531','1641'],
- [23,"Il regalo si è incartato","L’elfo ha impacchettato se stesso, lasciando il regalo ancora sul tavolo.",72,172,'113583056781','1541'],
- [24,"Parcheggio sul camino","La renna osserva gli stivali di Babbo Natale che spuntano da un camino troppo stretto.",74,181,'8531356817541','1451']
+ [1,"Una stella di troppo","Un collega sbuca da una stella dorata troppo grande per il piccolo abete.",74,166,'1358087653501','1451'],
+ [2,"Consegna fuori binario","Un collega guida un trenino carico di regali con le ginocchia sotto il mento.",67,196,'1155153654321','1541'],
+ [3,"Chi ha spento la candela?","Il collega soffia sulla candela e solleva una nuvola di farina davanti alla renna.",72,126,'135706543201','1641'],
+ [4,"La coda con il fiocco","Un collega scopre di aver annodato il fiocco alla coda della volpe.",69,190,'5313520614641','1461'],
+ [7,"Pattini al contrario","Sul lago ghiacciato un collega guarda il pinguino che porta i pattini sulle ali.",74,185,'3458532054321','2451'],
+ [8,"Posta per il postino","Un collega spunta da una busta gigante mentre il pettirosso porta un francobollo.",70,155,'135683056531','1645'],
+ [9,"Sotto la campana","Il collega solleva una campana per vedere chi gli ha suonato in testa.",72,180,'5853531465421','1514'],
+ [10,"Una renna tutta illuminata","Le lucine del collega si accendono tutte sulla renna accanto all’abete spoglio.",65,138,'135606853201','1461'],
+ [11,"La pallina indiscreta","Un collega con gli occhiali scopre il proprio naso ingigantito in una pallina rossa.",69,168,'853565034321','1561'],
+ [14,"Il naso in prestito","Un coniglio tira la carota mentre il collega sistema il naso del pupazzo di neve.",67,175,'1133558065421','1451'],
+ [15,"La slitta in retromarcia","Il collega con gli occhiali traina la slitta su cui la renna viaggia come una regina.",74,192,'5358653124541','1541'],
+ [16,"Fuga dalla glassa","Il collega si ritrova con baffi di glassa accanto al pasticcere di pan di zenzero.",72,184,'132435608531','1465'],
+ [17,"La neve dalla parte sbagliata","Il collega scuote la sfera di vetro e si ritrova la neve in testa.",71,142,'853206435201','1641'],
+ [18,"Il cavaliere distratto","Nella bottega dei giocattoli un collega offre una carota alla coda del cavallino a dondolo.",65,174,'153563153421','1514'],
+ [21,"L’albero con gli stivali","Un collega sbuca dall’abete addobbato, con la stella in mano e gli scarponi nella neve.",70,153,'123568075431','1451'],
+ [22,"Un bagno di cioccolata","Il collega guarda l’omino di pan di zenzero a mollo nella sua cioccolata.",67,148,'315305686531','1641'],
+ [23,"Il regalo si è incartato","Il collega si è impacchettato con carta e fiocco mentre il regalo è ancora sul tavolo.",72,172,'113583056781','1541'],
+ [24,"Parcheggio sul camino","La renna osserva il collega vestito da Babbo Natale, rimasto incastrato nel camino.",74,181,'8531356817541','1451']
 ].map(([day,title,alt,tonic,tempo,melody,bass])=>({day,title,alt,tonic,tempo,melody,bass}));
 
 export const previewURL = day => '?anteprima=avvento'+(day?'-'+String(day).padStart(2,'0'):'');
