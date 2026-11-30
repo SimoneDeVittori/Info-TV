@@ -48,7 +48,7 @@
         "temperatureMin": 0
       }
     ],
-    "updatedAt": "2026-11-30T13:54:02.582728+00:00"
+    "updatedAt": "2026-11-30T14:01:04.212803+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,11 +1203,27 @@
       }
     ],
     "model": "202611301300",
-    "updatedAt": "2026-11-30T13:54:02.666607+00:00"
+    "updatedAt": "2026-11-30T14:01:04.304802+00:00"
   },
   "weekError": false,
   "news": {
     "items": [
+      {
+        "title": "«I pensieri sono stati due: Come posso raggiungerli velocemente e da dove»",
+        "description": "Si è aperto lunedì il processo per la tragedia di Ghirone. Il 32enne è prevenuto colpevole di omicidio colposo e abbandono per la morte di due giovani escursionisti",
+        "link": "https://www.tio.ch/ticino/cronaca/1965938/i-pensieri-sono-stati-due-come-posso-raggiungerli-velocemente-e-da-dove",
+        "date": "Mon, 30 Nov 2026 14:57:12 +0100",
+        "category": "CANTONE",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0gu.jpg?v=1"
+      },
+      {
+        "title": "Sintetica passa al gruppo indiano Zydus",
+        "description": "La conclusione dell'operazione è prevista per i primi mesi del 2027, subordinatamente all'adempimento delle condizioni previste dall'accordo di vendita.",
+        "link": "https://www.tio.ch/ticino/attualita/1965975/gruppo-zydus-indiano-sa-propria",
+        "date": "Mon, 30 Nov 2026 14:55:54 +0100",
+        "category": "MENDRISIO",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0hr.jpg?v=1"
+      },
       {
         "title": "Una manifestazione per il Nagorno-Karabakh nei giorni dell'OSCE",
         "description": "Si terrà la mattina di giovedì 3 dicembre e sarà organizzata dal Consiglio delle associazioni armene e filoarmene della Svizzera (CAAS), dalla Società Svizzera-Armenia (GSA) e da Christian Solidarity International (CSI).",
@@ -1215,25 +1231,9 @@
         "date": "Mon, 30 Nov 2026 14:40:57 +0100",
         "category": "LUGANO",
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0hk.jpg?v=1"
-      },
-      {
-        "title": "Due opere contro il littering al Piano la Stampa e sul San Lucio",
-        "description": "Le installazioni sono le prime due delle quattro previste nel comprensorio del Consorzio Valle del Cassarate e golfo di Lugano",
-        "link": "https://www.tio.ch/ticino/attualita/1965960/due-opere-contro-il-littering-al-piano-la-stampa-e-sul-san-lucio",
-        "date": "Mon, 30 Nov 2026 14:24:53 +0100",
-        "category": "LUGANESE",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0he.jpg?v=1"
-      },
-      {
-        "title": "Per i nuovi 18enni di Airolo una visita al Centro Intervento Gottardo",
-        "description": "Il tradizionale incontro si è tenuto questo sabato 28 novembre, presenti le autorità e una rappresentanza del Corpo Pompieri Alta Leventina.",
-        "link": "https://www.tio.ch/ticino/attualita/1965957/intervento-corpo-pompieri-leventina-centro-airolo-gottardo",
-        "date": "Mon, 30 Nov 2026 14:18:50 +0100",
-        "category": "AIROLO",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc3/1p0ha.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-11-30T13:54:02.582728+00:00",
+    "updatedAt": "2026-11-30T14:01:04.212803+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -2130,7 +2130,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-11-30T13:54:02.582728+00:00",
+    "updatedAt": "2026-11-30T14:01:04.212803+00:00",
     "version": "20261130_1340"
   },
   "swissWeatherError": false,
@@ -2246,7 +2246,7 @@
       }
     ],
     "total": 33,
-    "updatedAt": "2026-11-30T13:54:02.582728+00:00",
+    "updatedAt": "2026-11-30T14:01:04.212803+00:00",
     "source": "Viasuisse"
   }
 }
