@@ -1,3 +1,5 @@
+import {adventPreview} from './advent-calendar.js';
+import './advent-audio.js';
 // Client-side entry gate for a static GitHub Pages site.
 // This does not protect public repository files or direct asset URLs.
 const USERNAME="logistica";
@@ -5,7 +7,7 @@ const SALT="025df18a3a043c6a837fe011f848f3f6";
 const VERIFIER="7b60320243f44f4b2568105187204841ee01445f76534939f0f89156a45d154d";
 const ITERATIONS=120000;
 const ACCESS_KEY="unilabs-manno-tv-access-v1";
-const APP_SOURCE="./app.js?v=20261130-gennaio-2027-margine";
+const APP_SOURCE="./app.js?v=20261130-avvento-1";
 const bytesFromHex=value=>Uint8Array.from(value.match(/../g),pair=>parseInt(pair,16));
 
 export async function verifyCredentials(username,password){
@@ -40,7 +42,11 @@ async function openDashboard(){
  document.documentElement.classList.remove("auth-pending");
  document.getElementById("root").replaceChildren();
  try{
-  await import(APP_SOURCE);
+  const preview=adventPreview(location.search);
+  if(preview){
+   const {showAdventPreview}=await import('./advent-player.js');
+   showAdventPreview(document.getElementById('root'),preview);
+  }else await import(APP_SOURCE);
   const signout=document.createElement("button");
   signout.type="button";signout.className="site-signout";signout.textContent="Esci";
   signout.setAttribute("aria-label","Esci dall'area riservata");

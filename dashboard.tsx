@@ -1,4 +1,6 @@
-import {PLAN_FILE,PLAN_METADATA,renderWorkPlanPdf,NEXT_PLAN_FILE,NEXT_PLAN_METADATA,renderNextPlanPdf,isNextPlanAvailable,NEXT_PLAN_AVAILABLE_LABEL,planRotation,planTableLayout,isCurrentPlanPreview,isNextPlanPreview,getPlanState} from './plan-pdf.js?v=20261130-gennaio-2027-margine';
+import {ADVENT_SCREEN,scheduledAdvent} from './advent-calendar.js';
+import './advent-player.js';
+import {PLAN_FILE,PLAN_METADATA,renderWorkPlanPdf,NEXT_PLAN_FILE,NEXT_PLAN_METADATA,renderNextPlanPdf,isNextPlanAvailable,NEXT_PLAN_AVAILABLE_LABEL,planRotation,planTableLayout,isCurrentPlanPreview,isNextPlanPreview,getPlanState} from './plan-pdf.js?v=20261130-avvento-1';
 'use client';
 import {useEffect,useLayoutEffect,useState,useRef,createElement as rainElement} from 'react';
 import {Cloud,Sun,CloudSun,CloudRain,CloudLightning,Snowflake,Droplets} from 'lucide-react';
@@ -550,6 +552,9 @@ export default function Home(){
  const visibleStudios=studios.filter(studio=>isMedicalStudioVisible(studio,now||new Date()));
  const studioRotationKey=visibleStudios.map(studio=>studio.id).join('|');
  const planState=getPlanState(now||new Date());
+ const advent=!phone&&scheduledAdvent(now||new Date());
+ useEffect(()=>{if(page===ADVENT_SCREEN&&!advent)setPage(0);},[advent,page]);
+ useEffect(()=>{const main=document.querySelector('#root>main');main?.classList.toggle('adv-showing',page===ADVENT_SCREEN);},[page]);
  useEffect(()=>{if(studios.length&&page>=5&&page-5>=visibleStudios.length)setPage(0);},[studioRotationKey,page]);
  const nextPlanAvailable=planState.nextAvailable||(phone&&Boolean(planState.upcoming));
  useEffect(()=>{if(page===4&&!nextPlanAvailable)setPage(1);},[planState.period,nextPlanAvailable,page]);
@@ -584,6 +589,7 @@ export default function Home(){
    <footer><small className="creator-copyright">© SimDev3D</small><span>— Unilabs Ticino · Centro Galleria 3, Via Cantonale 4, 6928 Manno —</span><div className="page-dots"><i className="selected"/><i/><i/><i/><i/></div></footer><div className="progress" key={page===0?'dashboard':'hidden'}/>
   </section>
   <section className={'plan screen '+(page===1?'active':'')} aria-hidden={page!==1}>{renderWorkPlan(now)}<div className="progress" key={page===1?"plan":"plan-hidden"}/></section>
+  {page===ADVENT_SCREEN&&advent&&<section className="advent-tv-screen screen active">{rainElement('advent-window',{day:advent.day})}</section>}
   {nextPlanAvailable&&<section className={'plan next-plan screen '+(page===4?'active':'')} aria-hidden={page!==4}>{renderWorkPlan(now,true)}<div className="progress" key={page===4?"next-plan":"next-plan-hidden"}/></section>}
   <section className={'plan van-screen screen '+(page===2?'active':'')} aria-hidden={page!==2}><img src="./furgone-autunno.png" alt="Servizio Esterno Unilabs in autunno"/><div className="progress" style={{animationDuration:"7s"}} key={page===2?"autumn":"autumn-hidden"}/>{renderTravelVan(page===2)}</section>
   <section className={'dashboard swiss-map-screen screen '+(page===3?'active':'')} aria-hidden={page!==3}>

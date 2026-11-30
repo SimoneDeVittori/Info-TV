@@ -1,0 +1,61 @@
+advent-window{display:block;width:100%;height:100%}
+.advent-preview #root{position:fixed;inset:0;overflow:auto;background:#152f31}
+.advent-tv-screen{inset:0;padding:0;background:#153237}
+.adv-stage{isolation:isolate;position:relative;width:100%;height:100%;overflow:hidden;background:#14333d;color:#fff3d0;perspective:150vmax;font:500 18px/1.2 Georgia,'Times New Roman',serif}
+.adv-stage *,.adv-gallery *{box-sizing:border-box}
+.adv-plate,.adv-dust,.adv-caption,.adv-door,.adv-actor,.adv-actions{position:absolute}
+.adv-plate,.adv-dust{inset:0}.adv-plate{background-position:center;background-size:cover}
+.adv-dust{pointer-events:none;overflow:hidden}.adv-dust i{position:absolute;width:5px;height:5px;border-radius:50%;background:#fff2cc;animation:adv-drift 7s linear infinite;animation-delay:var(--lag)}
+.adv-stage[data-place=workshop] .adv-dust i{background:#ffe7a5;width:3px;height:3px}
+.adv-caption{left:0;bottom:0;width:100%;padding:5.8vh 5vw 3.6vh;background:linear-gradient(transparent,#0e1d2ca3);text-shadow:0 2px 7px #18232c8a;pointer-events:none}
+.adv-caption span,.adv-seal small,.adv-gallery header p,.adv-grid span{font:650 clamp(12px,1.05vw,22px)/1.4 system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.adv-caption h1{font:500 clamp(30px,4.7vw,98px)/1.04 Georgia,serif;letter-spacing:-.035em;margin:.13em 0 0;color:#fff7df}
+.adv-actor{width:clamp(160px,28vw,49vh);height:auto;left:50%;top:65%;transform:translate(-50%,-50%);animation:adv-arrive 1.2s 1.9s both}
+.adv-actor>svg{width:100%;display:block;overflow:visible}
+.adv-stage[data-place=workshop] .adv-actor{top:69%}
+.adv-stage[data-actor=star] .adv-actor,.adv-stage[data-actor=santa] .adv-actor,.adv-stage[data-actor=letter] .adv-actor{top:41%;animation:adv-flight 12s 1.8s ease-in-out both}
+.adv-stage[data-actor=train] .adv-actor,.adv-stage[data-actor=sleigh] .adv-actor,.adv-stage[data-actor=penguin] .adv-actor,.adv-stage[data-actor=fox] .adv-actor{animation:adv-cross 12s 1.9s ease-in-out both}
+.adv-stage[data-actor=lantern] .adv-actor{animation:adv-lift 7s 2s ease-out both}
+.adv-door{z-index:3;top:0;bottom:0;width:50.05%;overflow:hidden;background-color:#862d36;background-image:repeating-linear-gradient(90deg,#fff1 0 1px,transparent 1px 8%,#230c121a 8.2% 8.5%),linear-gradient(135deg,#a04649,#812531 56%,#531a27);backface-visibility:hidden;animation:adv-open-left 2s 1.35s cubic-bezier(.55,.03,.22,1) both;transform-origin:left center}
+.adv-door.left{left:0;border-right:2px solid #502029}.adv-door.right{right:0;transform-origin:right center;animation-name:adv-open-right;border-left:2px solid #e3b773}
+.adv-panel{position:absolute;inset:4.1%;border:1px solid #e7b66c;outline:3px double #c29360;outline-offset:6px;border-radius:48% 48% 2px 2px / 18% 18% 2px 2px;box-shadow:inset 0 0 0 9px #8d3539,inset 0 0 0 10px #d9a55f70}
+.adv-sprig{position:absolute;color:#dfb66c;width:min(20vw,30vh);height:32%;opacity:.83}
+.adv-sprig:first-child{left:7%;top:5%;transform:rotate(15deg)}.adv-sprig:nth-child(2){right:7%;bottom:4%;transform:rotate(195deg)}
+.right .adv-sprig{transform:scaleX(-1) rotate(15deg)}.right .adv-sprig:nth-child(2){transform:scaleX(-1) rotate(195deg)}
+.adv-seal{position:absolute;top:50%;left:50%;width:min(42vw,46vh);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle at 48% 35%,#315f50,#17382f 80%);border:4px double #efc782;outline:1px solid #e1b56e;outline-offset:5px;display:flex;flex-direction:column;justify-content:center;align-items:center;box-shadow:inset 0 0 0 8px #1c423a,inset 0 0 0 9px #ae965f}
+.adv-door.left .adv-seal{left:auto;right:-4.5%;transform:translate(50%,-50%)}.adv-door.right .adv-seal{left:-4.5%}
+.adv-seal b{font:normal clamp(65px,min(15vw,21vh),250px)/1 Georgia,serif;color:#f6d59a;letter-spacing:-.08em;padding-right:.08em}
+.adv-seal small{font-size:clamp(8px,min(1.15vw,2.35vh),22px);letter-spacing:.26em}
+.adv-actions{z-index:5;right:max(16px,2vw);top:max(14px,2vh);display:flex;flex-wrap:wrap;justify-content:flex-end;gap:7px}
+.adv-actions a,.adv-actions button{font:600 clamp(12px,1vw,17px)/1.2 system-ui,sans-serif;border:1px solid #ffe5b75c;border-radius:40px;color:#fff5dc;background:#193730eb;text-decoration:none;padding:.6em .95em;cursor:pointer}
+.adv-actions [hidden]{display:none}
+@keyframes adv-open-left{to{transform:rotateY(-102deg);visibility:hidden}}
+@keyframes adv-open-right{to{transform:rotateY(102deg);visibility:hidden}}
+@keyframes adv-arrive{from{opacity:0;transform:translate(-50%,-42%)}to{opacity:1;transform:translate(-50%,-50%)}}
+@keyframes adv-cross{0%{transform:translate(-50%,-50%) translateX(-62vw)}55%{transform:translate(-50%,-50%) translateX(-4vw)}100%{transform:translate(-50%,-50%) translateX(22vw)}}
+@keyframes adv-flight{0%{transform:translate(-50%,-50%) translate(-47vw,11vh) rotate(-10deg)}50%{transform:translate(-50%,-50%) translate(0,-3vh) rotate(2deg)}100%{transform:translate(-50%,-50%) translate(21vw,-8vh) rotate(-4deg)}}
+@keyframes adv-lift{from{transform:translate(-50%,10%)}to{transform:translate(-50%,-105%)}}
+@keyframes adv-drift{from{opacity:0;transform:translate(0,-3vh)}25%{opacity:.7}to{opacity:0;transform:translate(1vw,9vh)}}
+.adv-actor .wheel-spin{animation:adv-wheel 1.3s linear infinite;transform-origin:0 0}
+.adv-actor .pendulum,.adv-actor .ring-a,.adv-actor .ring-b,.adv-actor .dance,.adv-actor .rock,.adv-actor .tail-wave,.adv-actor .feet-a,.adv-actor .float{transform-box:fill-box;transform-origin:50% 5%;animation:adv-sway 1.65s ease-in-out infinite alternate}
+.adv-actor .ring-b{animation-direction:alternate-reverse}.adv-actor .dance,.adv-actor .rock{transform-origin:50% 95%;animation-duration:.72s}.adv-actor .tail-wave{transform-origin:90% 80%;animation-duration:.46s}.adv-actor .feet-a{animation-duration:.34s}
+.adv-actor .steam,.adv-actor .globe-flakes{animation:adv-steam 2.9s ease-in-out infinite}.adv-actor .steam:nth-last-child(2){animation-delay:-1.3s}
+.adv-actor .twinkle,.adv-actor .flame{animation:adv-glow 1.15s ease-in-out infinite alternate}.adv-actor .lights{animation:adv-light-up .9s 3.8s both}
+.adv-actor .assemble-base,.adv-actor .assemble-mid,.adv-actor .assemble-head{animation:adv-build .8s 2.1s both}.adv-actor .assemble-mid{animation-delay:3.1s}.adv-actor .assemble-head{animation-delay:4.2s}
+.adv-actor .lid{transform-origin:50% 50%;animation:adv-lid 1.3s 3.5s both}.adv-actor .gift-star{animation:adv-surprise 1.4s 3.6s both}
+@keyframes adv-wheel{to{transform:rotate(360deg)}}@keyframes adv-sway{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+@keyframes adv-steam{from{opacity:0;transform:translateY(6px)}35%{opacity:.9}to{opacity:0;transform:translateY(-16px)}}
+@keyframes adv-glow{from{opacity:.68}to{opacity:1}}@keyframes adv-light-up{from{opacity:0}to{opacity:1}}
+@keyframes adv-build{from{opacity:0;transform:translateY(-42px)}75%{opacity:1;transform:translateY(3px)}to{opacity:1;transform:none}}
+@keyframes adv-lid{to{transform:translate(34px,-58px) rotate(17deg)}}@keyframes adv-surprise{from{opacity:0}to{opacity:1;transform:translateY(-49px)}}
+.adv-gallery{max-width:1440px;margin:auto;padding:clamp(20px,5vw,80px);color:#fff1cf}
+.adv-gallery header{position:static;display:block;background:transparent;height:auto;padding:0;margin:0 0 30px}
+.adv-gallery header p{color:#edc87d;margin:0 0 10px}.adv-gallery header h1{font:500 clamp(38px,5vw,82px)/1 Georgia,serif;color:inherit;margin:0}
+.adv-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:16px}
+.adv-grid a{display:flex;flex-direction:column;justify-content:flex-end;min-height:165px;padding:20px;color:#fff4d7;text-decoration:none;background-position:center;background-size:cover;border:1px solid #bda66488;border-radius:5px}
+.adv-grid a:focus-visible,.adv-actions :focus-visible{outline:3px solid #ffc45d;outline-offset:2px}.adv-grid strong{font:500 27px/1.05 Georgia,serif;margin-top:5px}.adv-grid span{font-size:10px}
+@media(max-aspect-ratio:1/1){.adv-actor{width:min(62vw,36vh);top:59%}.adv-caption{padding:9vh 6vw 6vh}.adv-seal{width:56vw}}
+@media(prefers-reduced-motion:reduce){.adv-stage *{animation-duration:.01ms!important;animation-iteration-count:1!important}.adv-door{animation-delay:1.4s}.adv-dust{display:none}}
+main.adv-showing{inset:0;width:100vw;height:100vh;height:100dvh;transform:none}
+.advent-preview .adv-actions{top:auto;bottom:max(14px,2vh)}
+.advent-preview .adv-caption{padding-bottom:max(7.5vh,66px)}

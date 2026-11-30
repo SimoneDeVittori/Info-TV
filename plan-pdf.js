@@ -1,3 +1,4 @@
+import {ADVENT_SCREEN,scheduledAdvent} from './advent-calendar.js';
 // Update these two values when a new plan is uploaded. The title follows its filename.
 export const PLAN_FILE = {name:'Piano Dicembre.pdf',url:'./Piano-Dicembre.pdf',uploadedAt:'2026-11-30T14:43:27+01:00',promoteEarly:true};
 export const NEXT_PLAN_FILE = {name:'Piano Gennaio 2027.pdf',url:'./Piano-Gennaio.pdf',uploadedAt:'2026-11-30T15:31:36+01:00'};
@@ -69,7 +70,7 @@ export function isVanWallpaperVisible(now=new Date()){
 }
 export function planRotation(now=new Date()){
  const time=now.toLocaleTimeString('en-GB',{timeZone:'Europe/Zurich',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
- return [0,1,...(isNextPlanAvailable(now)?[4]:[]),...(isVanWallpaperVisible(now)?[2]:[]),...(time>='08:00'&&time<'11:30'?[3]:[])];
+ return [0,1,...(scheduledAdvent(now)?[ADVENT_SCREEN]:[]),...(isNextPlanAvailable(now)?[4]:[]),...(isVanWallpaperVisible(now)?[2]:[]),...(time>='08:00'&&time<'11:30'?[3]:[])];
 }
 // The publishing workflow rasterizes PDFs once; TVs only decode a standard PNG.
 // Keep the canvas/ref API so the existing layout and day overlay remain unchanged.
