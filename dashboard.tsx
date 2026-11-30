@@ -175,7 +175,12 @@ function renderTodayRain(hourly,now){
 function renderPlanSeason(month,year,now=new Date()){
  const day=now.toLocaleDateString('sv-SE',{timeZone:'Europe/Zurich'});
  const theme=month===12&&day<String(year)+'-12-11'&&new URLSearchParams(window.location.search).get('decorazioni')!=='natale'?'december':['winter','winter','spring','spring','spring','summer','summer','summer','autumn','halloween','autumn','christmas'][month-1];
- return rainElement('img',{className:'plan-season-scene',src:'./season-decoration-'+theme+'.png?v=20261020',alt:'','aria-hidden':true,loading:'eager',decoding:'async'});
+ const cottage = theme === 'december';
+ const image = rainElement('img', {className: cottage ? 'cottage-image' : 'plan-season-scene',
+  src: './season-decoration-'+theme+'.png?v=20261020', alt: '', 'aria-hidden': true, loading: 'eager', decoding: 'async'});
+ if (!cottage) return image;
+ return rainElement('span', {className:'plan-season-scene plan-cottage', 'aria-hidden':true},
+  image, rainElement('span', {className:'cottage-window-light'}));
 }
 
 function WorkPlanStage({children}:{children:any}){
