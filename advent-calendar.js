@@ -6,7 +6,7 @@ export const windows = [
  [3,"Chi ha spento la candela?","Il collega soffia sulla candela e solleva una nuvola di farina davanti alla renna.",72,126,'135706543201','1641'],
  [4,"La coda con il fiocco","Un collega scopre di aver annodato il fiocco alla coda della volpe.",69,190,'5313520614641','1461'],
  [7,"Pattini al contrario","Sul lago ghiacciato un collega guarda il pinguino che porta i pattini sulle ali.",74,185,'3458532054321','2451'],
- [8,"Posta per il postino","Un collega spunta da una busta gigante mentre il pettirosso porta un francobollo.",70,155,'135683056531','1645'],
+ [8,"Una lettera per la postina","La collega spunta da una busta gigante mentre il pettirosso porta un francobollo.",70,155,'135683056531','1645'],
  [9,"Sotto la campana","Il collega solleva una campana per vedere chi gli ha suonato in testa.",72,180,'5853531465421','1514'],
  [10,"Una renna tutta illuminata","Le lucine del collega si accendono tutte sulla renna accanto all’abete spoglio.",65,138,'135606853201','1461'],
  [11,"La pallina indiscreta","Un collega con gli occhiali scopre il proprio naso ingigantito in una pallina rossa.",69,168,'853565034321','1561'],
@@ -16,7 +16,7 @@ export const windows = [
  [17,"La neve dalla parte sbagliata","Il collega scuote la sfera di vetro e si ritrova la neve in testa.",71,142,'853206435201','1641'],
  [18,"Il cavaliere distratto","Nella bottega dei giocattoli un collega offre una carota alla coda del cavallino a dondolo.",65,174,'153563153421','1514'],
  [21,"L’albero con gli stivali","Un collega sbuca dall’abete addobbato, con la stella in mano e gli scarponi nella neve.",70,153,'123568075431','1451'],
- [22,"Un bagno di cioccolata","Il collega guarda l’omino di pan di zenzero a mollo nella sua cioccolata.",67,148,'315305686531','1641'],
+ [22,"Un bagno di cioccolata","La collega guarda l’omino di pan di zenzero a mollo nella sua cioccolata.",67,148,'315305686531','1641'],
  [23,"Il regalo si è incartato","Il collega si è impacchettato con carta e fiocco mentre il regalo è ancora sul tavolo.",72,172,'113583056781','1541'],
  [24,"Parcheggio sul camino","La renna osserva il collega vestito da Babbo Natale, rimasto incastrato nel camino.",74,181,'8531356817541','1451']
 ].map(([day,title,alt,tonic,tempo,melody,bass])=>({day,title,alt,tonic,tempo,melody,bass}));
