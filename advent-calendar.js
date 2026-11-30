@@ -30,6 +30,6 @@ export function adventPreview(search){
 const zurichClock=new Intl.DateTimeFormat('sv-SE',{timeZone:'Europe/Zurich',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',hourCycle:'h23'});
 export function scheduledAdvent(now=new Date()){
  const parts=Object.fromEntries(zurichClock.formatToParts(now).map(part=>[part.type,part.value]));
- if(parts.year!=='2026'||parts.month!=='12'||+parts.hour<8||+parts.hour>=11)return null;
+ if(parts.year!=='2026'||parts.month!=='12'||+parts.hour<8||+parts.hour>=15)return null;
  return windows.find(entry=>entry.day===+parts.day)||null;
 }
