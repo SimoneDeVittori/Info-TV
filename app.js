@@ -126,12 +126,41 @@ function renderForecastRain(amount){
 }
 function Dg(a){let e=k.createElement,t=l=>e("span",{className:"travel-van-wheel "+l},e("svg",{viewBox:"0 0 24 24",fill:"none"},e("circle",{cx:12,cy:12,r:10,fill:"#46474a",stroke:"#bfc1c3",strokeWidth:2}),...[0,60,120,180,240,300].map(u=>e("path",{key:u,d:"M12 4V9",stroke:"#d8dadd",strokeWidth:2,strokeLinecap:"round",transform:"rotate("+u+" 12 12)"})),e("circle",{cx:12,cy:12,r:3,fill:"#25262a"})));return e("div",{className:"travel-van-runner",key:a?"van-driving":"van-parked","aria-hidden":!0},e("div",{className:"travel-van-body"},e("span",{className:"travel-van-exhaust"},...[0,1].map(index=>e("i",{key:index,style:{animationDelay:(-index*.28)+"s"}}))),e("img",{src:"./furgone-tv.png",alt:"",width:180,height:120,decoding:"async"}),t("rear"),t("front")))}function un(a){if(!a)return"Benvenuti";let e=k.createElement;return[e("span",{className:"date-weekday",key:"weekday"},a.toLocaleDateString("it-CH",{weekday:"long",timeZone:"Europe/Zurich"})),", ",e("span",{className:"date-rest",key:"rest"},a.toLocaleDateString("it-CH",{day:"numeric",month:"long",year:"numeric",timeZone:"Europe/Zurich"}))]}function fn({code:a,size:e=90,current:t=!1}){let l=Number(a)%100;if(t&&Mg()&&[1,2,3,26].includes(l))return bg(l,e);let u=l===1?wl:[2,3,26].includes(l)?bl:[6,9,14,17,20,29,32,33].includes(l)?Ml:[12,13,23,24,25,36,37,38,39,40,41,42].includes(l)?Al:[7,8,10,11,15,16,18,19,21,22,30,31,34].includes(l)?Bl:Dl;return(0,i.jsx)(u,{size:e,strokeWidth:1.4})}var me=a=>new Date(a).toLocaleTimeString("it-CH",{hour:"2-digit",minute:"2-digit",timeZone:"Europe/Zurich"});function Tg(a=new Date){let e=a.toLocaleTimeString("en-GB",{timeZone:"Europe/Zurich",hour:"2-digit",minute:"2-digit",hourCycle:"h23"});return e>="08:00"&&e<"11:30"}function Bg(a,e){let t=(e||new Date).toLocaleDateString("sv-SE",{timeZone:"Europe/Zurich"}),l=(a||[]).filter(n=>new Date(n.start).toLocaleDateString("sv-SE",{timeZone:"Europe/Zurich"})===t).sort((n,h)=>Date.parse(n.start)-Date.parse(h.start)),u=k.createElement;if(!l.length)return u("div",{className:"today-rain"},u("div",{className:"today-rain-title"},"PIOGGIA PREVISTA PER OGGI"),u("div",{className:"today-rain-window"},"Dati orari non disponibili"));let f=[];l.filter(n=>n.amount>=.1).forEach(n=>{let h=f[f.length-1];h&&h.end===n.start?h.end=n.end:f.push({...n})});let o=n=>new Date(n).toLocaleTimeString("it-CH",{timeZone:"Europe/Zurich",hour:"2-digit",minute:"2-digit"}),d=f.length?f.map(n=>o(n.start)+"\u2013"+o(n.end)).join(" \xB7 "):"Nessuna precipitazione prevista",s=Math.max(1,...l.map(n=>Number(n.amount)||0));return u("div",{className:"today-rain"},u("div",{className:"today-rain-heading"},u("span",{className:"today-rain-title"},"PIOGGIA PREVISTA PER OGGI"),u("span",null,"mm/ora")),u("div",{className:"today-rain-window"},d),u("div",{className:"today-rain-chart",role:"img","aria-label":"Precipitazioni orarie di oggi. "+d},...l.map((n,h)=>u("div",{className:"today-rain-slot",key:n.start,title:o(n.start)+" \xB7 "+n.amount+" mm"},u("span",{className:"today-rain-bar",style:{height:n.amount>0?Math.max(3,Number(n.amount)/s*35)+"px":"2px",background:n.amount>0?"#48afe0":"#edf0f2"}})))),u("div",{className:"today-rain-axis"},...["00","02","04","06","08","10","12","14","16","18","20","22","24"].map(n=>u("span",{key:n},n))))}function wg(a,year,now){let day=(now||new Date).toLocaleDateString("sv-SE",{timeZone:"Europe/Zurich"}),e=a===12&&day<String(year)+"-12-11"&&new URLSearchParams(window.location.search).get("decorazioni")!=="natale"?"december":["winter","winter","spring","spring","spring","summer","summer","summer","autumn","halloween","autumn","christmas"][a-1];const theme=e;
  const cottage = theme === 'december';
- const image = k.createElement('img', {className: cottage ? 'cottage-image' : 'plan-season-scene',
+ const festive = cottage || theme === 'christmas';
+ const image = k.createElement('img', {className: festive ? 'cottage-image' : 'plan-season-scene',
   src: './season-decoration-'+theme+'.png?v=20261020', alt: '', 'aria-hidden': true, loading: 'eager', decoding: 'async'});
- if (!cottage) return image;
- return k.createElement('span', {className:'plan-season-scene plan-cottage', 'aria-hidden':true},
-  image, k.createElement('span', {className:'cottage-window-light'}));
-}function Rg({children}){
+ if (!festive) return image;
+ return k.createElement('span', {className:'plan-season-scene festive-plan'+(cottage?' plan-cottage':''), 'aria-hidden':true},
+  image, cottage && k.createElement('span', {className:'cottage-window-light'}), renderElfScene(cottage));
+}
+function renderElfScene(cottage) {
+ const h = k.createElement;
+ // Each strand starts where the elf reaches the branch (bottom to top).
+ const branches = cottage
+  ? [[21, 3, 62], [6, 28, 44], [38, 13, 25]]
+  : [[74, 12, 64], [17, 63, 44], [55, 25, 26]];
+ const stops = {};
+ const strands = [], litBulbs = [];
+ branches.forEach(([start, end, y], row) => {
+  const span = end - start, middle = (start + end) / 2;
+  const begins = [2.75, 4.75, 6.75][row];
+  // Align the raised mitten with each end of the strand.
+  stops['--from-'+row] = (start-1)+'%, '+(y-4.5)+'%';
+  stops['--to-'+row] = (end-1)+'%, '+(y-4.5)+'%';
+  const bulbs = [];
+  for (let i=0; i<5; i++) {
+   const t=(i+0.5)/5, cx=start+span*t, cy=y+8*t*(1-t)+1;
+   bulbs.push(h('circle',{key:i,cx,cy,r:.95,fill:'#64564b',className:'elf-unlit-bulb',style:{animationDelay:(begins+1.25*t)+'s'}}));
+   const color=['#ffce68','#ff8e79','#fff0a0','#9ee2be','#ffc26a'][(row+i)%5];
+   litBulbs.push(h('g',{key:row+'-'+i},h('circle',{cx,cy,r:2.15,fill:color,opacity:.35}),h('circle',{cx,cy,r:1.15,fill:color}),h('circle',{cx,cy,r:.48,fill:'#fff8d8'})));
+  }
+  strands.push(h('g',{key:row},h('path',{d:'M'+start+' '+y+' Q'+middle+' '+(y+4)+' '+end+' '+y,fill:'none',stroke:'#385345',strokeWidth:.5,pathLength:1,className:'elf-light-wire',style:{animationDelay:begins+'s'}}),...bulbs));
+ });
+ return h('span',{className:'elf-scene',style:stops},
+  h('svg',{className:'elf-garlands',viewBox:'0 0 100 100',preserveAspectRatio:'none',focusable:'false'},...strands,h('g',{className:'elf-lights-on'},...litBulbs)),
+  h('span',{className:'elf-journey'},h('span',{className:'elf-facing'},h('img',{className:'plan-elf',src:'./plan-decoration-elf.png',alt:'',decoding:'async'}))));
+}
+function Rg({children}){
  const ref=k.useRef(null);
  const hasReleaseNote=k.Children.toArray(children).some(child=>child?.props?.className==='plan-release-note');
  k.useEffect(()=>{

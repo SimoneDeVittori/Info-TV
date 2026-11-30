@@ -1342,3 +1342,39 @@ main>.screen{transition:none}
  100%{opacity:0;transform:translate(73%,-240%) scale(1.85)}
 }
 @keyframes cottage-lamplight{from{opacity:.12}to{opacity:.75}}
+
+.festive-plan .cottage-image{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
+.elf-scene,.elf-garlands,.elf-journey{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.elf-scene{overflow:hidden}
+.elf-journey{visibility:hidden}
+.elf-facing{display:block;width:21%;height:23%}
+.plan.screen:not(.van-screen) .elf-facing>.plan-elf{display:block;width:100%;height:100%;object-fit:contain;transform-origin:50% 95%}
+@media (prefers-reduced-motion:no-preference){
+ .elf-light-wire{stroke-dasharray:1;stroke-dashoffset:1}
+ .elf-unlit-bulb,.elf-lights-on{opacity:0}
+ .plan.screen.active .elf-light-wire{animation:attach-elf-wire 1.25s linear both}
+ .plan.screen.active .elf-unlit-bulb{animation:place-elf-light .12s ease-out both}
+ .plan.screen.active .elf-lights-on{animation:place-elf-light .22s ease-out 9.75s both}
+ .plan.screen.active .elf-journey{visibility:visible;animation:decorate-plan-tree 12.5s ease-in-out both}
+ .plan.screen.active .elf-facing{animation:elf-turn-around 12.5s linear both}
+ .plan.screen.active .plan-elf{animation:elf-footsteps .45s ease-in-out 28 alternate}
+}
+@keyframes attach-elf-wire{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes place-elf-light{from{opacity:0}to{opacity:1}}
+@keyframes elf-footsteps{from{transform:rotate(-2deg)}to{transform:translateY(-3%) rotate(2deg)}}
+@keyframes decorate-plan-tree{
+ 0%,4%{transform:translate(103%,76%)}
+ 17%{transform:translate(24%,76%)}
+ 22%{transform:translate(var(--from-0))}
+ 32%{transform:translate(var(--to-0))}
+ 38%{transform:translate(var(--from-1))}
+ 48%{transform:translate(var(--to-1))}
+ 54%{transform:translate(var(--from-2))}
+ 64%{transform:translate(var(--to-2))}
+ 71%{transform:translate(var(--to-1))}
+ 77%,83%{transform:translate(var(--from-0))}
+ 88%{transform:translate(24%,76%)}
+ 100%{transform:translate(103%,76%)}
+}
+
+@keyframes elf-turn-around{0%,81%{transform:scaleX(1)}84%,100%{transform:scaleX(-1)}}

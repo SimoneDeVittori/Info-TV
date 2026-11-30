@@ -176,12 +176,41 @@ function renderPlanSeason(month,year,now=new Date()){
  const day=now.toLocaleDateString('sv-SE',{timeZone:'Europe/Zurich'});
  const theme=month===12&&day<String(year)+'-12-11'&&new URLSearchParams(window.location.search).get('decorazioni')!=='natale'?'december':['winter','winter','spring','spring','spring','summer','summer','summer','autumn','halloween','autumn','christmas'][month-1];
  const cottage = theme === 'december';
- const image = rainElement('img', {className: cottage ? 'cottage-image' : 'plan-season-scene',
+ const festive = cottage || theme === 'christmas';
+ const image = rainElement('img', {className: festive ? 'cottage-image' : 'plan-season-scene',
   src: './season-decoration-'+theme+'.png?v=20261020', alt: '', 'aria-hidden': true, loading: 'eager', decoding: 'async'});
- if (!cottage) return image;
- return rainElement('span', {className:'plan-season-scene plan-cottage', 'aria-hidden':true},
-  image, rainElement('span', {className:'cottage-window-light'}));
+ if (!festive) return image;
+ return rainElement('span', {className:'plan-season-scene festive-plan'+(cottage?' plan-cottage':''), 'aria-hidden':true},
+  image, cottage && rainElement('span', {className:'cottage-window-light'}), renderElfScene(cottage));
 }
+function renderElfScene(cottage:boolean) {
+ const h = rainElement;
+ // Each strand starts where the elf reaches the branch (bottom to top).
+ const branches = cottage
+  ? [[21, 3, 62], [6, 28, 44], [38, 13, 25]]
+  : [[74, 12, 64], [17, 63, 44], [55, 25, 26]];
+ const stops:Record<string,string> = {};
+ const strands = [], litBulbs = [];
+ branches.forEach(([start, end, y], row) => {
+  const span = end - start, middle = (start + end) / 2;
+  const begins = [2.75, 4.75, 6.75][row];
+  // Align the raised mitten with each end of the strand.
+  stops['--from-'+row] = (start-1)+'%, '+(y-4.5)+'%';
+  stops['--to-'+row] = (end-1)+'%, '+(y-4.5)+'%';
+  const bulbs = [];
+  for (let i=0; i<5; i++) {
+   const t=(i+0.5)/5, cx=start+span*t, cy=y+8*t*(1-t)+1;
+   bulbs.push(h('circle',{key:i,cx,cy,r:.95,fill:'#64564b',className:'elf-unlit-bulb',style:{animationDelay:(begins+1.25*t)+'s'}}));
+   const color=['#ffce68','#ff8e79','#fff0a0','#9ee2be','#ffc26a'][(row+i)%5];
+   litBulbs.push(h('g',{key:row+'-'+i},h('circle',{cx,cy,r:2.15,fill:color,opacity:.35}),h('circle',{cx,cy,r:1.15,fill:color}),h('circle',{cx,cy,r:.48,fill:'#fff8d8'})));
+  }
+  strands.push(h('g',{key:row},h('path',{d:'M'+start+' '+y+' Q'+middle+' '+(y+4)+' '+end+' '+y,fill:'none',stroke:'#385345',strokeWidth:.5,pathLength:1,className:'elf-light-wire',style:{animationDelay:begins+'s'}}),...bulbs));
+ });
+ return h('span',{className:'elf-scene',style:stops},
+  h('svg',{className:'elf-garlands',viewBox:'0 0 100 100',preserveAspectRatio:'none',focusable:'false'},...strands,h('g',{className:'elf-lights-on'},...litBulbs)),
+  h('span',{className:'elf-journey'},h('span',{className:'elf-facing'},h('img',{className:'plan-elf',src:'./plan-decoration-elf.png',alt:'',decoding:'async'}))));
+}
+
 
 function WorkPlanStage({children}:{children:any}){
  const ref=useRef<HTMLDivElement>(null);
