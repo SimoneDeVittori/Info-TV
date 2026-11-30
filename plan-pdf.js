@@ -1,6 +1,6 @@
 // Update these two values when a new plan is uploaded. The title follows its filename.
 export const PLAN_FILE = {name:'Piano Novembre.pdf',url:'./Piano-Novembre.pdf',uploadedAt:'2026-11-20T16:18:57+01:00',retired:true};
-export const NEXT_PLAN_FILE = {name:'Piano Dicembre.pdf',url:'./Piano-Dicembre.pdf',uploadedAt:'2026-11-30T14:07:50+01:00',promoteEarly:true};
+export const NEXT_PLAN_FILE = {name:'Piano Dicembre.pdf',url:'./Piano-Dicembre.pdf',uploadedAt:'2026-11-30T14:43:27+01:00',promoteEarly:true};
 const months=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
 function metadata(file,fallbackYear){
  const month=months.findIndex(value=>file.name.toLowerCase().includes(value));
