@@ -23,7 +23,7 @@ function unlock() {
 function prepare() {
  const audio = audioContext();
  if (!audio || recording || loading) return;
- loading = fetch(new URL('./elf-chime.wav', import.meta.url))
+ loading = fetch(new URL('./elf-chime.wav?v=20261130-campanelle', import.meta.url))
   .then(response => {
    if (!response.ok) throw new Error('Chime unavailable');
    return response.arrayBuffer();
