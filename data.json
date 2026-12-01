@@ -4,7 +4,7 @@
       "icon": 1,
       "iconV2": 1,
       "temperature": 7.0,
-      "time": 1796136000000
+      "time": 1796136600000
     },
     "forecast": [
       {
@@ -48,7 +48,7 @@
         "temperatureMin": 1
       }
     ],
-    "updatedAt": "2026-12-01T14:47:43.068917+00:00"
+    "updatedAt": "2026-12-01T14:59:15.746082+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,7 +1203,7 @@
       }
     ],
     "model": "202612011400",
-    "updatedAt": "2026-12-01T14:47:43.097463+00:00"
+    "updatedAt": "2026-12-01T14:59:15.908693+00:00"
   },
   "weekError": false,
   "news": {
@@ -1233,7 +1233,7 @@
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0sd.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-12-01T14:47:43.068917+00:00",
+    "updatedAt": "2026-12-01T14:59:15.746082+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -2130,12 +2130,30 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T14:47:43.068917+00:00",
+    "updatedAt": "2026-12-01T14:59:15.746082+00:00",
     "version": "20261201_1440"
   },
   "swissWeatherError": false,
   "traffic": {
     "items": [
+      {
+        "id": "Viasuisser_Viasuisse/2524811_TIC-Viasuisse/1",
+        "text": "398 - Lamone direzione Luino tra Agno e Ponte Tresa traffico fortemente rallentato, traffico congestionato",
+        "location": "398 - Lamone direzione Luino",
+        "road": "398",
+        "category": 13,
+        "changedAt": "2026-12-01T15:54:22+01:00",
+        "priority": 1
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2524808_TIC-Viasuisse/1",
+        "text": "399 - Via Ponte Tresa direzione Via Silvio Calloni tra Sorengo e Sorengo in Lugano colonna, traffico congestionato",
+        "location": "399 - Via Ponte Tresa direzione Via Silvio Calloni",
+        "road": "399",
+        "category": 12,
+        "changedAt": "2026-12-01T15:49:29+01:00",
+        "priority": 0
+      },
       {
         "id": "Viasuisser_Viasuisse/2524799_TIC-Viasuisse/1",
         "text": "direzione Ponte Tresa - tra Gravesano e Bioggio traffico fortemente rallentato, traffico congestionato",
@@ -2225,28 +2243,10 @@
         "category": 31,
         "changedAt": "2026-11-16T13:14:26+01:00",
         "priority": 5
-      },
-      {
-        "id": "Viasuisser_FAVM/666916_TIC-Viasuisse/1",
-        "text": "A2 - Chiasso direzione S. Gottardo tra  Lugano Nord e Rivera problemi di traffico, lavori stradali durante il giorno per 1.5 km, corsia d'emergenza chiusa, limite temporaneo di larghezza di 7.50 m, fino a venerdì, tra 07:30 e 17:00 - ID119833",
-        "location": "A2 - Chiasso direzione S. Gottardo",
-        "road": "A2",
-        "category": 31,
-        "changedAt": "2026-11-12T16:24:08+01:00",
-        "priority": 5
-      },
-      {
-        "id": "Viasuisser_FAVM/664906_TIC-Viasuisse/1",
-        "text": "2 - Göschenen - Airolo a Ospizio San Gottardo in entrambe le direzioni chiusa, chiusura invernale",
-        "location": "2 - Göschenen - Airolo",
-        "road": "2",
-        "category": 21,
-        "changedAt": "2026-11-05T08:10:21+01:00",
-        "priority": 4
       }
     ],
-    "total": 33,
-    "updatedAt": "2026-12-01T14:47:43.068917+00:00",
+    "total": 35,
+    "updatedAt": "2026-12-01T14:59:15.746082+00:00",
     "source": "Viasuisse"
   }
 }
