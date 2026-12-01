@@ -48,7 +48,7 @@
         "temperatureMin": 1
       }
     ],
-    "updatedAt": "2026-12-01T14:59:15.746082+00:00"
+    "updatedAt": "2026-12-01T15:00:54.930166+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,11 +1203,19 @@
       }
     ],
     "model": "202612011400",
-    "updatedAt": "2026-12-01T14:59:15.908693+00:00"
+    "updatedAt": "2026-12-01T15:00:54.955099+00:00"
   },
   "weekError": false,
   "news": {
     "items": [
+      {
+        "title": "Auto in fiamme in un garage sotterraneo, coinvolto un secondo veicolo",
+        "description": "I pompieri hanno domato le fiamme, poi hanno liberato i vani dal denso fumo",
+        "link": "https://www.tio.ch/ticino/cronaca/1966238/fiamme-veicolo-garage-pompieri-cadro",
+        "date": "Tue, 01 Dec 2026 15:58:42 +0100",
+        "category": "CADRO",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0tw.jpg"
+      },
       {
         "title": "Dietro le quinte della grande macchina della sicurezza",
         "description": "In funzione a pieno regime il Centro operativo tattico, il cuore della sicurezza per l'OSCE. Ecco come funziona",
@@ -1223,17 +1231,9 @@
         "date": "Tue, 01 Dec 2026 15:18:51 +0100",
         "category": "CONFINE",
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0rk.jpg?v=1"
-      },
-      {
-        "title": "Qualcosa si muove nel bosco, i due cani scappano e non tornano più",
-        "description": "Disavventura per una donna e i suoi due labradoodle, a spasso nella natura non lontano da Melano. L'appello per ritrovare Bacon e Brina.",
-        "link": "https://www.tio.ch/ticino/attualita/1966211/due-cani-bacon-brina-donna",
-        "date": "Tue, 01 Dec 2026 14:21:33 +0100",
-        "category": "VAL MARA",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0sd.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-12-01T14:59:15.746082+00:00",
+    "updatedAt": "2026-12-01T15:00:54.930166+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -2130,12 +2130,21 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T14:59:15.746082+00:00",
+    "updatedAt": "2026-12-01T15:00:54.930166+00:00",
     "version": "20261201_1440"
   },
   "swissWeatherError": false,
   "traffic": {
     "items": [
+      {
+        "id": "Viasuisser_FAVM/671690_TIC-Viasuisse/1",
+        "text": "A2 - S. Gottardo direzione Chiasso tra Chiasso e frontiera Chiasso Brogeda colonna, traffico congestionato",
+        "location": "A2 - S. Gottardo direzione Chiasso",
+        "road": "A2",
+        "category": 12,
+        "changedAt": "2026-12-01T15:59:11+01:00",
+        "priority": 0
+      },
       {
         "id": "Viasuisser_Viasuisse/2524811_TIC-Viasuisse/1",
         "text": "398 - Lamone direzione Luino tra Agno e Ponte Tresa traffico fortemente rallentato, traffico congestionato",
@@ -2164,15 +2173,6 @@
         "priority": 1
       },
       {
-        "id": "Viasuisser_FAVM/671690_TIC-Viasuisse/1",
-        "text": "A2 - S. Gottardo direzione Chiasso tra Chiasso Centro e frontiera Chiasso Brogeda colonna, traffico congestionato",
-        "location": "A2 - S. Gottardo direzione Chiasso",
-        "road": "A2",
-        "category": 12,
-        "changedAt": "2026-12-01T15:06:37+01:00",
-        "priority": 0
-      },
-      {
         "id": "Viasuisser_FAVM/671683_TIC-Viasuisse/1",
         "text": "A24 - Mendrisio direzione Stabio tra Mendrisio e Stabio traffico fortemente rallentato, traffico congestionato",
         "location": "A24 - Mendrisio direzione Stabio",
@@ -2197,15 +2197,6 @@
         "road": "TI",
         "category": 11,
         "changedAt": "2026-11-26T09:34:12+01:00",
-        "priority": 3
-      },
-      {
-        "id": "Viasuisser_FAVM/670216_TIC-Viasuisse/1",
-        "text": "Orgnana, Via Orgnana - tra entrata di località e Spina in entrambe le direzioni chiusa, lavori stradali, fino a oggi 16:00",
-        "location": "Orgnana, Via Orgnana",
-        "road": "TI",
-        "category": 11,
-        "changedAt": "2026-11-25T10:28:49+01:00",
         "priority": 3
       },
       {
@@ -2243,10 +2234,19 @@
         "category": 31,
         "changedAt": "2026-11-16T13:14:26+01:00",
         "priority": 5
+      },
+      {
+        "id": "Viasuisser_FAVM/666916_TIC-Viasuisse/1",
+        "text": "A2 - Chiasso direzione S. Gottardo tra  Lugano Nord e Rivera problemi di traffico, lavori stradali durante il giorno per 1.5 km, corsia d'emergenza chiusa, limite temporaneo di larghezza di 7.50 m, fino a venerdì, tra 07:30 e 17:00 - ID119833",
+        "location": "A2 - Chiasso direzione S. Gottardo",
+        "road": "A2",
+        "category": 31,
+        "changedAt": "2026-11-12T16:24:08+01:00",
+        "priority": 5
       }
     ],
-    "total": 35,
-    "updatedAt": "2026-12-01T14:59:15.746082+00:00",
+    "total": 34,
+    "updatedAt": "2026-12-01T15:00:54.930166+00:00",
     "source": "Viasuisse"
   }
 }
