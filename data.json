@@ -3,8 +3,8 @@
     "current": {
       "icon": 1,
       "iconV2": 1,
-      "temperature": 7.1,
-      "time": 1796130600000
+      "temperature": 7.2,
+      "time": 1796131800000
     },
     "forecast": [
       {
@@ -48,7 +48,7 @@
         "temperatureMin": 1
       }
     ],
-    "updatedAt": "2026-12-01T13:14:31.955191+00:00"
+    "updatedAt": "2026-12-01T13:40:42.852888+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,11 +1203,19 @@
       }
     ],
     "model": "202612011300",
-    "updatedAt": "2026-12-01T13:14:32.146273+00:00"
+    "updatedAt": "2026-12-01T13:40:42.879071+00:00"
   },
   "weekError": false,
   "news": {
     "items": [
+      {
+        "title": "Qualcosa si muove nel bosco, i due cani scappano e non tornano più",
+        "description": "Disavventura per una donna e i suoi due labradoodle, a spasso nella natura non lontano da Melano. L'appello per ritrovare Bacon e Brina.",
+        "link": "https://www.tio.ch/ticino/attualita/1966211/due-cani-bacon-brina-donna",
+        "date": "Tue, 01 Dec 2026 14:21:33 +0100",
+        "category": "VAL MARA",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0sd.jpg?v=1"
+      },
       {
         "title": "Ousmane Sonko condannato all'ergastolo",
         "description": "Il tribunale lo ha riconosciuto colpevole di omicidi multipli, stupri, torture e altri reati come crimini contro l'umanità. Ha inoltre concesso risarcimenti alle vittime.",
@@ -1223,17 +1231,9 @@
         "date": "Tue, 01 Dec 2026 12:38:36 +0100",
         "category": "CANTONE",
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0rr.jpg?v=1"
-      },
-      {
-        "title": "Fusione in Calanca, quattro serate per i cittadini",
-        "description": "I risultati preliminari dello studio saranno presentati nei singoli comuni di Buseno, Calanca, Rossa e Santa Maria in Calanca",
-        "link": "https://www.tio.ch/ticino/attualita/1966184/fusione-in-calanca-quattro-serate-per-i-cittadini",
-        "date": "Tue, 01 Dec 2026 12:15:53 +0100",
-        "category": "CALANCA (GR)",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0rn.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-12-01T13:14:31.955191+00:00",
+    "updatedAt": "2026-12-01T13:40:42.852888+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -1252,7 +1252,7 @@
         "coord_y": "1152444",
         "location_id": "100300",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1341,7 +1341,7 @@
         "coord_y": "1118423",
         "location_id": "120100",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1430,13 +1430,13 @@
         "coord_y": "1119910",
         "location_id": "195000",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
             "date_iso": "2026-12-01",
             "weather_description": "symbol_id_1",
-            "temp_high": 6,
+            "temp_high": 7,
             "weekday": "Heute",
             "temp_low": -1,
             "weather_symbol_id": 1
@@ -1519,7 +1519,7 @@
         "coord_y": "1202399",
         "location_id": "300400",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1608,7 +1608,7 @@
         "coord_y": "1267348",
         "location_id": "400100",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1697,7 +1697,7 @@
         "coord_y": "1211120",
         "location_id": "600300",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1786,7 +1786,7 @@
         "coord_y": "1096327",
         "location_id": "690000",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1875,7 +1875,7 @@
         "coord_y": "1191534",
         "location_id": "700000",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1964,7 +1964,7 @@
         "coord_y": "1247414",
         "location_id": "800100",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -2053,7 +2053,7 @@
         "coord_y": "1254370",
         "location_id": "900000",
         "location_type": "city",
-        "timestamp": 1796130610,
+        "timestamp": 1796132410,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -2130,8 +2130,8 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T13:14:31.955191+00:00",
-    "version": "20261201_1310"
+    "updatedAt": "2026-12-01T13:40:42.852888+00:00",
+    "version": "20261201_1340"
   },
   "swissWeatherError": false,
   "traffic": {
@@ -2246,7 +2246,7 @@
       }
     ],
     "total": 31,
-    "updatedAt": "2026-12-01T13:14:31.955191+00:00",
+    "updatedAt": "2026-12-01T13:40:42.852888+00:00",
     "source": "Viasuisse"
   }
 }
