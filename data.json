@@ -1,10 +1,10 @@
 {
   "weather": {
     "current": {
-      "icon": 1,
-      "iconV2": 1,
-      "temperature": 7.0,
-      "time": 1796136600000
+      "icon": 101,
+      "iconV2": 101,
+      "temperature": 4.5,
+      "time": 1796142000000
     },
     "forecast": [
       {
@@ -48,7 +48,7 @@
         "temperatureMin": 1
       }
     ],
-    "updatedAt": "2026-12-01T15:00:54.930166+00:00"
+    "updatedAt": "2026-12-01T16:30:07.478124+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -59,7 +59,7 @@
         "dayDate": "2026-12-01",
         "temperatureMin": 0,
         "temperatureMax": 7,
-        "iconDay": 2,
+        "iconDay": 1,
         "precipitation": 0.0
       },
       {
@@ -85,7 +85,7 @@
       },
       {
         "dayDate": "2026-12-05",
-        "temperatureMin": 1,
+        "temperatureMin": 0,
         "temperatureMax": 9,
         "iconDay": 1,
         "precipitation": 0.0
@@ -94,7 +94,7 @@
         "dayDate": "2026-12-06",
         "temperatureMin": 1,
         "temperatureMax": 7,
-        "iconDay": 3,
+        "iconDay": 2,
         "precipitation": 0.0
       },
       {
@@ -1202,38 +1202,38 @@
         "amount": 0.0
       }
     ],
-    "model": "202612011400",
-    "updatedAt": "2026-12-01T15:00:54.955099+00:00"
+    "model": "202612011600",
+    "updatedAt": "2026-12-01T16:30:07.512731+00:00"
   },
   "weekError": false,
   "news": {
     "items": [
       {
-        "title": "Auto in fiamme in un garage sotterraneo, coinvolto un secondo veicolo",
-        "description": "I pompieri hanno domato le fiamme, poi hanno liberato i vani dal denso fumo",
-        "link": "https://www.tio.ch/ticino/cronaca/1966238/fiamme-veicolo-garage-pompieri-cadro",
-        "date": "Tue, 01 Dec 2026 15:58:42 +0100",
-        "category": "CADRO",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0tw.jpg"
+        "title": "Scuola Montessori di Dino, condannato anche l'ex compagno della dirigente",
+        "description": "La sentenza è frutto di un accordo tra accusa e difesa, che ha tenuto conto dei molti anni trascorsi dai fatti e della collaborazione dell'imputato.",
+        "link": "https://www.tio.ch/ticino/cronaca/1966269/montessori-scuola-dino-compagno-dirigente-condannato",
+        "date": "Tue, 01 Dec 2026 17:20:50 +0100",
+        "category": "CANTONE",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0v7.jpg?v=1"
       },
       {
-        "title": "Dietro le quinte della grande macchina della sicurezza",
-        "description": "In funzione a pieno regime il Centro operativo tattico, il cuore della sicurezza per l'OSCE. Ecco come funziona",
-        "link": "https://www.tio.ch/ticino/attualita/1965985/dietro-le-quinte-della-grande-macchina-della-sicurezza",
-        "date": "Tue, 01 Dec 2026 15:23:12 +0100",
-        "category": "LUGANO",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0sm.jpg"
+        "title": "Scontro ai semafori, disagi fra Gravesano e Bioggio",
+        "description": "Ignote, al momento, le cause così come la presenza di feriti. A impattare sarebbero stati una moto e un furgone.",
+        "link": "https://www.tio.ch/ticino/cronaca/1966244/gravesano-bioggio-traffico-furgone-repdns-text-tio-ch",
+        "date": "Tue, 01 Dec 2026 16:27:30 +0100",
+        "category": "TRAFFICO",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0uk.jpg?v=3"
       },
       {
-        "title": "Prima l'incidente, poi qualche passo e quindi la caduta nella Tresa",
-        "description": "Un testimone ha aiutato a chiarire i dettagli dell'incidente di venerdì sera, costato la vita a un 23enne",
-        "link": "https://www.tio.ch/ticino/cronaca/1966180/prima-l-incidente-poi-qualche-passo-e-quindi-la-caduta-nella-tresa",
-        "date": "Tue, 01 Dec 2026 15:18:51 +0100",
-        "category": "CONFINE",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0rk.jpg?v=1"
+        "title": "Turismo e mobilità sostenibile, premiate sette neo-diplomate della SSSAT",
+        "description": "La menzione speciale premia una proposta per le aree camper, sottolineando l’importanza delle infrastrutture flessibili per il turismo responsabile nel territori",
+        "link": "https://www.tio.ch/ticino/attualita/1966242/turismo-ticino-mobilita-sssat-dipl-sss-neo-diplomate-sette",
+        "date": "Tue, 01 Dec 2026 16:25:56 +0100",
+        "category": "CANTONE",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0u8.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-12-01T15:00:54.930166+00:00",
+    "updatedAt": "2026-12-01T16:30:07.478124+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -1252,7 +1252,7 @@
         "coord_y": "1152444",
         "location_id": "100300",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1341,16 +1341,16 @@
         "coord_y": "1118423",
         "location_id": "120100",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
             "date_iso": "2026-12-01",
-            "weather_description": "symbol_id_35",
+            "weather_description": "symbol_id_3",
             "temp_high": 8,
             "weekday": "Heute",
-            "temp_low": 2,
-            "weather_symbol_id": 35
+            "temp_low": 1,
+            "weather_symbol_id": 3
           },
           {
             "date": "2 dicembre 2026",
@@ -1358,7 +1358,7 @@
             "weather_description": "symbol_id_35",
             "temp_high": 5,
             "weekday": "mercoledì",
-            "temp_low": 1,
+            "temp_low": 0,
             "weather_symbol_id": 35
           },
           {
@@ -1430,7 +1430,7 @@
         "coord_y": "1119910",
         "location_id": "195000",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1453,11 +1453,11 @@
           {
             "date": "3 dicembre 2026",
             "date_iso": "2026-12-03",
-            "weather_description": "symbol_id_35",
-            "temp_high": 6,
+            "weather_description": "symbol_id_3",
+            "temp_high": 5,
             "weekday": "giovedì",
-            "temp_low": 0,
-            "weather_symbol_id": 35
+            "temp_low": 1,
+            "weather_symbol_id": 3
           },
           {
             "date": "4 dicembre 2026",
@@ -1519,16 +1519,16 @@
         "coord_y": "1202399",
         "location_id": "300400",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
             "date_iso": "2026-12-01",
-            "weather_description": "symbol_id_3",
+            "weather_description": "symbol_id_35",
             "temp_high": 5,
             "weekday": "Heute",
             "temp_low": 0,
-            "weather_symbol_id": 3
+            "weather_symbol_id": 35
           },
           {
             "date": "2 dicembre 2026",
@@ -1545,7 +1545,7 @@
             "weather_description": "symbol_id_35",
             "temp_high": 4,
             "weekday": "giovedì",
-            "temp_low": -1,
+            "temp_low": -2,
             "weather_symbol_id": 35
           },
           {
@@ -1608,7 +1608,7 @@
         "coord_y": "1267348",
         "location_id": "400100",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1658,11 +1658,11 @@
           {
             "date": "6 dicembre 2026",
             "date_iso": "2026-12-06",
-            "weather_description": "symbol_id_2",
+            "weather_description": "symbol_id_3",
             "temp_high": 2,
             "weekday": "domenica",
             "temp_low": -2,
-            "weather_symbol_id": 2
+            "weather_symbol_id": 3
           },
           {
             "date": "7 dicembre 2026",
@@ -1697,7 +1697,7 @@
         "coord_y": "1211120",
         "location_id": "600300",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1786,7 +1786,7 @@
         "coord_y": "1096327",
         "location_id": "690000",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1836,11 +1836,11 @@
           {
             "date": "6 dicembre 2026",
             "date_iso": "2026-12-06",
-            "weather_description": "symbol_id_3",
+            "weather_description": "symbol_id_2",
             "temp_high": 7,
             "weekday": "domenica",
             "temp_low": 1,
-            "weather_symbol_id": 3
+            "weather_symbol_id": 2
           },
           {
             "date": "7 dicembre 2026",
@@ -1875,7 +1875,7 @@
         "coord_y": "1191534",
         "location_id": "700000",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1883,7 +1883,7 @@
             "weather_description": "symbol_id_1",
             "temp_high": 6,
             "weekday": "Heute",
-            "temp_low": -3,
+            "temp_low": -2,
             "weather_symbol_id": 1
           },
           {
@@ -1892,17 +1892,17 @@
             "weather_description": "symbol_id_1",
             "temp_high": 6,
             "weekday": "mercoledì",
-            "temp_low": -3,
+            "temp_low": -2,
             "weather_symbol_id": 1
           },
           {
             "date": "3 dicembre 2026",
             "date_iso": "2026-12-03",
-            "weather_description": "symbol_id_3",
+            "weather_description": "symbol_id_26",
             "temp_high": 6,
             "weekday": "giovedì",
             "temp_low": -2,
-            "weather_symbol_id": 3
+            "weather_symbol_id": 26
           },
           {
             "date": "4 dicembre 2026",
@@ -1910,7 +1910,7 @@
             "weather_description": "symbol_id_1",
             "temp_high": 6,
             "weekday": "venerdì",
-            "temp_low": -1,
+            "temp_low": 0,
             "weather_symbol_id": 1
           },
           {
@@ -1964,7 +1964,7 @@
         "coord_y": "1247414",
         "location_id": "800100",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -1981,7 +1981,7 @@
             "weather_description": "symbol_id_27",
             "temp_high": 5,
             "weekday": "mercoledì",
-            "temp_low": 1,
+            "temp_low": 0,
             "weather_symbol_id": 27
           },
           {
@@ -1990,7 +1990,7 @@
             "weather_description": "symbol_id_35",
             "temp_high": 4,
             "weekday": "giovedì",
-            "temp_low": 1,
+            "temp_low": 0,
             "weather_symbol_id": 35
           },
           {
@@ -1999,7 +1999,7 @@
             "weather_description": "symbol_id_3",
             "temp_high": 3,
             "weekday": "venerdì",
-            "temp_low": 1,
+            "temp_low": 0,
             "weather_symbol_id": 3
           },
           {
@@ -2053,7 +2053,7 @@
         "coord_y": "1254370",
         "location_id": "900000",
         "location_type": "city",
-        "timestamp": 1796136007,
+        "timestamp": 1796141409,
         "forecasts": [
           {
             "date": "1 dicembre 2026",
@@ -2076,20 +2076,20 @@
           {
             "date": "3 dicembre 2026",
             "date_iso": "2026-12-03",
-            "weather_description": "symbol_id_35",
+            "weather_description": "symbol_id_3",
             "temp_high": 3,
             "weekday": "giovedì",
             "temp_low": -1,
-            "weather_symbol_id": 35
+            "weather_symbol_id": 3
           },
           {
             "date": "4 dicembre 2026",
             "date_iso": "2026-12-04",
-            "weather_description": "symbol_id_35",
+            "weather_description": "symbol_id_28",
             "temp_high": 0,
             "weekday": "venerdì",
             "temp_low": -2,
-            "weather_symbol_id": 35
+            "weather_symbol_id": 28
           },
           {
             "date": "5 dicembre 2026",
@@ -2130,28 +2130,100 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T15:00:54.930166+00:00",
-    "version": "20261201_1440"
+    "updatedAt": "2026-12-01T16:30:07.478124+00:00",
+    "version": "20261201_1610"
   },
   "swissWeatherError": false,
   "traffic": {
     "items": [
       {
         "id": "Viasuisser_FAVM/671690_TIC-Viasuisse/1",
-        "text": "A2 - S. Gottardo direzione Chiasso tra Chiasso e frontiera Chiasso Brogeda colonna, traffico congestionato",
+        "text": "A2 - S. Gottardo direzione Chiasso tra l'area di servizio di Coldrerio e frontiera Chiasso Brogeda colonna, traffico congestionato",
         "location": "A2 - S. Gottardo direzione Chiasso",
         "road": "A2",
         "category": 12,
-        "changedAt": "2026-12-01T15:59:11+01:00",
+        "changedAt": "2026-12-01T17:17:06+01:00",
+        "priority": 0
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2524892_TIC-Viasuisse/1",
+        "text": "Agno direzione Melide - tra Morcote in Olivella e Melide colonna, traffico congestionato",
+        "location": "Agno direzione Melide",
+        "road": "TI",
+        "category": 12,
+        "changedAt": "2026-12-01T17:16:10+01:00",
+        "priority": 0
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2524880_TIC-Viasuisse/1",
+        "text": "Via San Giorgio - tra Vernate e Magliaso colonna, traffico congestionato",
+        "location": "Via San Giorgio",
+        "road": "TI",
+        "category": 12,
+        "changedAt": "2026-12-01T17:00:40+01:00",
         "priority": 0
       },
       {
         "id": "Viasuisser_Viasuisse/2524811_TIC-Viasuisse/1",
-        "text": "398 - Lamone direzione Luino tra Agno e Ponte Tresa traffico fortemente rallentato, traffico congestionato",
-        "location": "398 - Lamone direzione Luino",
-        "road": "398",
+        "text": "Lugano Paradiso direzione Luino - tra Agnuzzo e Ponte Tresa traffico fortemente rallentato, traffico congestionato",
+        "location": "Lugano Paradiso direzione Luino",
+        "road": "TI",
         "category": 13,
-        "changedAt": "2026-12-01T15:54:22+01:00",
+        "changedAt": "2026-12-01T16:59:50+01:00",
+        "priority": 1
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2524879_TIC-Viasuisse/1",
+        "text": "399 - Lugano, Via San Gottardo a Via Zurigo tra Via Clemente Maraini e Piazza Molino Nuovo colonna, traffico congestionato",
+        "location": "399 - Lugano, Via San Gottardo a Via Zurigo",
+        "road": "399",
+        "category": 12,
+        "changedAt": "2026-12-01T16:59:18+01:00",
+        "priority": 0
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2524877_TIC-Viasuisse/1",
+        "text": "Lugano, Via Trevano - tra Via Beltramina e Via Sonvico colonna, traffico congestionato",
+        "location": "Lugano, Via Trevano",
+        "road": "TI",
+        "category": 12,
+        "changedAt": "2026-12-01T16:58:37+01:00",
+        "priority": 0
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2524854_TIC-Viasuisse/1",
+        "text": "H2 - tra Cadempino e Vezia traffico fortemente rallentato, traffico congestionato",
+        "location": "H2 - tra Cadempino e Vezia traffico fortemente rallentato, traffico congestionato",
+        "road": "H2",
+        "category": 13,
+        "changedAt": "2026-12-01T16:46:09+01:00",
+        "priority": 1
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2524853_TIC-Viasuisse/1",
+        "text": "Via Campagna Adorna, Mendrisio direzione Chiasso - tra Mendrisio e Genestrerio colonna, traffico congestionato",
+        "location": "Via Campagna Adorna, Mendrisio direzione Chiasso",
+        "road": "TI",
+        "category": 12,
+        "changedAt": "2026-12-01T16:44:36+01:00",
+        "priority": 0
+      },
+      {
+        "id": "Viasuisser_FAVM/671717_TIC-Viasuisse/1",
+        "text": "A2 - S. Gottardo direzione Chiasso tra  Lugano Nord e la galleria San Nicolao colonna, traffico congestionato",
+        "location": "A2 - S. Gottardo direzione Chiasso",
+        "road": "A2",
+        "category": 12,
+        "changedAt": "2026-12-01T16:28:06+01:00",
+        "priority": 0
+      },
+      {
+        "id": "Viasuisser_FAVM/671707_TIC-Viasuisse/1",
+        "text": "Riazzino direzione Cadenazzo - tra Quartino e Cadenazzo traffico fortemente rallentato, traffico congestionato",
+        "location": "Riazzino direzione Cadenazzo",
+        "road": "TI",
+        "category": 13,
+        "changedAt": "2026-12-01T16:01:23+01:00",
         "priority": 1
       },
       {
@@ -2171,82 +2243,10 @@
         "category": 13,
         "changedAt": "2026-12-01T15:13:18+01:00",
         "priority": 1
-      },
-      {
-        "id": "Viasuisser_FAVM/671683_TIC-Viasuisse/1",
-        "text": "A24 - Mendrisio direzione Stabio tra Mendrisio e Stabio traffico fortemente rallentato, traffico congestionato",
-        "location": "A24 - Mendrisio direzione Stabio",
-        "road": "A24",
-        "category": 13,
-        "changedAt": "2026-12-01T14:05:32+01:00",
-        "priority": 1
-      },
-      {
-        "id": "Viasuisser_Viasuisse/2520169_TIC-Viasuisse/1",
-        "text": "Disentis/Mustér - Biasca - tra Disentis/Mustér e Campra in Camperio in entrambe le direzioni neve sulla strada",
-        "location": "Disentis/Mustér",
-        "road": "TI",
-        "category": 21,
-        "changedAt": "2026-12-01T14:01:47+01:00",
-        "priority": 4
-      },
-      {
-        "id": "Viasuisser_Viasuisse/2523590_TIC-Viasuisse/1",
-        "text": "Ponte Vecchio - tra Giubiasco e Camorino in entrambe le direzioni chiusa, lavori stradali, seguire deviazione locale, fino a 18.12.2026",
-        "location": "Ponte Vecchio",
-        "road": "TI",
-        "category": 11,
-        "changedAt": "2026-11-26T09:34:12+01:00",
-        "priority": 3
-      },
-      {
-        "id": "Viasuisser_Viasuisse/2521987_TIC-Viasuisse/1",
-        "text": "Gandria, Via Raccord - uscita di località problemi di traffico, lavori stradali, corsie strette, fino a 18.12.2026 17:00",
-        "location": "Gandria, Via Raccord",
-        "road": "TI",
-        "category": 31,
-        "changedAt": "2026-11-20T19:13:19+01:00",
-        "priority": 5
-      },
-      {
-        "id": "Viasuisser_Viasuisse/2521873_TIC-Viasuisse/1",
-        "text": "Cassarate, Via Giulio Vicari - a Cassarate in entrambe le direzioni problemi di traffico, lavori stradali, corsie strette, fino a 18.12.2026 16:00",
-        "location": "Cassarate, Via Giulio Vicari",
-        "road": "TI",
-        "category": 31,
-        "changedAt": "2026-11-20T15:51:49+01:00",
-        "priority": 5
-      },
-      {
-        "id": "Viasuisser_FAVM/667882_TIC-Viasuisse/1",
-        "text": "A2 - Chiasso direzione S. Gottardo tra Faido e Quinto problemi di traffico per 0.8 km, lavori stradali durante il giorno, corsie strette, carreggiata ridotta a due corsie, limite temporaneo di larghezza di 8.60 m, fino a venerdì, lun - ven tra 07:30 e 17:30 - ID120033",
-        "location": "A2 - Chiasso direzione S. Gottardo",
-        "road": "A2",
-        "category": 31,
-        "changedAt": "2026-11-17T07:43:30+01:00",
-        "priority": 5
-      },
-      {
-        "id": "Viasuisser_FAVM/667662_TIC-Viasuisse/1",
-        "text": "A2 - Chiasso direzione S. Gottardo tra  Lugano Nord e Rivera problemi di traffico, lavori stradali durante il giorno per 1.5 km, corsia d'emergenza chiusa, limite temporaneo di larghezza di 7.50 m, fino a 12.02.2027, tra 07:30 e 17:30 - ID119991",
-        "location": "A2 - Chiasso direzione S. Gottardo",
-        "road": "A2",
-        "category": 31,
-        "changedAt": "2026-11-16T13:14:26+01:00",
-        "priority": 5
-      },
-      {
-        "id": "Viasuisser_FAVM/666916_TIC-Viasuisse/1",
-        "text": "A2 - Chiasso direzione S. Gottardo tra  Lugano Nord e Rivera problemi di traffico, lavori stradali durante il giorno per 1.5 km, corsia d'emergenza chiusa, limite temporaneo di larghezza di 7.50 m, fino a venerdì, tra 07:30 e 17:00 - ID119833",
-        "location": "A2 - Chiasso direzione S. Gottardo",
-        "road": "A2",
-        "category": 31,
-        "changedAt": "2026-11-12T16:24:08+01:00",
-        "priority": 5
       }
     ],
-    "total": 34,
-    "updatedAt": "2026-12-01T15:00:54.930166+00:00",
+    "total": 42,
+    "updatedAt": "2026-12-01T16:30:07.478124+00:00",
     "source": "Viasuisse"
   }
 }
