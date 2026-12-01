@@ -3,8 +3,8 @@
     "current": {
       "icon": 1,
       "iconV2": 1,
-      "temperature": 7.3,
-      "time": 1796132400000
+      "temperature": 7.4,
+      "time": 1796133000000
     },
     "forecast": [
       {
@@ -48,7 +48,7 @@
         "temperatureMin": 1
       }
     ],
-    "updatedAt": "2026-12-01T13:48:01.422554+00:00"
+    "updatedAt": "2026-12-01T13:54:51.163185+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,7 +1203,7 @@
       }
     ],
     "model": "202612011300",
-    "updatedAt": "2026-12-01T13:48:01.453508+00:00"
+    "updatedAt": "2026-12-01T13:54:51.237027+00:00"
   },
   "weekError": false,
   "news": {
@@ -1217,23 +1217,23 @@
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0sd.jpg?v=1"
       },
       {
-        "title": "Ousmane Sonko condannato all'ergastolo",
-        "description": "Il tribunale lo ha riconosciuto colpevole di omicidi multipli, stupri, torture e altri reati come crimini contro l'umanità. Ha inoltre concesso risarcimenti alle vittime.",
-        "link": "https://www.tio.ch/ticino/cronaca/1966208/sonko-tribunale-crimini-ousman-ousmane",
-        "date": "Tue, 01 Dec 2026 14:08:58 +0100",
-        "category": "SVIZZERA",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0sa.jpg?v=1"
-      },
-      {
         "title": "Conferenza dell'OSCE. «Ma la presidente da che parte sta?»",
         "description": "La consigliera di Stato Marina Carobbio ha portato stamane il saluto istituzionale alla conferenza alternativa \"Pace e sicurezza: quello che la conferenza ufficiale dell’OSCE non dice\". La Lega interroga il Governo",
         "link": "https://www.tio.ch/ticino/cronaca/1966189/conferenza-dell-osce-ma-la-presidente-da-che-parte-sta",
         "date": "Tue, 01 Dec 2026 12:38:36 +0100",
         "category": "CANTONE",
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0rr.jpg?v=1"
+      },
+      {
+        "title": "Fusione in Calanca, quattro serate per i cittadini",
+        "description": "I risultati preliminari dello studio saranno presentati nei singoli comuni di Buseno, Calanca, Rossa e Santa Maria in Calanca",
+        "link": "https://www.tio.ch/ticino/attualita/1966184/fusione-in-calanca-quattro-serate-per-i-cittadini",
+        "date": "Tue, 01 Dec 2026 12:15:53 +0100",
+        "category": "CALANCA (GR)",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0rn.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-12-01T13:48:01.422554+00:00",
+    "updatedAt": "2026-12-01T13:54:51.163185+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -2130,7 +2130,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T13:48:01.422554+00:00",
+    "updatedAt": "2026-12-01T13:54:51.163185+00:00",
     "version": "20261201_1340"
   },
   "swissWeatherError": false,
@@ -2246,7 +2246,7 @@
       }
     ],
     "total": 31,
-    "updatedAt": "2026-12-01T13:48:01.422554+00:00",
+    "updatedAt": "2026-12-01T13:54:51.163185+00:00",
     "source": "Viasuisse"
   }
 }
