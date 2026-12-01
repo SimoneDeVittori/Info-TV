@@ -6,7 +6,7 @@ export const windows = [
  [3,"Chi ha spento la candela?","Il collega soffia sulla candela e solleva una nuvola di farina davanti alla renna.",72,126,'135706543201','1641'],
  [4,"La coda con il fiocco","Un collega scopre di aver annodato il fiocco alla coda della volpe.",69,190,'5313520614641','1461'],
  [7,"Pattini al contrario","Sul lago ghiacciato un collega guarda il pinguino che porta i pattini sulle ali.",74,185,'3458532054321','2451'],
- [8,"Una lettera per la postina","La collega spunta da una busta gigante mentre il pettirosso porta un francobollo.",70,155,'135683056531','1645'],
+ [8,"Il francobollo in fuga","Il collega con il cappellino beige spunta dalla busta gigante e cerca di raggiungere il francobollo nel becco del pettirosso.",70,155,'135683056531','1645'],
  [9,"Sotto la campana","Il collega solleva una campana per vedere chi gli ha suonato in testa.",72,180,'5853531465421','1514'],
  [10,"Una renna tutta illuminata","Le lucine del collega si accendono tutte sulla renna accanto all’abete spoglio.",65,138,'135606853201','1461'],
  [11,"La pallina indiscreta","Un collega con gli occhiali scopre il proprio naso ingigantito in una pallina rossa.",69,168,'853565034321','1561'],
