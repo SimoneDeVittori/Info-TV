@@ -3,7 +3,7 @@ export const ADVENT_SCREEN = -24;
 export const windows = [
  [1,"Una stella di troppo","Un collega sbuca da una stella dorata troppo grande per il piccolo abete.",74,166,'1358087653501','1451'],
  [2,"Mille franchi in volo","Il collega con il cappellino beige spunta dalla busta gigante e cerca di raggiungere la banconota da 1000 franchi nel becco del pettirosso.",67,196,'1155153654321','1541'],
- [3,"Un regalo da curling","Gli undici colleghi seguono sul ghiaccio una pietra da curling incartata come un regalo di Natale.",72,126,'135706543201','1641'],
+ [3,"Il fiocco di Natale","Gli undici colleghi in maglione natalizio avvolgono un enorme regalo davanti all’albero. Il nastro rosso finisce anche intorno alle loro braccia.",72,126,'135706543201','1641'],
  [4,"La coda con il fiocco","Un collega scopre di aver annodato il fiocco alla coda della volpe.",69,190,'5313520614641','1461'],
  [7,"Pattini al contrario","Sul lago ghiacciato un collega guarda il pinguino che porta i pattini sulle ali.",74,185,'3458532054321','2451'],
  [8,"Consegna fuori binario","Un collega guida un trenino carico di regali con le ginocchia sotto il mento.",70,155,'135683056531','1645'],
