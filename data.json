@@ -3,8 +3,8 @@
     "current": {
       "icon": 1,
       "iconV2": 1,
-      "temperature": 7.2,
-      "time": 1796131800000
+      "temperature": 7.3,
+      "time": 1796132400000
     },
     "forecast": [
       {
@@ -48,7 +48,7 @@
         "temperatureMin": 1
       }
     ],
-    "updatedAt": "2026-12-01T13:40:42.852888+00:00"
+    "updatedAt": "2026-12-01T13:48:01.422554+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,7 +1203,7 @@
       }
     ],
     "model": "202612011300",
-    "updatedAt": "2026-12-01T13:40:42.879071+00:00"
+    "updatedAt": "2026-12-01T13:48:01.453508+00:00"
   },
   "weekError": false,
   "news": {
@@ -1233,7 +1233,7 @@
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p0rr.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-12-01T13:40:42.852888+00:00",
+    "updatedAt": "2026-12-01T13:48:01.422554+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -2130,7 +2130,7 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-01T13:40:42.852888+00:00",
+    "updatedAt": "2026-12-01T13:48:01.422554+00:00",
     "version": "20261201_1340"
   },
   "swissWeatherError": false,
@@ -2246,7 +2246,7 @@
       }
     ],
     "total": 31,
-    "updatedAt": "2026-12-01T13:40:42.852888+00:00",
+    "updatedAt": "2026-12-01T13:48:01.422554+00:00",
     "source": "Viasuisse"
   }
 }
