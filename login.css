@@ -12,3 +12,6 @@
 .site-signout{position:fixed;bottom:14px;left:18px;z-index:50;padding:10px 16px;border:1px solid #d7dde1;border-radius:9px;background:#fff;color:#53616c;font:14px Arial,sans-serif;opacity:0;pointer-events:none;transition:opacity .15s}
 .auth-tools-visible .site-signout,.site-signout:focus-visible{opacity:1;pointer-events:auto}
 @media(max-width:480px){.auth-screen{padding:16px}.auth-card{padding:26px;box-shadow:none}.site-signout{bottom:10px;left:10px}}
+
+html.dashboard-cursor-idle,html.dashboard-cursor-idle *{cursor:none!important}
+html.dashboard-cursor-idle .google-map-sequence iframe{pointer-events:none!important}

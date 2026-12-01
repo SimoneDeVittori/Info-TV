@@ -52,10 +52,28 @@ async function openDashboard(){
   signout.setAttribute("aria-label","Esci dall'area riservata");
   signout.addEventListener("click",()=>{clearAccess();window.location.reload()});
   document.body.append(signout);
-  let timer;
-  const show=()=>{document.body.classList.add("auth-tools-visible");clearTimeout(timer);timer=setTimeout(()=>document.body.classList.remove("auth-tools-visible"),3500)};
-  document.addEventListener("pointermove",show,{passive:true});
-  document.addEventListener("keydown",event=>{if(event.key==="Tab")show()});
+  const page=document.documentElement;
+  let timer,lastX,lastY;
+  function hideWhenIdle(){
+   clearTimeout(timer);
+   timer=setTimeout(()=>{
+    page.classList.add("dashboard-cursor-idle");
+    document.body.classList.remove("auth-tools-visible");
+   },3500);
+  }
+  function showControls(){
+   page.classList.remove("dashboard-cursor-idle");
+   document.body.classList.add("auth-tools-visible");
+   hideWhenIdle();
+  }
+  document.addEventListener(window.PointerEvent?"pointermove":"mousemove",event=>{
+   if(event.clientX===lastX&&event.clientY===lastY)return;
+   lastX=event.clientX;
+   lastY=event.clientY;
+   showControls();
+  },{passive:true,capture:true});
+  document.addEventListener("keydown",event=>{if(event.key==="Tab")showControls()});
+  hideWhenIdle();
  }catch{
   document.getElementById("root").innerHTML='<div class="auth-screen"><div class="auth-card"><h1>Caricamento non riuscito</h1><p>Ricarica la pagina per riprovare.</p><button class="auth-submit" type="button" id="auth-reload">Ricarica</button></div></div>';
   document.getElementById("auth-reload").addEventListener("click",()=>window.location.reload());
