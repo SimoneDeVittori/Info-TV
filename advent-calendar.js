@@ -7,7 +7,7 @@ export const windows = [
  [4,"La coda con il fiocco","Un collega scopre di aver annodato il fiocco alla coda della volpe.",69,190,'5313520614641','1461'],
  [7,"Pattini al contrario","Sul lago ghiacciato un collega guarda il pinguino che porta i pattini sulle ali.",74,185,'3458532054321','2451'],
  [8,"Consegna fuori binario","Un collega guida un trenino carico di regali con le ginocchia sotto il mento.",70,155,'135683056531','1645'],
- [9,"Sotto la campana","Il collega solleva una campana per vedere chi gli ha suonato in testa.",72,180,'5853531465421','1514'],
+ [9,"Il braccio infiocchettato","Il collega guarda sorridendo il suo braccio avvolto nella rete dorata degli abeti, con un fiocco rosso e una pallina di Natale.",72,180,'5853531465421','1514'],
  [10,"L’albero con gli stivali","Un collega sbuca dall’abete addobbato, con la stella in mano e gli scarponi nella neve.",65,138,'135606853201','1461'],
  [11,"La pallina indiscreta","Un collega con gli occhiali scopre il proprio naso ingigantito in una pallina rossa.",69,168,'853565034321','1561'],
  [14,"Il naso in prestito","Un coniglio tira la carota mentre il collega sistema il naso del pupazzo di neve.",67,175,'1133558065421','1451'],
