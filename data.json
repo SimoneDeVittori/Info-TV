@@ -3,8 +3,8 @@
     "current": {
       "icon": 101,
       "iconV2": 101,
-      "temperature": 5.7,
-      "time": 1796315400000
+      "temperature": 5.3,
+      "time": 1796316000000
     },
     "forecast": [
       {
@@ -48,7 +48,7 @@
         "temperatureMin": 0
       }
     ],
-    "updatedAt": "2026-12-03T16:38:44.077480+00:00"
+    "updatedAt": "2026-12-03T16:43:42.142792+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -1203,7 +1203,7 @@
       }
     ],
     "model": "202612031600",
-    "updatedAt": "2026-12-03T16:38:44.104104+00:00"
+    "updatedAt": "2026-12-03T16:43:42.391790+00:00"
   },
   "weekError": false,
   "news": {
@@ -1233,7 +1233,7 @@
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p1g2.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-12-03T16:38:44.077480+00:00",
+    "updatedAt": "2026-12-03T16:43:42.142792+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -1252,7 +1252,7 @@
         "coord_y": "1152444",
         "location_id": "100300",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -1341,7 +1341,7 @@
         "coord_y": "1118423",
         "location_id": "120100",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -1430,7 +1430,7 @@
         "coord_y": "1119910",
         "location_id": "195000",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -1519,7 +1519,7 @@
         "coord_y": "1202399",
         "location_id": "300400",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -1608,7 +1608,7 @@
         "coord_y": "1267348",
         "location_id": "400100",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -1697,7 +1697,7 @@
         "coord_y": "1211120",
         "location_id": "600300",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -1786,7 +1786,7 @@
         "coord_y": "1096327",
         "location_id": "690000",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -1875,7 +1875,7 @@
         "coord_y": "1191534",
         "location_id": "700000",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -1964,7 +1964,7 @@
         "coord_y": "1247414",
         "location_id": "800100",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -2053,7 +2053,7 @@
         "coord_y": "1254370",
         "location_id": "900000",
         "location_type": "city",
-        "timestamp": 1796314208,
+        "timestamp": 1796316008,
         "forecasts": [
           {
             "date": "3 dicembre 2026",
@@ -2130,8 +2130,8 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-03T16:38:44.077480+00:00",
-    "version": "20261203_1610"
+    "updatedAt": "2026-12-03T16:43:42.142792+00:00",
+    "version": "20261203_1640"
   },
   "swissWeatherError": false,
   "traffic": {
@@ -2246,7 +2246,7 @@
       }
     ],
     "total": 54,
-    "updatedAt": "2026-12-03T16:38:44.077480+00:00",
+    "updatedAt": "2026-12-03T16:43:42.142792+00:00",
     "source": "Viasuisse"
   }
 }
