@@ -4,7 +4,7 @@ export const windows = [
  [1,"Una stella di troppo","Un collega sbuca da una stella dorata troppo grande per il piccolo abete.",74,166,'1358087653501','1451'],
  [2,"Mille franchi in volo","Il collega con il cappellino beige spunta dalla busta gigante e cerca di raggiungere la banconota da 1000 franchi nel becco del pettirosso.",67,196,'1155153654321','1541'],
  [3,"Il salvataggio del guanto","Due colleghi cercano di liberare Babbo Natale dal camino e gli sfilano il guanto.",72,126,'135706543201','1641'],
- [4,"La coda con il fiocco","Un collega scopre di aver annodato il fiocco alla coda della volpe.",69,190,'5313520614641','1461'],
+ [4,"Il panettone capocuoco","Il collega in grembiule rosso presenta un panettone gigante che indossa il suo cappello da cuoco.",69,190,'5313520614641','1461'],
  [7,"Pattini al contrario","Sul lago ghiacciato un collega guarda il pinguino che porta i pattini sulle ali.",74,185,'3458532054321','2451'],
  [8,"Il naso in prestito","Un coniglio tira la carota mentre il collega sistema il naso del pupazzo di neve.",70,155,'135683056531','1645'],
  [9,"Il braccio infiocchettato","Il collega guarda sorridendo il suo braccio avvolto nella rete dorata degli abeti, con un fiocco rosso e una pallina di Natale.",72,180,'5853531465421','1514'],
