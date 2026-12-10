@@ -1,7 +1,7 @@
 import {observeWeather,selectWeather} from './live-weather.js';
 import {ADVENT_SCREEN,scheduledAdvent} from './advent-calendar.js?v=20261130-avvento-cartoline';
 import './advent-player.js?v=20261130-avvento-cartoline';
-import {PLAN_FILE,PLAN_METADATA,renderWorkPlanPdf,NEXT_PLAN_FILE,NEXT_PLAN_METADATA,renderNextPlanPdf,isNextPlanAvailable,NEXT_PLAN_AVAILABLE_LABEL,planRotation,planTableLayout,isCurrentPlanPreview,isNextPlanPreview,getPlanState} from './plan-pdf.js?v=20261130-avvento-cartoline';
+import {isPlanOnly,PLAN_FILE,PLAN_METADATA,renderWorkPlanPdf,NEXT_PLAN_FILE,NEXT_PLAN_METADATA,renderNextPlanPdf,isNextPlanAvailable,NEXT_PLAN_AVAILABLE_LABEL,planRotation,planTableLayout,isCurrentPlanPreview,isNextPlanPreview,getPlanState} from './plan-pdf.js?v=20261210-piano';
 'use client';
 import {useEffect,useLayoutEffect,useState,useRef,createElement as rainElement} from 'react';
 import {Cloud,Sun,CloudSun,CloudRain,CloudLightning,Snowflake,Droplets} from 'lucide-react';
@@ -295,7 +295,7 @@ function renderPlanReleaseNote(state){
    h('circle',{cx:12,cy:12,r:9}),h('path',{d:'M12 11v6'}),h('circle',{cx:12,cy:7.5,r:1,fill:'currentColor',stroke:'none'})),
   h('div',{className:'plan-release-copy'},h('strong',null,'Piano di '+state.upcomingMonthName),h('span',null,'Uscita: '+date)));
 }
-function renderWorkPlan(now,nextMonth=false){
+function renderWorkPlan(now,nextMonth=false,plain=false){
  const state=getPlanState(now||new Date());
  const entry=nextMonth?state.upcoming:state.current;
  if(!entry)return rainElement('p',{className:'empty'},'Piano di '+(nextMonth?state.upcomingMonthName:state.currentMonthName)+' non ancora disponibile');
@@ -307,18 +307,18 @@ function renderWorkPlan(now,nextMonth=false){
  const period=String(meta.year)+'-'+String(meta.month).padStart(2,'0');
  const current=day.slice(0,7)===period?Number(day.slice(-2)):0;
  const h=rainElement;
- return h('div',{className:meta.month===12?'work-plan december-plan':meta.month===1?'work-plan january-plan':'work-plan',role:'img','aria-label':'Piano dei turni '+meta.title+(nextMonth?'':'. Aggiornato al '+meta.updated)+(current?'. Giorno '+current+' evidenziato':'')},
+ return h('div',{className:plain?'work-plan':meta.month===12?'work-plan december-plan':meta.month===1?'work-plan january-plan':'work-plan',role:'img','aria-label':'Piano dei turni '+meta.title+(nextMonth||plain?'':'. Aggiornato al '+meta.updated)+(current&&!plain?'. Giorno '+current+' evidenziato':'')},
  h(WorkPlanStage,null,
- nextMonth?null:renderPlanReleaseNote(state),
+ plain||nextMonth?null:renderPlanReleaseNote(state),
  h('div',{className:'plan-pdf-surface',style:{left:layout.left/1672*100+'%',width:layout.width/1672*100+'%',top:layout.top/941*100+'%',height:layout.height/941*100+'%'},'data-status':'loading'},
  h('canvas',{key:file.url,ref:renderer,'aria-label':'Tabella del piano '+meta.title}),
  h('span',{className:'plan-pdf-loading'},'Caricamento del piano…'),
  h('a',{className:'plan-pdf-error',href:file.url,target:'_blank',rel:'noreferrer'},'Apri il piano PDF')),
- renderPlanSeason(meta.month,meta.year,now||new Date()),
- h('div',{className:'plan-month-title',style:{'--month-start':colors[0],'--month-end':colors[1],'--plan-month-font':(meta.name.length>8?'6.7':'7.5')+'cqw'},'aria-hidden':true},h('span',{className:'plan-month-name'},meta.name.toUpperCase()),h('span',{className:'plan-month-year'},String(meta.year))),
- h('svg',{className:'work-plan-overlay',viewBox:'0 0 1672 941','aria-hidden':true,preserveAspectRatio:'none'},
+ plain?null:renderPlanSeason(meta.month,meta.year,now||new Date()),
+ h('div',{className:'plan-month-title',style:{'--month-start':colors[0],'--month-end':colors[1],'--plan-month-font':(meta.name.length>8?'6.7':'7.5')+'cqw'},'aria-hidden':true},h('span',{className:'plan-month-name'},meta.name.toUpperCase()),plain?null:h('span',{className:'plan-month-year'},String(meta.year))),
+ plain?null:h('svg',{className:'work-plan-overlay',viewBox:'0 0 1672 941','aria-hidden':true,preserveAspectRatio:'none'},
  nextMonth?null:h('text',{className:'plan-updated-text',transform:'translate(198 750) rotate(-90)',textAnchor:'start',fontSize:28,fontWeight:700,fontFamily:'Arial, sans-serif',fill:'#454545'},'AGGIORNATO '+age),
- current?h('rect',{className:'plan-today-highlight',x:layout.left+(crop.dayStart-crop.x+(current-1)*crop.dayStep)/crop.width*layout.width,y:layout.top+layout.height/crop.height,width:crop.dayStep/crop.width*layout.width,height:(crop.bottom-crop.y-1)/crop.height*layout.height,fill:'#f09600',fillOpacity:0.22,stroke:'#e86b00',strokeOpacity:0.7,strokeWidth:1.5,pointerEvents:'none'}):null),current?renderDayPop(file,crop,current,layout):null));
+ current?h('rect',{className:'plan-today-highlight',x:layout.left+(crop.dayStart-crop.x+(current-1)*crop.dayStep)/crop.width*layout.width,y:layout.top+layout.height/crop.height,width:crop.dayStep/crop.width*layout.width,height:(crop.bottom-crop.y-1)/crop.height*layout.height,fill:'#f09600',fillOpacity:0.22,stroke:'#e86b00',strokeOpacity:0.7,strokeWidth:1.5,pointerEvents:'none'}):null),current&&!plain?renderDayPop(file,crop,current,layout):null));
 }
 
 function isPhoneDisplay(){return window.matchMedia("(pointer: coarse) and (max-width: 600px), (pointer: coarse) and (max-height: 600px)").matches;}
@@ -550,20 +550,25 @@ export default function Home(){
  const liveNews=useLiveTio();
  const [phone,setPhone]=useState(()=>isPhoneDisplay());
  const pull=usePhonePullRefresh(phone);
- const [now,setNow]=useState<Date|null>(null);const [page,setPage]=useState(()=>isMedicalStudioPreview()?5:isCurrentPlanPreview()?1:isNextPlanPreview()?(isNextPlanAvailable()?4:1):0);const [snapshot,setData]=useState<any>({});const [failed,setFailed]=useState(false);const [controls,setControls]=useState(false);
+ const [now,setNow]=useState<Date|null>(null);const [rotationPage,setPage]=useState(()=>isMedicalStudioPreview()?5:isCurrentPlanPreview()?1:isNextPlanPreview()?(isNextPlanAvailable()?4:1):0);const [snapshot,setData]=useState<any>({});const [failed,setFailed]=useState(false);const [controls,setControls]=useState(false);
  useEffect(()=>{const resize=()=>{document.documentElement.style.setProperty('--tv-scale',String(Math.min(window.innerWidth/1920,window.innerHeight/1080)));const mobile=isPhoneDisplay();setPhone(mobile);if(mobile&&!isMedicalStudioPreview())setPage(p=>p===2||p===3||p>=5?0:p);};resize();window.addEventListener('resize',resize);setNow(new Date());const clock=setInterval(()=>{setNow(previous=>{const next=new Date();return previous&&Math.floor(previous.getTime()/60000)===Math.floor(next.getTime()/60000)?previous:next;});if(!isSwissMapTime())setPage(p=>p===3?0:p);},1000);let alive=true;async function refresh(){try{const r=await fetch('./data.json?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();const d=await r.json();if(alive){setData((old:any)=>({...d,weather:d.weather??old.weather,news:d.news??old.news}));setFailed(false);}}catch{if(alive)setFailed(true);}}refresh();const poll=setInterval(refresh,180000);const visibility=()=>{if(!document.hidden)refresh();};document.addEventListener('visibilitychange',visibility);return()=>{window.removeEventListener('resize',resize);alive=false;clearInterval(clock);clearInterval(poll);document.removeEventListener('visibilitychange',visibility);};},[]);
+ const planOnly=!phone&&isPlanOnly(now||new Date());
+ const page=planOnly?1:rotationPage;
  const data=selectWeather(snapshot,liveWeather);
  const visibleStudios=studios.filter(studio=>isMedicalStudioVisible(studio,now||new Date()));
  const studioRotationKey=visibleStudios.map(studio=>studio.id).join('|');
  const planState=getPlanState(now||new Date());
- const advent=!phone&&scheduledAdvent(now||new Date());
+ const advent=!phone&&!planOnly&&scheduledAdvent(now||new Date());
  useEffect(()=>{if(page===ADVENT_SCREEN&&!advent)setPage(0);},[advent,page]);
  useEffect(()=>{const main=document.querySelector('#root>main');main?.classList.toggle('adv-showing',page===ADVENT_SCREEN);},[page]);
  useEffect(()=>{if(studios.length&&page>=5&&page-5>=visibleStudios.length)setPage(0);},[studioRotationKey,page]);
  const nextPlanAvailable=planState.nextAvailable||(phone&&Boolean(planState.upcoming));
  useEffect(()=>{if(page===4&&!nextPlanAvailable)setPage(1);},[planState.period,nextPlanAvailable,page]);
- useEffect(()=>{if(phone||isCurrentPlanPreview()||isNextPlanPreview()||isMedicalStudioPreview())return;const rotation=setTimeout(()=>setPage(p=>{if(isPhoneDisplay())return p;const pages=[...planRotation(),...visibleStudios.map((studio,index)=>5+index)];return pages[(pages.indexOf(p)+1)%pages.length];}),page===0?25000:page===2?7000:page===3?10000:page>=5?28000:20000);return()=>clearTimeout(rotation);},[page,phone,nextPlanAvailable,studioRotationKey]);
+ useEffect(()=>{
+  if(planOnly){setPage(0);return;}
+  if(phone||isCurrentPlanPreview()||isNextPlanPreview()||isMedicalStudioPreview())return;const rotation=setTimeout(()=>setPage(p=>{if(isPhoneDisplay())return p;const pages=[...planRotation(),...visibleStudios.map((studio,index)=>5+index)];return pages[(pages.indexOf(p)+1)%pages.length];}),page===0?25000:page===2?7000:page===3?10000:page>=5?28000:20000);return()=>clearTimeout(rotation);},[page,phone,nextPlanAvailable,studioRotationKey,planOnly]);
  useEffect(()=>{if(!controls)return;const t=setTimeout(()=>setControls(false),3500);return()=>clearTimeout(t);},[controls]);
+ if(planOnly)return <main key="plan-only"><section className="plan screen active">{renderWorkPlan(now,false,true)}</section></main>;
  const week=data.week;
  const rainWindow=(day:string)=>{
   if(!week?.hourly)return 'Orari non disponibili';

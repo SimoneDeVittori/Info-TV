@@ -68,7 +68,14 @@ export function isVanWallpaperVisible(now=new Date()){
  const day=now.toLocaleDateString('sv-SE',{timeZone:'Europe/Zurich'});
  return day<release.date;
 }
+// One-off TV display, in Swiss winter time. End is exclusive.
+const planOnlyStart = Date.parse('2026-12-14T00:00:00+01:00');
+const planOnlyEnd = Date.parse('2026-12-14T17:00:00+01:00');
+export function isPlanOnly(now=new Date()){
+ return now >= planOnlyStart && now < planOnlyEnd;
+}
 export function planRotation(now=new Date()){
+ if(isPlanOnly(now))return [1];
  const time=now.toLocaleTimeString('en-GB',{timeZone:'Europe/Zurich',hour:'2-digit',minute:'2-digit',hourCycle:'h23'});
  return [0,1,...(scheduledAdvent(now)?[ADVENT_SCREEN]:[]),...(isNextPlanAvailable(now)?[4]:[]),...(isVanWallpaperVisible(now)?[2]:[]),...(time>='08:00'&&time<'11:30'?[3]:[])];
 }
