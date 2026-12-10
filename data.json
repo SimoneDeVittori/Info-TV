@@ -3,8 +3,8 @@
     "current": {
       "icon": 1,
       "iconV2": 1,
-      "temperature": 10.7,
-      "time": 1796901000000
+      "temperature": 12.3,
+      "time": 1796907000000
     },
     "forecast": [
       {
@@ -12,9 +12,9 @@
         "iconDay": 2,
         "iconDayV2": 2,
         "precipitation": 0.0,
-        "precipitationMax": 0.2,
+        "precipitationMax": 0.3,
         "precipitationMin": 0.0,
-        "temperatureMax": 14,
+        "temperatureMax": 12,
         "temperatureMin": 2
       },
       {
@@ -22,7 +22,7 @@
         "iconDay": 1,
         "iconDayV2": 1,
         "precipitation": 0.0,
-        "precipitationMax": 0.3,
+        "precipitationMax": 0.2,
         "precipitationMin": 0.0,
         "temperatureMax": 13,
         "temperatureMin": 2
@@ -48,7 +48,7 @@
         "temperatureMin": 0
       }
     ],
-    "updatedAt": "2026-12-10T11:21:53.898854+00:00"
+    "updatedAt": "2026-12-10T13:01:07.797137+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -58,7 +58,7 @@
       {
         "dayDate": "2026-12-10",
         "temperatureMin": 2,
-        "temperatureMax": 14,
+        "temperatureMax": 13,
         "iconDay": 2,
         "precipitation": 0.0
       },
@@ -1202,38 +1202,38 @@
         "amount": 0.0
       }
     ],
-    "model": "202612101100",
-    "updatedAt": "2026-12-10T11:21:54.031678+00:00"
+    "model": "202612101200",
+    "updatedAt": "2026-12-10T13:01:07.825515+00:00"
   },
   "weekError": false,
   "news": {
     "items": [
       {
-        "title": "Locarno Kids: alle scuole l'invito a immaginare il cinema",
-        "description": "Le proposte possono essere inoltrate fino al 31 marzo 2027",
-        "link": "https://www.tio.ch/ticino/attualita/1967812/festival-locarno-kids-scuole-cinema",
-        "date": "Thu, 10 Dec 2026 12:00:00 +0100",
-        "category": "CANTONE",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p2xh.jpg?v=1"
+        "title": "SNL, rinnovo della concessione limitato a tre anni",
+        "description": "L’Ufficio federale dei trasporti (UFT) riduce la durata del rinnovo a causa delle violazioni delle prescrizioni legali riscontrate negli ultimi anni.",
+        "link": "https://www.tio.ch/ticino/attualita/1967847/snl-rinnovo-della-concessione-limitato-a-tre-anni",
+        "date": "Thu, 10 Dec 2026 13:45:09 +0100",
+        "category": "LUGANO",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p2zs.jpg?v=1"
       },
       {
-        "title": "Tagli a USI e SUPSI: «Serve la lungimiranza di trent'anni fa»",
-        "description": "Il rettore Bassetti e il direttore Gervasoni prendono posizione sulle proposte commissionali al Preventivo 2027: più compiti, ma meno risorse.",
-        "link": "https://www.tio.ch/ticino/attualita/1967816/tagli-a-usi-e-supsi-serve-la-lungimiranza-di-trent-anni-fa",
-        "date": "Thu, 10 Dec 2026 11:00:43 +0100",
-        "category": "CANTONE",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p2xr.jpg?v=1"
+        "title": "Bus a Minusio, ecco cosa cambia da domenica",
+        "description": "Dal 13 dicembre modifiche a tempo indeterminato per la linea 311: fermate soppresse, deviazioni e possibili ritardi a causa del cantiere in via Simen",
+        "link": "https://www.tio.ch/ticino/attualita/1967841/bus-a-minusio-ecco-cosa-cambia-da-domenica",
+        "date": "Thu, 10 Dec 2026 13:22:49 +0100",
+        "category": "MINUSIO",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p2zd.jpg?v=1"
       },
       {
-        "title": "La stazione di Mezzovico è ora accessibile a tutti",
-        "description": "Entro la fine del 2027 anche Airolo e Faido saranno prive di barriere secondo il programma FFS",
-        "link": "https://www.tio.ch/ticino/attualita/1967808/stazione-marciapiede-lavori-barriere-due",
-        "date": "Thu, 10 Dec 2026 10:22:59 +0100",
-        "category": "MEZZOVICO",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p2x6.jpg?v=1"
+        "title": "Sei nuovi toponimi per il Repertorio toponomastico ticinese",
+        "description": "I nuovi dati sono disponibili nella sezione Popolazione, società e cultura del Geoportale Ticino",
+        "link": "https://www.tio.ch/ticino/attualita/1967840/sei-nuovi-toponimi-per-il-repertorio-toponomastico-ticinese",
+        "date": "Thu, 10 Dec 2026 13:08:04 +0100",
+        "category": "CANTONE",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p2z6.jpg"
       }
     ],
-    "updatedAt": "2026-12-10T11:21:53.898854+00:00",
+    "updatedAt": "2026-12-10T13:01:07.797137+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -1252,16 +1252,16 @@
         "coord_y": "1152444",
         "location_id": "100300",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
             "date_iso": "2026-12-10",
-            "weather_description": "symbol_id_17",
-            "temp_high": 7,
+            "weather_description": "symbol_id_6",
+            "temp_high": 8,
             "weekday": "Heute",
             "temp_low": 3,
-            "weather_symbol_id": 17
+            "weather_symbol_id": 6
           },
           {
             "date": "11 dicembre 2026",
@@ -1320,11 +1320,11 @@
           {
             "date": "17 dicembre 2026",
             "date_iso": "2026-12-17",
-            "weather_description": "symbol_id_4",
+            "weather_description": "symbol_id_3",
             "temp_high": 8,
             "weekday": "giovedì",
             "temp_low": 5,
-            "weather_symbol_id": 4
+            "weather_symbol_id": 3
           }
         ]
       },
@@ -1341,13 +1341,13 @@
         "coord_y": "1118423",
         "location_id": "120100",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
             "date_iso": "2026-12-10",
             "weather_description": "symbol_id_6",
-            "temp_high": 10,
+            "temp_high": 9,
             "weekday": "Heute",
             "temp_low": 3,
             "weather_symbol_id": 6
@@ -1430,7 +1430,7 @@
         "coord_y": "1119910",
         "location_id": "195000",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
@@ -1471,11 +1471,11 @@
           {
             "date": "14 dicembre 2026",
             "date_iso": "2026-12-14",
-            "weather_description": "symbol_id_6",
+            "weather_description": "symbol_id_3",
             "temp_high": 6,
             "weekday": "lunedì",
             "temp_low": 1,
-            "weather_symbol_id": 6
+            "weather_symbol_id": 3
           },
           {
             "date": "15 dicembre 2026",
@@ -1519,7 +1519,7 @@
         "coord_y": "1202399",
         "location_id": "300400",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
@@ -1608,13 +1608,13 @@
         "coord_y": "1267348",
         "location_id": "400100",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
             "date_iso": "2026-12-10",
             "weather_description": "symbol_id_17",
-            "temp_high": 11,
+            "temp_high": 10,
             "weekday": "Heute",
             "temp_low": 3,
             "weather_symbol_id": 17
@@ -1697,7 +1697,7 @@
         "coord_y": "1211120",
         "location_id": "600300",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
@@ -1786,13 +1786,13 @@
         "coord_y": "1096327",
         "location_id": "690000",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
             "date_iso": "2026-12-10",
             "weather_description": "symbol_id_2",
-            "temp_high": 12,
+            "temp_high": 10,
             "weekday": "Heute",
             "temp_low": 2,
             "weather_symbol_id": 2
@@ -1875,22 +1875,22 @@
         "coord_y": "1191534",
         "location_id": "700000",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
             "date_iso": "2026-12-10",
-            "weather_description": "symbol_id_17",
-            "temp_high": 3,
+            "weather_description": "symbol_id_9",
+            "temp_high": 4,
             "weekday": "Heute",
             "temp_low": 1,
-            "weather_symbol_id": 17
+            "weather_symbol_id": 9
           },
           {
             "date": "11 dicembre 2026",
             "date_iso": "2026-12-11",
             "weather_description": "symbol_id_20",
-            "temp_high": 4,
+            "temp_high": 5,
             "weekday": "venerdì",
             "temp_low": 1,
             "weather_symbol_id": 20
@@ -1964,7 +1964,7 @@
         "coord_y": "1247414",
         "location_id": "800100",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
@@ -2032,11 +2032,11 @@
           {
             "date": "17 dicembre 2026",
             "date_iso": "2026-12-17",
-            "weather_description": "symbol_id_4",
+            "weather_description": "symbol_id_3",
             "temp_high": 7,
             "weekday": "giovedì",
             "temp_low": 3,
-            "weather_symbol_id": 4
+            "weather_symbol_id": 3
           }
         ]
       },
@@ -2053,16 +2053,16 @@
         "coord_y": "1254370",
         "location_id": "900000",
         "location_type": "city",
-        "timestamp": 1796901008,
+        "timestamp": 1796906408,
         "forecasts": [
           {
             "date": "10 dicembre 2026",
             "date_iso": "2026-12-10",
-            "weather_description": "symbol_id_17",
-            "temp_high": 7,
+            "weather_description": "symbol_id_20",
+            "temp_high": 6,
             "weekday": "Heute",
             "temp_low": 3,
-            "weather_symbol_id": 17
+            "weather_symbol_id": 20
           },
           {
             "date": "11 dicembre 2026",
@@ -2130,19 +2130,37 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-10T11:21:53.898854+00:00",
-    "version": "20261210_1110"
+    "updatedAt": "2026-12-10T13:01:07.797137+00:00",
+    "version": "20261210_1240"
   },
   "swissWeatherError": false,
   "traffic": {
     "items": [
       {
+        "id": "Viasuisser_FAVM/673910_TIC-Viasuisse/1",
+        "text": "A2 - Basilea direzione Chiasso tra Dagmersellen e frontiera Chiasso Brogeda traffico bloccato per veicoli pesanti, traffico congestionato, si prevedono lunghi ritardi",
+        "location": "A2 - Basilea direzione Chiasso",
+        "road": "A2",
+        "category": 12,
+        "changedAt": "2026-12-10T13:49:45+01:00",
+        "priority": 0
+      },
+      {
+        "id": "Viasuisser_FAVM/673908_TIC-Viasuisse/1",
+        "text": "Via Civra - tra Noranco e Montagnola in entrambe le direzioni chiusa, incidente",
+        "location": "Via Civra",
+        "road": "TI",
+        "category": 11,
+        "changedAt": "2026-12-10T13:23:07+01:00",
+        "priority": 3
+      },
+      {
         "id": "Viasuisser_FAVM/673825_TIC-Viasuisse/1",
-        "text": "A2 - S. Gottardo direzione Chiasso tra Chiasso Centro e frontiera Chiasso Brogeda traffico bloccato per veicoli pesanti, traffico congestionato",
+        "text": "A2 - S. Gottardo direzione Chiasso tra l'area di servizio di Coldrerio e frontiera Chiasso Brogeda traffico bloccato per veicoli pesanti, traffico congestionato",
         "location": "A2 - S. Gottardo direzione Chiasso",
         "road": "A2",
         "category": 12,
-        "changedAt": "2026-12-10T07:01:27+01:00",
+        "changedAt": "2026-12-10T12:59:54+01:00",
         "priority": 0
       },
       {
@@ -2225,28 +2243,10 @@
         "category": 31,
         "changedAt": "2026-11-16T13:14:26+01:00",
         "priority": 5
-      },
-      {
-        "id": "Viasuisser_FAVM/667659_TIC-Viasuisse/1",
-        "text": "A2 - Chiasso direzione S. Gottardo tra  Lugano Nord e Rivera problemi di traffico, lavori stradali durante il giorno per 1.5 km, corsia d'emergenza chiusa, fino a domani, tra 07:30 e 17:30 - ID119990",
-        "location": "A2 - Chiasso direzione S. Gottardo",
-        "road": "A2",
-        "category": 31,
-        "changedAt": "2026-11-16T13:10:35+01:00",
-        "priority": 5
-      },
-      {
-        "id": "Viasuisser_FAVM/665220_TIC-Viasuisse/1",
-        "text": "A2 - Chiasso direzione S. Gottardo tra Lugano Sud e  Lugano Nord problemi di traffico, lavori stradali durante la notte per 2.5 km, nuova gestione del traffico, limite temporaneo di larghezza di 3 m, fino a domani, tra 20:30 e 04:30 - ID119523",
-        "location": "A2 - Chiasso direzione S. Gottardo",
-        "road": "A2",
-        "category": 32,
-        "changedAt": "2026-11-06T09:41:56+01:00",
-        "priority": 6
       }
     ],
-    "total": 34,
-    "updatedAt": "2026-12-10T11:21:53.898854+00:00",
+    "total": 36,
+    "updatedAt": "2026-12-10T13:01:07.797137+00:00",
     "source": "Viasuisse"
   }
 }
