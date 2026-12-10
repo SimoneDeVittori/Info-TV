@@ -9,7 +9,7 @@ export const windows = [
  [8,"Il naso in prestito","Un coniglio tira la carota mentre il collega sistema il naso del pupazzo di neve.",70,155,'135683056531','1645'],
  [9,"Il braccio infiocchettato","Il collega guarda sorridendo il suo braccio avvolto nella rete dorata degli abeti, con un fiocco rosso e una pallina di Natale.",72,180,'5853531465421','1514'],
  [10,"Babbo Natale e le lasagne leggerissime","Il collega vestito da Babbo Natale, con il pancione e senza barba, regge una teglia gigante di lasagne con quattro grossi pezzi di burro.",65,138,'135606853201','1461'],
- [11,"La pallina indiscreta","Un collega con gli occhiali scopre il proprio naso ingigantito in una pallina rossa.",69,168,'853565034321','1561'],
+ [11,"L’elfo dal dentista","Un collega vestito da elfo, con i capelli grigi e gli occhiali, guarda terrorizzato il dente che il dentista gli mostra tra le pinze.",69,168,'853565034321','1561'],
  [14,"Consegna fuori binario","Un collega guida un trenino carico di regali con le ginocchia sotto il mento.",67,175,'1133558065421','1451'],
  [15,"Servizio slitta di prima classe","Due colleghi spingono e tirano la slitta della renna che sorseggia il tè, mentre il terzo consulta la mappa al contrario.",74,192,'5358653124541','1541'],
  [16,"Fuga dalla glassa","Il collega si ritrova con baffi di glassa accanto al pasticcere di pan di zenzero.",72,184,'132435608531','1465'],
