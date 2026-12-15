@@ -1,7 +1,7 @@
 import {ADVENT_SCREEN,scheduledAdvent} from './advent-calendar.js?v=20261130-avvento-cartoline';
 // Update these two values when a new plan is uploaded. The title follows its filename.
-export const PLAN_FILE = {name:'Piano Dicembre.pdf',url:'./Piano-Dicembre.pdf',uploadedAt:'2026-12-01T14:12:00+01:00',promoteEarly:true};
-export const NEXT_PLAN_FILE = {name:'Piano Gennaio 2027.pdf',url:'./Piano-Gennaio.pdf',uploadedAt:'2026-11-30T15:31:36+01:00'};
+export const PLAN_FILE = {name:'Piano Dicembre.pdf',url:'./Piano-Dicembre.pdf',uploadedAt:'2026-12-15T15:14:01+01:00',promoteEarly:true};
+export const NEXT_PLAN_FILE = {name:'Piano Gennaio 2027.pdf',url:'./Piano-Gennaio.pdf',uploadedAt:'2026-12-15T15:14:01+01:00'};
 const months=['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre'];
 function metadata(file,fallbackYear){
  const month=months.findIndex(value=>file.name.toLowerCase().includes(value));
@@ -40,7 +40,7 @@ export function getPlanState(now=new Date()){
  const followingMonth=month===12?1:month+1,followingYear=year+(month===12?1:0);
  const entries=[
  {file:PLAN_FILE,meta:PLAN_METADATA,renderer:renderWorkPlanPdf,crop:{x:17,y:0,width:1122,height:738,dayStart:164,dayStep:31.44,bottom:737}},
- {file:NEXT_PLAN_FILE,meta:NEXT_PLAN_METADATA,renderer:renderNextPlanPdf,crop:{x:49,y:53,width:956,height:717,dayStart:203,dayStep:25.8,bottom:768}}];
+ {file:NEXT_PLAN_FILE,meta:NEXT_PLAN_METADATA,renderer:renderNextPlanPdf,crop:{x:17,y:0,width:1141,height:687,dayStart:182,dayStep:31.44,bottom:685}}];
  const visible=entries.filter(p=>!p.file.retired);
  const current=visible.find(p=>p.meta.year===year&&p.meta.month===month)||visible.find(p=>p.file.promoteEarly&&(p.meta.year*12+p.meta.month>year*12+month));
  const displayYear=current?.meta.year||year,displayMonth=current?.meta.month||month;
@@ -113,5 +113,5 @@ function createPlanRenderer(file,crop){
  };
 }
 export const renderWorkPlanPdf=createPlanRenderer(PLAN_FILE,{x:17,y:0,width:1122,height:738});
-export const renderNextPlanPdf=createPlanRenderer(NEXT_PLAN_FILE,{x:49,y:53,width:956,height:717});
+export const renderNextPlanPdf=createPlanRenderer(NEXT_PLAN_FILE,{x:17,y:0,width:1141,height:687});
 // Medical studio pages are appended dynamically by the dashboard.
