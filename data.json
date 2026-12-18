@@ -1,29 +1,29 @@
 {
   "weather": {
     "current": {
-      "icon": 17,
-      "iconV2": 17,
-      "temperature": 5.5,
-      "time": 1797583200000
+      "icon": 14,
+      "iconV2": 14,
+      "temperature": 5.3,
+      "time": 1797607200000
     },
     "forecast": [
       {
         "dayDate": "2026-12-18",
         "iconDay": 20,
         "iconDayV2": 20,
-        "precipitation": 33.4,
-        "precipitationMax": 39.9,
-        "precipitationMin": 28.6,
-        "temperatureMax": 7,
+        "precipitation": 32.0,
+        "precipitationMax": 35.0,
+        "precipitationMin": 29.2,
+        "temperatureMax": 6,
         "temperatureMin": 5
       },
       {
         "dayDate": "2026-12-19",
         "iconDay": 17,
         "iconDayV2": 17,
-        "precipitation": 22.0,
-        "precipitationMax": 28.9,
-        "precipitationMin": 14.3,
+        "precipitation": 23.7,
+        "precipitationMax": 30.6,
+        "precipitationMin": 16.1,
         "temperatureMax": 7,
         "temperatureMin": 5
       },
@@ -31,24 +31,24 @@
         "dayDate": "2026-12-20",
         "iconDay": 17,
         "iconDayV2": 17,
-        "precipitation": 13.5,
-        "precipitationMax": 23.1,
+        "precipitation": 12.5,
+        "precipitationMax": 20.5,
         "precipitationMin": 5.9,
-        "temperatureMax": 7,
+        "temperatureMax": 8,
         "temperatureMin": 6
       },
       {
         "dayDate": "2026-12-21",
-        "iconDay": 2,
-        "iconDayV2": 2,
+        "iconDay": 1,
+        "iconDayV2": 1,
         "precipitation": 0.0,
-        "precipitationMax": 0.9,
+        "precipitationMax": 0.4,
         "precipitationMin": 0.0,
         "temperatureMax": 11,
-        "temperatureMin": 3
+        "temperatureMin": 2
       }
     ],
-    "updatedAt": "2026-12-18T08:50:02.488973+00:00"
+    "updatedAt": "2026-12-18T15:26:32.532719+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -58,48 +58,48 @@
       {
         "dayDate": "2026-12-18",
         "temperatureMin": 5,
-        "temperatureMax": 7,
+        "temperatureMax": 6,
         "iconDay": 20,
-        "precipitation": 34.9
+        "precipitation": 32.0
       },
       {
         "dayDate": "2026-12-19",
         "temperatureMin": 5,
         "temperatureMax": 7,
         "iconDay": 17,
-        "precipitation": 18.7
+        "precipitation": 23.7
       },
       {
         "dayDate": "2026-12-20",
         "temperatureMin": 6,
-        "temperatureMax": 7,
+        "temperatureMax": 8,
         "iconDay": 17,
-        "precipitation": 14.3
+        "precipitation": 12.5
       },
       {
         "dayDate": "2026-12-21",
-        "temperatureMin": 3,
+        "temperatureMin": 2,
         "temperatureMax": 11,
-        "iconDay": 2,
+        "iconDay": 1,
         "precipitation": 0.0
       },
       {
         "dayDate": "2026-12-22",
-        "temperatureMin": 3,
-        "temperatureMax": 8,
-        "iconDay": 3,
+        "temperatureMin": 2,
+        "temperatureMax": 7,
+        "iconDay": 35,
         "precipitation": 0.0
       },
       {
         "dayDate": "2026-12-23",
-        "temperatureMin": 4,
+        "temperatureMin": 3,
         "temperatureMax": 10,
         "iconDay": 1,
         "precipitation": 0.0
       },
       {
         "dayDate": "2026-12-24",
-        "temperatureMin": 3,
+        "temperatureMin": 4,
         "temperatureMax": 9,
         "iconDay": 2,
         "precipitation": 0.0
@@ -164,72 +164,72 @@
       {
         "start": "2026-12-18T08:00:00+00:00",
         "end": "2026-12-18T09:00:00+00:00",
-        "amount": 1.7
+        "amount": 0.8
       },
       {
         "start": "2026-12-18T09:00:00+00:00",
         "end": "2026-12-18T10:00:00+00:00",
-        "amount": 1.0
+        "amount": 1.5
       },
       {
         "start": "2026-12-18T10:00:00+00:00",
         "end": "2026-12-18T11:00:00+00:00",
-        "amount": 0.4
+        "amount": 1.3
       },
       {
         "start": "2026-12-18T11:00:00+00:00",
         "end": "2026-12-18T12:00:00+00:00",
-        "amount": 0.9
+        "amount": 1.2
       },
       {
         "start": "2026-12-18T12:00:00+00:00",
         "end": "2026-12-18T13:00:00+00:00",
-        "amount": 0.9
+        "amount": 0.6
       },
       {
         "start": "2026-12-18T13:00:00+00:00",
         "end": "2026-12-18T14:00:00+00:00",
-        "amount": 2.3
+        "amount": 2.2
       },
       {
         "start": "2026-12-18T14:00:00+00:00",
         "end": "2026-12-18T15:00:00+00:00",
-        "amount": 2.2
+        "amount": 2.9
       },
       {
         "start": "2026-12-18T15:00:00+00:00",
         "end": "2026-12-18T16:00:00+00:00",
-        "amount": 1.6
+        "amount": 0.3
       },
       {
         "start": "2026-12-18T16:00:00+00:00",
         "end": "2026-12-18T17:00:00+00:00",
-        "amount": 0.8
+        "amount": 0.1
       },
       {
         "start": "2026-12-18T17:00:00+00:00",
         "end": "2026-12-18T18:00:00+00:00",
-        "amount": 0.5
+        "amount": 0.1
       },
       {
         "start": "2026-12-18T18:00:00+00:00",
         "end": "2026-12-18T19:00:00+00:00",
-        "amount": 0.3
+        "amount": 0.2
       },
       {
         "start": "2026-12-18T19:00:00+00:00",
         "end": "2026-12-18T20:00:00+00:00",
-        "amount": 0.4
+        "amount": 1.0
       },
       {
         "start": "2026-12-18T20:00:00+00:00",
         "end": "2026-12-18T21:00:00+00:00",
-        "amount": 0.8
+        "amount": 1.0
       },
       {
         "start": "2026-12-18T21:00:00+00:00",
         "end": "2026-12-18T22:00:00+00:00",
-        "amount": 1.0
+        "amount": 1.2
       },
       {
         "start": "2026-12-18T22:00:00+00:00",
@@ -239,52 +239,52 @@
       {
         "start": "2026-12-18T23:00:00+00:00",
         "end": "2026-12-19T00:00:00+00:00",
-        "amount": 1.5
+        "amount": 1.6
       },
       {
         "start": "2026-12-19T00:00:00+00:00",
         "end": "2026-12-19T01:00:00+00:00",
-        "amount": 1.3
+        "amount": 1.7
       },
       {
         "start": "2026-12-19T01:00:00+00:00",
         "end": "2026-12-19T02:00:00+00:00",
-        "amount": 1.2
+        "amount": 1.6
       },
       {
         "start": "2026-12-19T02:00:00+00:00",
         "end": "2026-12-19T03:00:00+00:00",
-        "amount": 1.0
+        "amount": 1.2
       },
       {
         "start": "2026-12-19T03:00:00+00:00",
         "end": "2026-12-19T04:00:00+00:00",
-        "amount": 0.8
+        "amount": 1.0
       },
       {
         "start": "2026-12-19T04:00:00+00:00",
         "end": "2026-12-19T05:00:00+00:00",
-        "amount": 0.5
+        "amount": 0.6
       },
       {
         "start": "2026-12-19T05:00:00+00:00",
         "end": "2026-12-19T06:00:00+00:00",
-        "amount": 0.4
+        "amount": 0.3
       },
       {
         "start": "2026-12-19T06:00:00+00:00",
         "end": "2026-12-19T07:00:00+00:00",
-        "amount": 0.2
+        "amount": 0.3
       },
       {
         "start": "2026-12-19T07:00:00+00:00",
         "end": "2026-12-19T08:00:00+00:00",
-        "amount": 0.2
+        "amount": 0.3
       },
       {
         "start": "2026-12-19T08:00:00+00:00",
         "end": "2026-12-19T09:00:00+00:00",
-        "amount": 0.1
+        "amount": 0.2
       },
       {
         "start": "2026-12-19T09:00:00+00:00",
@@ -319,37 +319,37 @@
       {
         "start": "2026-12-19T15:00:00+00:00",
         "end": "2026-12-19T16:00:00+00:00",
-        "amount": 0.0
+        "amount": 0.1
       },
       {
         "start": "2026-12-19T16:00:00+00:00",
         "end": "2026-12-19T17:00:00+00:00",
-        "amount": 0.3
+        "amount": 0.7
       },
       {
         "start": "2026-12-19T17:00:00+00:00",
         "end": "2026-12-19T18:00:00+00:00",
-        "amount": 0.9
+        "amount": 1.3
       },
       {
         "start": "2026-12-19T18:00:00+00:00",
         "end": "2026-12-19T19:00:00+00:00",
-        "amount": 1.4
+        "amount": 1.5
       },
       {
         "start": "2026-12-19T19:00:00+00:00",
         "end": "2026-12-19T20:00:00+00:00",
-        "amount": 1.7
+        "amount": 2.0
       },
       {
         "start": "2026-12-19T20:00:00+00:00",
         "end": "2026-12-19T21:00:00+00:00",
-        "amount": 1.8
+        "amount": 2.4
       },
       {
         "start": "2026-12-19T21:00:00+00:00",
         "end": "2026-12-19T22:00:00+00:00",
-        "amount": 1.7
+        "amount": 2.0
       },
       {
         "start": "2026-12-19T22:00:00+00:00",
@@ -359,7 +359,7 @@
       {
         "start": "2026-12-19T23:00:00+00:00",
         "end": "2026-12-20T00:00:00+00:00",
-        "amount": 2.0
+        "amount": 1.6
       },
       {
         "start": "2026-12-20T00:00:00+00:00",
@@ -369,17 +369,17 @@
       {
         "start": "2026-12-20T01:00:00+00:00",
         "end": "2026-12-20T02:00:00+00:00",
-        "amount": 0.8
+        "amount": 0.9
       },
       {
         "start": "2026-12-20T02:00:00+00:00",
         "end": "2026-12-20T03:00:00+00:00",
-        "amount": 0.8
+        "amount": 0.6
       },
       {
         "start": "2026-12-20T03:00:00+00:00",
         "end": "2026-12-20T04:00:00+00:00",
-        "amount": 0.8
+        "amount": 0.7
       },
       {
         "start": "2026-12-20T04:00:00+00:00",
@@ -399,47 +399,47 @@
       {
         "start": "2026-12-20T07:00:00+00:00",
         "end": "2026-12-20T08:00:00+00:00",
-        "amount": 0.5
+        "amount": 0.3
       },
       {
         "start": "2026-12-20T08:00:00+00:00",
         "end": "2026-12-20T09:00:00+00:00",
-        "amount": 0.4
+        "amount": 0.3
       },
       {
         "start": "2026-12-20T09:00:00+00:00",
         "end": "2026-12-20T10:00:00+00:00",
-        "amount": 0.3
+        "amount": 0.2
       },
       {
         "start": "2026-12-20T10:00:00+00:00",
         "end": "2026-12-20T11:00:00+00:00",
-        "amount": 0.3
+        "amount": 0.1
       },
       {
         "start": "2026-12-20T11:00:00+00:00",
         "end": "2026-12-20T12:00:00+00:00",
-        "amount": 0.3
+        "amount": 0.0
       },
       {
         "start": "2026-12-20T12:00:00+00:00",
         "end": "2026-12-20T13:00:00+00:00",
-        "amount": 0.2
+        "amount": 0.1
       },
       {
         "start": "2026-12-20T13:00:00+00:00",
         "end": "2026-12-20T14:00:00+00:00",
-        "amount": 0.1
+        "amount": 0.0
       },
       {
         "start": "2026-12-20T14:00:00+00:00",
         "end": "2026-12-20T15:00:00+00:00",
-        "amount": 0.2
+        "amount": 0.0
       },
       {
         "start": "2026-12-20T15:00:00+00:00",
         "end": "2026-12-20T16:00:00+00:00",
-        "amount": 0.1
+        "amount": 0.0
       },
       {
         "start": "2026-12-20T16:00:00+00:00",
@@ -454,17 +454,17 @@
       {
         "start": "2026-12-20T18:00:00+00:00",
         "end": "2026-12-20T19:00:00+00:00",
-        "amount": 0.1
+        "amount": 0.2
       },
       {
         "start": "2026-12-20T19:00:00+00:00",
         "end": "2026-12-20T20:00:00+00:00",
-        "amount": 0.1
+        "amount": 0.0
       },
       {
         "start": "2026-12-20T20:00:00+00:00",
         "end": "2026-12-20T21:00:00+00:00",
-        "amount": 0.0
+        "amount": 0.1
       },
       {
         "start": "2026-12-20T21:00:00+00:00",
@@ -1202,38 +1202,38 @@
         "amount": 0.0
       }
     ],
-    "model": "202612180800",
-    "updatedAt": "2026-12-18T08:50:02.553734+00:00"
+    "model": "202612181500",
+    "updatedAt": "2026-12-18T15:26:32.558646+00:00"
   },
   "weekError": false,
   "news": {
     "items": [
       {
-        "title": "Morti improvvise, suicidi e incidenti: 506 persone hanno ricevuto un sostegno psicologico",
-        "description": "Il Care Team Ticino ha effettuato 86 interventi per un totale di 688 ore di sostegno psicosociale da gennaio",
-        "link": "https://www.tio.ch/ticino/attualita/1969364/sostegno-ticino-interventi-team-incidenti-suicidi-ricevuto",
-        "date": "Fri, 18 Dec 2026 09:49:39 +0100",
-        "category": "CANTONE",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p50f.jpg?v=1"
+        "title": "89 miliardi di dollari: l’uomo più ricco d’Italia e il suo rapporto con Lugano",
+        "description": "Più ricco dell’erede della Nutella eppure quasi ignoto. Il suo nome è Giancarlo Devasini",
+        "link": "https://www.tio.ch/ticino/economia/1969460/tether-devasini-miliardi-lugano-italia-dollari",
+        "date": "Fri, 18 Dec 2026 16:24:59 +0100",
+        "category": "CANTONE/ITALIA",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p55a.jpg?v=1"
       },
       {
-        "title": "Sicurezza antincendio: prorogati i termini, più tempo per adeguarsi alle nuove regole",
-        "description": "Le nuove scadenze: controlli biennali e quinquennali entro il 31 dicembre 2027, quelli decennali entro il 31 dicembre 2028",
-        "link": "https://www.tio.ch/ticino/attualita/1969358/dicembre-rischio-controlli-rpa-locali",
-        "date": "Fri, 18 Dec 2026 09:38:28 +0100",
-        "category": "CANTONE",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p508.jpg?v=1"
+        "title": "La rinascita di due simboli",
+        "description": "Sabato 19 dicembre l’inaugurazione dell’Hotel Ravizza, chiuso da quasi quarant’anni, e della Residenza Albarella.",
+        "link": "https://www.tio.ch/ticino/attualita/1969438/bernardino-anni-due-ravizza-albarella",
+        "date": "Fri, 18 Dec 2026 14:55:12 +0100",
+        "category": "SAN BERNARDINO",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p544.jpg?v=1"
       },
       {
-        "title": "Code al Gottardo, Quadri vuole fermare le \"scorciatoie\" di Google Maps",
-        "description": "Una mozione chiede a Berna di intervenire presso i gestori dei navigatori digitali per proteggere i villaggi della Leventina dal traffico parassitario.",
-        "link": "https://www.tio.ch/ticino/politica/1969359/navigatori-gottardo-quadri-code-leventina-scorciatoie-google-maps",
-        "date": "Fri, 18 Dec 2026 09:20:37 +0100",
-        "category": "LEVENTINA",
-        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p505.jpg?v=1"
+        "title": "Tensione alle stelle, 37 aziende alzano la voce: «Spegnete subito quei semafori»",
+        "description": "A Cadenazzo e dintorni l'aria si fa sempre più pesante. La lettera di fuoco è stata inviata sia all'USTRA sia al Municipio.",
+        "link": "https://www.tio.ch/ticino/attualita/1969434/aziende-cadenazzo-municipio-situazione-lettera",
+        "date": "Fri, 18 Dec 2026 14:47:31 +0100",
+        "category": "CANTONE",
+        "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p541.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-12-18T08:50:02.488973+00:00",
+    "updatedAt": "2026-12-18T15:26:32.532719+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -1252,7 +1252,7 @@
         "coord_y": "1152444",
         "location_id": "100300",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
@@ -1267,7 +1267,7 @@
             "date": "19 dicembre 2026",
             "date_iso": "2026-12-19",
             "weather_description": "symbol_id_20",
-            "temp_high": 8,
+            "temp_high": 9,
             "weekday": "sabato",
             "temp_low": 6,
             "weather_symbol_id": 20
@@ -1284,11 +1284,11 @@
           {
             "date": "21 dicembre 2026",
             "date_iso": "2026-12-21",
-            "weather_description": "symbol_id_17",
+            "weather_description": "symbol_id_14",
             "temp_high": 7,
             "weekday": "lunedì",
             "temp_low": 4,
-            "weather_symbol_id": 17
+            "weather_symbol_id": 14
           },
           {
             "date": "22 dicembre 2026",
@@ -1296,7 +1296,7 @@
             "weather_description": "symbol_id_17",
             "temp_high": 5,
             "weekday": "martedì",
-            "temp_low": 3,
+            "temp_low": 2,
             "weather_symbol_id": 17
           },
           {
@@ -1312,7 +1312,7 @@
             "date": "24 dicembre 2026",
             "date_iso": "2026-12-24",
             "weather_description": "symbol_id_3",
-            "temp_high": 5,
+            "temp_high": 6,
             "weekday": "giovedì",
             "temp_low": 2,
             "weather_symbol_id": 3
@@ -1341,16 +1341,16 @@
         "coord_y": "1118423",
         "location_id": "120100",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
-            "weather_description": "symbol_id_14",
-            "temp_high": 7,
+            "weather_description": "symbol_id_3",
+            "temp_high": 8,
             "weekday": "Heute",
             "temp_low": 3,
-            "weather_symbol_id": 14
+            "weather_symbol_id": 3
           },
           {
             "date": "19 dicembre 2026",
@@ -1365,7 +1365,7 @@
             "date": "20 dicembre 2026",
             "date_iso": "2026-12-20",
             "weather_description": "symbol_id_9",
-            "temp_high": 9,
+            "temp_high": 10,
             "weekday": "domenica",
             "temp_low": 5,
             "weather_symbol_id": 9
@@ -1401,9 +1401,9 @@
             "date": "24 dicembre 2026",
             "date_iso": "2026-12-24",
             "weather_description": "symbol_id_3",
-            "temp_high": 5,
+            "temp_high": 6,
             "weekday": "giovedì",
-            "temp_low": 1,
+            "temp_low": 0,
             "weather_symbol_id": 3
           },
           {
@@ -1430,25 +1430,25 @@
         "coord_y": "1119910",
         "location_id": "195000",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_3",
-            "temp_high": 10,
+            "temp_high": 12,
             "weekday": "Heute",
-            "temp_low": 3,
+            "temp_low": 4,
             "weather_symbol_id": 3
           },
           {
             "date": "19 dicembre 2026",
             "date_iso": "2026-12-19",
-            "weather_description": "symbol_id_35",
-            "temp_high": 7,
+            "weather_description": "symbol_id_3",
+            "temp_high": 8,
             "weekday": "sabato",
             "temp_low": 3,
-            "weather_symbol_id": 35
+            "weather_symbol_id": 3
           },
           {
             "date": "20 dicembre 2026",
@@ -1471,11 +1471,11 @@
           {
             "date": "22 dicembre 2026",
             "date_iso": "2026-12-22",
-            "weather_description": "symbol_id_7",
-            "temp_high": 4,
+            "weather_description": "symbol_id_15",
+            "temp_high": 3,
             "weekday": "martedì",
             "temp_low": 0,
-            "weather_symbol_id": 7
+            "weather_symbol_id": 15
           },
           {
             "date": "23 dicembre 2026",
@@ -1490,7 +1490,7 @@
             "date": "24 dicembre 2026",
             "date_iso": "2026-12-24",
             "weather_description": "symbol_id_3",
-            "temp_high": 5,
+            "temp_high": 4,
             "weekday": "giovedì",
             "temp_low": -2,
             "weather_symbol_id": 3
@@ -1519,13 +1519,13 @@
         "coord_y": "1202399",
         "location_id": "300400",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_3",
-            "temp_high": 5,
+            "temp_high": 6,
             "weekday": "Heute",
             "temp_low": 2,
             "weather_symbol_id": 3
@@ -1533,29 +1533,29 @@
           {
             "date": "19 dicembre 2026",
             "date_iso": "2026-12-19",
-            "weather_description": "symbol_id_17",
+            "weather_description": "symbol_id_20",
             "temp_high": 6,
             "weekday": "sabato",
             "temp_low": 2,
-            "weather_symbol_id": 17
+            "weather_symbol_id": 20
           },
           {
             "date": "20 dicembre 2026",
             "date_iso": "2026-12-20",
-            "weather_description": "symbol_id_3",
-            "temp_high": 6,
+            "weather_description": "symbol_id_29",
+            "temp_high": 7,
             "weekday": "domenica",
             "temp_low": 2,
-            "weather_symbol_id": 3
+            "weather_symbol_id": 29
           },
           {
             "date": "21 dicembre 2026",
             "date_iso": "2026-12-21",
-            "weather_description": "symbol_id_17",
+            "weather_description": "symbol_id_14",
             "temp_high": 6,
             "weekday": "lunedì",
             "temp_low": 2,
-            "weather_symbol_id": 17
+            "weather_symbol_id": 14
           },
           {
             "date": "22 dicembre 2026",
@@ -1579,7 +1579,7 @@
             "date": "24 dicembre 2026",
             "date_iso": "2026-12-24",
             "weather_description": "symbol_id_35",
-            "temp_high": 4,
+            "temp_high": 5,
             "weekday": "giovedì",
             "temp_low": -1,
             "weather_symbol_id": 35
@@ -1588,7 +1588,7 @@
             "date": "25 dicembre 2026",
             "date_iso": "2026-12-25",
             "weather_description": "symbol_id_3",
-            "temp_high": 6,
+            "temp_high": 5,
             "weekday": "venerdì",
             "temp_low": 0,
             "weather_symbol_id": 3
@@ -1608,22 +1608,22 @@
         "coord_y": "1267348",
         "location_id": "400100",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
-            "weather_description": "symbol_id_3",
-            "temp_high": 8,
+            "weather_description": "symbol_id_6",
+            "temp_high": 9,
             "weekday": "Heute",
             "temp_low": 4,
-            "weather_symbol_id": 3
+            "weather_symbol_id": 6
           },
           {
             "date": "19 dicembre 2026",
             "date_iso": "2026-12-19",
             "weather_description": "symbol_id_17",
-            "temp_high": 10,
+            "temp_high": 11,
             "weekday": "sabato",
             "temp_low": 5,
             "weather_symbol_id": 17
@@ -1650,9 +1650,9 @@
             "date": "22 dicembre 2026",
             "date_iso": "2026-12-22",
             "weather_description": "symbol_id_17",
-            "temp_high": 5,
+            "temp_high": 6,
             "weekday": "martedì",
-            "temp_low": 3,
+            "temp_low": 4,
             "weather_symbol_id": 17
           },
           {
@@ -1667,11 +1667,11 @@
           {
             "date": "24 dicembre 2026",
             "date_iso": "2026-12-24",
-            "weather_description": "symbol_id_3",
+            "weather_description": "symbol_id_4",
             "temp_high": 6,
             "weekday": "giovedì",
-            "temp_low": 1,
-            "weather_symbol_id": 3
+            "temp_low": 2,
+            "weather_symbol_id": 4
           },
           {
             "date": "25 dicembre 2026",
@@ -1697,13 +1697,13 @@
         "coord_y": "1211120",
         "location_id": "600300",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_3",
-            "temp_high": 7,
+            "temp_high": 8,
             "weekday": "Heute",
             "temp_low": 1,
             "weather_symbol_id": 3
@@ -1720,11 +1720,11 @@
           {
             "date": "20 dicembre 2026",
             "date_iso": "2026-12-20",
-            "weather_description": "symbol_id_3",
+            "weather_description": "symbol_id_2",
             "temp_high": 7,
             "weekday": "domenica",
             "temp_low": 3,
-            "weather_symbol_id": 3
+            "weather_symbol_id": 2
           },
           {
             "date": "21 dicembre 2026",
@@ -1732,17 +1732,17 @@
             "weather_description": "symbol_id_14",
             "temp_high": 7,
             "weekday": "lunedì",
-            "temp_low": 2,
+            "temp_low": 1,
             "weather_symbol_id": 14
           },
           {
             "date": "22 dicembre 2026",
             "date_iso": "2026-12-22",
-            "weather_description": "symbol_id_14",
+            "weather_description": "symbol_id_18",
             "temp_high": 4,
             "weekday": "martedì",
             "temp_low": 1,
-            "weather_symbol_id": 14
+            "weather_symbol_id": 18
           },
           {
             "date": "23 dicembre 2026",
@@ -1766,7 +1766,7 @@
             "date": "25 dicembre 2026",
             "date_iso": "2026-12-25",
             "weather_description": "symbol_id_3",
-            "temp_high": 7,
+            "temp_high": 5,
             "weekday": "venerdì",
             "temp_low": 1,
             "weather_symbol_id": 3
@@ -1786,13 +1786,13 @@
         "coord_y": "1096327",
         "location_id": "690000",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_20",
-            "temp_high": 7,
+            "temp_high": 6,
             "weekday": "Heute",
             "temp_low": 5,
             "weather_symbol_id": 20
@@ -1809,29 +1809,29 @@
           {
             "date": "20 dicembre 2026",
             "date_iso": "2026-12-20",
-            "weather_description": "symbol_id_20",
+            "weather_description": "symbol_id_17",
             "temp_high": 8,
             "weekday": "domenica",
             "temp_low": 6,
-            "weather_symbol_id": 20
+            "weather_symbol_id": 17
           },
           {
             "date": "21 dicembre 2026",
             "date_iso": "2026-12-21",
-            "weather_description": "symbol_id_2",
+            "weather_description": "symbol_id_1",
             "temp_high": 10,
             "weekday": "lunedì",
-            "temp_low": 4,
-            "weather_symbol_id": 2
+            "temp_low": 3,
+            "weather_symbol_id": 1
           },
           {
             "date": "22 dicembre 2026",
             "date_iso": "2026-12-22",
-            "weather_description": "symbol_id_3",
-            "temp_high": 8,
+            "weather_description": "symbol_id_35",
+            "temp_high": 7,
             "weekday": "martedì",
-            "temp_low": 4,
-            "weather_symbol_id": 3
+            "temp_low": 3,
+            "weather_symbol_id": 35
           },
           {
             "date": "23 dicembre 2026",
@@ -1848,7 +1848,7 @@
             "weather_description": "symbol_id_2",
             "temp_high": 9,
             "weekday": "giovedì",
-            "temp_low": 3,
+            "temp_low": 4,
             "weather_symbol_id": 2
           },
           {
@@ -1857,7 +1857,7 @@
             "weather_description": "symbol_id_2",
             "temp_high": 9,
             "weekday": "venerdì",
-            "temp_low": 2,
+            "temp_low": 3,
             "weather_symbol_id": 2
           }
         ]
@@ -1875,13 +1875,13 @@
         "coord_y": "1191534",
         "location_id": "700000",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_3",
-            "temp_high": 11,
+            "temp_high": 12,
             "weekday": "Heute",
             "temp_low": 6,
             "weather_symbol_id": 3
@@ -1898,11 +1898,11 @@
           {
             "date": "20 dicembre 2026",
             "date_iso": "2026-12-20",
-            "weather_description": "symbol_id_32",
+            "weather_description": "symbol_id_29",
             "temp_high": 8,
             "weekday": "domenica",
             "temp_low": 3,
-            "weather_symbol_id": 32
+            "weather_symbol_id": 29
           },
           {
             "date": "21 dicembre 2026",
@@ -1916,11 +1916,11 @@
           {
             "date": "22 dicembre 2026",
             "date_iso": "2026-12-22",
-            "weather_description": "symbol_id_4",
-            "temp_high": 4,
+            "weather_description": "symbol_id_15",
+            "temp_high": 5,
             "weekday": "martedì",
-            "temp_low": 0,
-            "weather_symbol_id": 4
+            "temp_low": 1,
+            "weather_symbol_id": 15
           },
           {
             "date": "23 dicembre 2026",
@@ -1935,7 +1935,7 @@
             "date": "24 dicembre 2026",
             "date_iso": "2026-12-24",
             "weather_description": "symbol_id_4",
-            "temp_high": 5,
+            "temp_high": 4,
             "weekday": "giovedì",
             "temp_low": -1,
             "weather_symbol_id": 4
@@ -1944,9 +1944,9 @@
             "date": "25 dicembre 2026",
             "date_iso": "2026-12-25",
             "weather_description": "symbol_id_3",
-            "temp_high": 6,
+            "temp_high": 5,
             "weekday": "venerdì",
-            "temp_low": -1,
+            "temp_low": 0,
             "weather_symbol_id": 3
           }
         ]
@@ -1964,13 +1964,13 @@
         "coord_y": "1247414",
         "location_id": "800100",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_3",
-            "temp_high": 7,
+            "temp_high": 9,
             "weekday": "Heute",
             "temp_low": 2,
             "weather_symbol_id": 3
@@ -1979,7 +1979,7 @@
             "date": "19 dicembre 2026",
             "date_iso": "2026-12-19",
             "weather_description": "symbol_id_17",
-            "temp_high": 7,
+            "temp_high": 8,
             "weekday": "sabato",
             "temp_low": 3,
             "weather_symbol_id": 17
@@ -1987,11 +1987,11 @@
           {
             "date": "20 dicembre 2026",
             "date_iso": "2026-12-20",
-            "weather_description": "symbol_id_29",
+            "weather_description": "symbol_id_3",
             "temp_high": 8,
             "weekday": "domenica",
             "temp_low": 4,
-            "weather_symbol_id": 29
+            "weather_symbol_id": 3
           },
           {
             "date": "21 dicembre 2026",
@@ -1999,17 +1999,17 @@
             "weather_description": "symbol_id_17",
             "temp_high": 7,
             "weekday": "lunedì",
-            "temp_low": 4,
+            "temp_low": 3,
             "weather_symbol_id": 17
           },
           {
             "date": "22 dicembre 2026",
             "date_iso": "2026-12-22",
-            "weather_description": "symbol_id_14",
+            "weather_description": "symbol_id_17",
             "temp_high": 5,
             "weekday": "martedì",
             "temp_low": 3,
-            "weather_symbol_id": 14
+            "weather_symbol_id": 17
           },
           {
             "date": "23 dicembre 2026",
@@ -2033,7 +2033,7 @@
             "date": "25 dicembre 2026",
             "date_iso": "2026-12-25",
             "weather_description": "symbol_id_3",
-            "temp_high": 7,
+            "temp_high": 6,
             "weekday": "venerdì",
             "temp_low": 2,
             "weather_symbol_id": 3
@@ -2053,16 +2053,16 @@
         "coord_y": "1254370",
         "location_id": "900000",
         "location_type": "city",
-        "timestamp": 1797583209,
+        "timestamp": 1797606609,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
-            "weather_description": "symbol_id_2",
-            "temp_high": 11,
+            "weather_description": "symbol_id_3",
+            "temp_high": 9,
             "weekday": "Heute",
             "temp_low": 2,
-            "weather_symbol_id": 2
+            "weather_symbol_id": 3
           },
           {
             "date": "19 dicembre 2026",
@@ -2076,11 +2076,11 @@
           {
             "date": "20 dicembre 2026",
             "date_iso": "2026-12-20",
-            "weather_description": "symbol_id_3",
+            "weather_description": "symbol_id_29",
             "temp_high": 7,
             "weekday": "domenica",
             "temp_low": 3,
-            "weather_symbol_id": 3
+            "weather_symbol_id": 29
           },
           {
             "date": "21 dicembre 2026",
@@ -2104,7 +2104,7 @@
             "date": "23 dicembre 2026",
             "date_iso": "2026-12-23",
             "weather_description": "symbol_id_3",
-            "temp_high": 4,
+            "temp_high": 3,
             "weekday": "mercoledì",
             "temp_low": 1,
             "weather_symbol_id": 3
@@ -2122,7 +2122,7 @@
             "date": "25 dicembre 2026",
             "date_iso": "2026-12-25",
             "weather_description": "symbol_id_5",
-            "temp_high": 6,
+            "temp_high": 5,
             "weekday": "venerdì",
             "temp_low": 1,
             "weather_symbol_id": 5
@@ -2130,38 +2130,83 @@
         ]
       }
     ],
-    "updatedAt": "2026-12-18T08:50:02.488973+00:00",
-    "version": "20261218_0840"
+    "updatedAt": "2026-12-18T15:26:32.532719+00:00",
+    "version": "20261218_1510"
   },
   "swissWeatherError": false,
   "traffic": {
     "items": [
       {
-        "id": "Viasuisser_Viasuisse/2529352_TIC-Viasuisse/1",
-        "text": "401 - Lugano, Via Besso tra Via Bioggio e Piazzale di Besso traffico fortemente rallentato, traffico congestionato",
-        "location": "401 - Lugano, Via Besso",
-        "road": "401",
-        "category": 13,
-        "changedAt": "2026-12-18T09:45:06+01:00",
-        "priority": 1
+        "id": "Viasuisser_FAVM/676007_TIC-Viasuisse/1",
+        "text": "394 - Mendrisio direzione Gaggiolo tra Stabio e Gaggiolo (Dogana) colonna, traffico congestionato",
+        "location": "394 - Mendrisio direzione Gaggiolo",
+        "road": "394",
+        "category": 12,
+        "changedAt": "2026-12-18T15:45:59+01:00",
+        "priority": 0
       },
       {
-        "id": "Viasuisser_Viasuisse/2529307_TIC-Viasuisse/1",
-        "text": "398 - Ponte Tresa tra frontiera Ponte Tresa e Agno traffico fortemente rallentato, traffico congestionato",
-        "location": "398 - Ponte Tresa",
+        "id": "Viasuisser_Viasuisse/2529444_TIC-Viasuisse/1",
+        "text": "398 - Ponte Tresa direzione Lamone tra Agno e Manno traffico fortemente rallentato, traffico congestionato",
+        "location": "398 - Ponte Tresa direzione Lamone",
         "road": "398",
         "category": 13,
-        "changedAt": "2026-12-18T09:44:31+01:00",
+        "changedAt": "2026-12-18T15:44:08+01:00",
         "priority": 1
       },
       {
-        "id": "Viasuisser_Viasuisse/2529333_TIC-Viasuisse/1",
-        "text": "398 - direzione Ponte Tresa tra Gravesano e Bioggio traffico fortemente rallentato, traffico congestionato",
+        "id": "Viasuisser_FAVM/675988_TIC-Viasuisse/1",
+        "text": "A2 - S. Gottardo direzione Chiasso tra  Lugano Nord e galleria Tunnel Grancia colonna, traffico congestionato",
+        "location": "A2 - S. Gottardo direzione Chiasso",
+        "road": "A2",
+        "category": 12,
+        "changedAt": "2026-12-18T15:05:33+01:00",
+        "priority": 0
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2529382_TIC-Viasuisse/1",
+        "text": "399 - Lugano Paradiso direzione Agno tra Gentilino e 398 in Agno traffico fortemente rallentato, traffico congestionato",
+        "location": "399 - Lugano Paradiso direzione Agno",
+        "road": "399",
+        "category": 13,
+        "changedAt": "2026-12-18T14:58:52+01:00",
+        "priority": 1
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2529381_TIC-Viasuisse/1",
+        "text": "398 - direzione Ponte Tresa tra Gravesano e frontiera Ponte Tresa traffico fortemente rallentato, traffico congestionato - su più tratti",
         "location": "398 - direzione Ponte Tresa",
         "road": "398",
         "category": 13,
-        "changedAt": "2026-12-18T08:12:50+01:00",
+        "changedAt": "2026-12-18T14:57:48+01:00",
         "priority": 1
+      },
+      {
+        "id": "Viasuisser_FAVM/675985_TIC-Viasuisse/1",
+        "text": "A24 - Mendrisio direzione Stabio tra A2, Mendrisio e 394, Stabio colonna, traffico congestionato",
+        "location": "A24 - Mendrisio direzione Stabio",
+        "road": "A24",
+        "category": 12,
+        "changedAt": "2026-12-18T14:43:26+01:00",
+        "priority": 0
+      },
+      {
+        "id": "Viasuisser_Viasuisse/2529408_TIC-Viasuisse/1",
+        "text": "H 2 - tra 398, Lamone in Ostarietta e Vezia traffico fortemente rallentato, traffico congestionato",
+        "location": "H 2",
+        "road": "TI",
+        "category": 13,
+        "changedAt": "2026-12-18T14:33:00+01:00",
+        "priority": 1
+      },
+      {
+        "id": "Viasuisser_FAVM/675870_TIC-Viasuisse/1",
+        "text": "416 - Disentis/Mustér direzione Biasca tra Camperio e Olivone problemi di traffico, nevicata",
+        "location": "416 - Disentis/Mustér direzione Biasca",
+        "road": "416",
+        "category": 21,
+        "changedAt": "2026-12-18T13:27:23+01:00",
+        "priority": 4
       },
       {
         "id": "Viasuisser_Viasuisse/2520169_TIC-Viasuisse/1",
@@ -2182,39 +2227,12 @@
         "priority": 3
       },
       {
-        "id": "Viasuisser_FAVM/675870_TIC-Viasuisse/1",
-        "text": "416 - Disentis/Mustér direzione Biasca tra Camperio e Olivone problemi di traffico, nevicata",
-        "location": "416 - Disentis/Mustér direzione Biasca",
-        "road": "416",
-        "category": 13,
-        "changedAt": "2026-12-18T04:44:58+01:00",
-        "priority": 1
-      },
-      {
         "id": "Viasuisser_Viasuisse/2527827_TIC-Viasuisse/1",
         "text": "Lugano, Via Guglielmo Marconi - tra Via degli Albrizzi e Via Stauffacher problemi di traffico, lavori stradali, corsie strette, fino a oggi 17:00",
         "location": "Lugano, Via Guglielmo Marconi",
         "road": "TI",
         "category": 31,
         "changedAt": "2026-12-11T20:47:47+01:00",
-        "priority": 5
-      },
-      {
-        "id": "Viasuisser_Viasuisse/2527822_TIC-Viasuisse/1",
-        "text": "Castagnola, Via Tamporiva - tra Via San Giorgio e uscita di località problemi di traffico, lavori stradali, corsie strette, fino a oggi 12:00",
-        "location": "Castagnola, Via Tamporiva",
-        "road": "TI",
-        "category": 31,
-        "changedAt": "2026-12-11T20:33:31+01:00",
-        "priority": 5
-      },
-      {
-        "id": "Viasuisser_Viasuisse/2527819_TIC-Viasuisse/1",
-        "text": "Via San Giorgio - tra Magliaso e Vernate in entrambe le direzioni problemi di traffico, lavori stradali, corsie strette, fino a oggi 12:00",
-        "location": "Via San Giorgio",
-        "road": "TI",
-        "category": 31,
-        "changedAt": "2026-12-11T20:30:14+01:00",
         "priority": 5
       },
       {
@@ -2225,28 +2243,10 @@
         "category": 31,
         "changedAt": "2026-12-11T20:28:43+01:00",
         "priority": 5
-      },
-      {
-        "id": "Viasuisser_Viasuisse/2527816_TIC-Viasuisse/1",
-        "text": "399 - Strada di Fulmigniano, Brè - Castagnola tra Ruvigliana e Castagnola in entrambe le direzioni problemi di traffico, lavori stradali, corsie strette, fino a oggi 16:30",
-        "location": "399 - Strada di Fulmigniano, Brè - Castagnola",
-        "road": "399",
-        "category": 31,
-        "changedAt": "2026-12-11T20:23:04+01:00",
-        "priority": 5
-      },
-      {
-        "id": "Viasuisser_Viasuisse/2527809_TIC-Viasuisse/1",
-        "text": "Cadro, Via Bregà - tra fine della strada e Via Dassone in entrambe le direzioni problemi di traffico, lavori stradali, corsie strette, fino a mercoledì 16:00",
-        "location": "Cadro, Via Bregà",
-        "road": "TI",
-        "category": 31,
-        "changedAt": "2026-12-11T20:14:19+01:00",
-        "priority": 5
       }
     ],
-    "total": 38,
-    "updatedAt": "2026-12-18T08:50:02.488973+00:00",
+    "total": 39,
+    "updatedAt": "2026-12-18T15:26:32.532719+00:00",
     "source": "Viasuisse"
   }
 }
