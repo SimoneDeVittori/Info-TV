@@ -3,37 +3,37 @@
     "current": {
       "icon": 117,
       "iconV2": 117,
-      "temperature": 5.6,
-      "time": 1797549600000
+      "temperature": 5.4,
+      "time": 1797561000000
     },
     "forecast": [
       {
         "dayDate": "2026-12-18",
         "iconDay": 20,
         "iconDayV2": 20,
-        "precipitation": 40.4,
-        "precipitationMax": 49.5,
-        "precipitationMin": 30.9,
-        "temperatureMax": 6,
+        "precipitation": 40.5,
+        "precipitationMax": 49.3,
+        "precipitationMin": 32.5,
+        "temperatureMax": 7,
         "temperatureMin": 5
       },
       {
         "dayDate": "2026-12-19",
         "iconDay": 17,
         "iconDayV2": 17,
-        "precipitation": 17.4,
-        "precipitationMax": 27.1,
-        "precipitationMin": 10.2,
-        "temperatureMax": 8,
+        "precipitation": 17.7,
+        "precipitationMax": 27.5,
+        "precipitationMin": 10.5,
+        "temperatureMax": 7,
         "temperatureMin": 5
       },
       {
         "dayDate": "2026-12-20",
         "iconDay": 20,
         "iconDayV2": 20,
-        "precipitation": 16.0,
-        "precipitationMax": 29.0,
-        "precipitationMin": 6.7,
+        "precipitation": 15.8,
+        "precipitationMax": 28.9,
+        "precipitationMin": 6.6,
         "temperatureMax": 7,
         "temperatureMin": 6
       },
@@ -48,7 +48,7 @@
         "temperatureMin": 3
       }
     ],
-    "updatedAt": "2026-12-17T23:31:27.220036+00:00"
+    "updatedAt": "2026-12-18T02:40:19.340492+00:00"
   },
   "weatherError": false,
   "newsError": false,
@@ -60,21 +60,21 @@
         "temperatureMin": 5,
         "temperatureMax": 6,
         "iconDay": 20,
-        "precipitation": 40.4
+        "precipitation": 38.3
       },
       {
         "dayDate": "2026-12-19",
         "temperatureMin": 5,
-        "temperatureMax": 8,
+        "temperatureMax": 7,
         "iconDay": 17,
-        "precipitation": 17.4
+        "precipitation": 17.2
       },
       {
         "dayDate": "2026-12-20",
         "temperatureMin": 6,
         "temperatureMax": 7,
         "iconDay": 20,
-        "precipitation": 16.0
+        "precipitation": 15.9
       },
       {
         "dayDate": "2026-12-21",
@@ -107,126 +107,6 @@
     ],
     "hourly": [
       {
-        "start": "2026-12-16T21:00:00+00:00",
-        "end": "2026-12-16T22:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-16T22:00:00+00:00",
-        "end": "2026-12-16T23:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-16T23:00:00+00:00",
-        "end": "2026-12-17T00:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T00:00:00+00:00",
-        "end": "2026-12-17T01:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T01:00:00+00:00",
-        "end": "2026-12-17T02:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T02:00:00+00:00",
-        "end": "2026-12-17T03:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T03:00:00+00:00",
-        "end": "2026-12-17T04:00:00+00:00",
-        "amount": 0.2
-      },
-      {
-        "start": "2026-12-17T04:00:00+00:00",
-        "end": "2026-12-17T05:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T05:00:00+00:00",
-        "end": "2026-12-17T06:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T06:00:00+00:00",
-        "end": "2026-12-17T07:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T07:00:00+00:00",
-        "end": "2026-12-17T08:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T08:00:00+00:00",
-        "end": "2026-12-17T09:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T09:00:00+00:00",
-        "end": "2026-12-17T10:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T10:00:00+00:00",
-        "end": "2026-12-17T11:00:00+00:00",
-        "amount": 0.0
-      },
-      {
-        "start": "2026-12-17T11:00:00+00:00",
-        "end": "2026-12-17T12:00:00+00:00",
-        "amount": 0.2
-      },
-      {
-        "start": "2026-12-17T12:00:00+00:00",
-        "end": "2026-12-17T13:00:00+00:00",
-        "amount": 0.4
-      },
-      {
-        "start": "2026-12-17T13:00:00+00:00",
-        "end": "2026-12-17T14:00:00+00:00",
-        "amount": 0.3
-      },
-      {
-        "start": "2026-12-17T14:00:00+00:00",
-        "end": "2026-12-17T15:00:00+00:00",
-        "amount": 0.1
-      },
-      {
-        "start": "2026-12-17T15:00:00+00:00",
-        "end": "2026-12-17T16:00:00+00:00",
-        "amount": 0.1
-      },
-      {
-        "start": "2026-12-17T16:00:00+00:00",
-        "end": "2026-12-17T17:00:00+00:00",
-        "amount": 0.4
-      },
-      {
-        "start": "2026-12-17T17:00:00+00:00",
-        "end": "2026-12-17T18:00:00+00:00",
-        "amount": 0.3
-      },
-      {
-        "start": "2026-12-17T18:00:00+00:00",
-        "end": "2026-12-17T19:00:00+00:00",
-        "amount": 0.8
-      },
-      {
-        "start": "2026-12-17T19:00:00+00:00",
-        "end": "2026-12-17T20:00:00+00:00",
-        "amount": 1.4
-      },
-      {
-        "start": "2026-12-17T20:00:00+00:00",
-        "end": "2026-12-17T21:00:00+00:00",
-        "amount": 1.3
-      },
-      {
         "start": "2026-12-17T21:00:00+00:00",
         "end": "2026-12-17T22:00:00+00:00",
         "amount": 2.0
@@ -239,67 +119,67 @@
       {
         "start": "2026-12-17T23:00:00+00:00",
         "end": "2026-12-18T00:00:00+00:00",
-        "amount": 0.9
+        "amount": 2.1
       },
       {
         "start": "2026-12-18T00:00:00+00:00",
         "end": "2026-12-18T01:00:00+00:00",
-        "amount": 0.9
+        "amount": 1.7
       },
       {
         "start": "2026-12-18T01:00:00+00:00",
         "end": "2026-12-18T02:00:00+00:00",
-        "amount": 0.9
+        "amount": 2.0
       },
       {
         "start": "2026-12-18T02:00:00+00:00",
         "end": "2026-12-18T03:00:00+00:00",
-        "amount": 0.8
+        "amount": 1.7
       },
       {
         "start": "2026-12-18T03:00:00+00:00",
         "end": "2026-12-18T04:00:00+00:00",
-        "amount": 1.7
+        "amount": 2.7
       },
       {
         "start": "2026-12-18T04:00:00+00:00",
         "end": "2026-12-18T05:00:00+00:00",
-        "amount": 2.2
+        "amount": 1.4
       },
       {
         "start": "2026-12-18T05:00:00+00:00",
         "end": "2026-12-18T06:00:00+00:00",
-        "amount": 2.5
+        "amount": 1.4
       },
       {
         "start": "2026-12-18T06:00:00+00:00",
         "end": "2026-12-18T07:00:00+00:00",
-        "amount": 2.8
+        "amount": 1.9
       },
       {
         "start": "2026-12-18T07:00:00+00:00",
         "end": "2026-12-18T08:00:00+00:00",
-        "amount": 2.9
+        "amount": 2.2
       },
       {
         "start": "2026-12-18T08:00:00+00:00",
         "end": "2026-12-18T09:00:00+00:00",
-        "amount": 1.9
+        "amount": 1.6
       },
       {
         "start": "2026-12-18T09:00:00+00:00",
         "end": "2026-12-18T10:00:00+00:00",
-        "amount": 1.3
+        "amount": 1.2
       },
       {
         "start": "2026-12-18T10:00:00+00:00",
         "end": "2026-12-18T11:00:00+00:00",
-        "amount": 1.7
+        "amount": 1.4
       },
       {
         "start": "2026-12-18T11:00:00+00:00",
         "end": "2026-12-18T12:00:00+00:00",
-        "amount": 1.9
+        "amount": 1.7
       },
       {
         "start": "2026-12-18T12:00:00+00:00",
@@ -309,27 +189,27 @@
       {
         "start": "2026-12-18T13:00:00+00:00",
         "end": "2026-12-18T14:00:00+00:00",
-        "amount": 2.2
+        "amount": 2.1
       },
       {
         "start": "2026-12-18T14:00:00+00:00",
         "end": "2026-12-18T15:00:00+00:00",
-        "amount": 2.3
+        "amount": 2.0
       },
       {
         "start": "2026-12-18T15:00:00+00:00",
         "end": "2026-12-18T16:00:00+00:00",
-        "amount": 1.4
+        "amount": 1.3
       },
       {
         "start": "2026-12-18T16:00:00+00:00",
         "end": "2026-12-18T17:00:00+00:00",
-        "amount": 0.8
+        "amount": 0.7
       },
       {
         "start": "2026-12-18T17:00:00+00:00",
         "end": "2026-12-18T18:00:00+00:00",
-        "amount": 0.3
+        "amount": 0.4
       },
       {
         "start": "2026-12-18T18:00:00+00:00",
@@ -344,27 +224,27 @@
       {
         "start": "2026-12-18T20:00:00+00:00",
         "end": "2026-12-18T21:00:00+00:00",
-        "amount": 1.1
+        "amount": 1.0
       },
       {
         "start": "2026-12-18T21:00:00+00:00",
         "end": "2026-12-18T22:00:00+00:00",
-        "amount": 1.3
+        "amount": 1.1
       },
       {
         "start": "2026-12-18T22:00:00+00:00",
         "end": "2026-12-18T23:00:00+00:00",
-        "amount": 1.4
+        "amount": 1.2
       },
       {
         "start": "2026-12-18T23:00:00+00:00",
         "end": "2026-12-19T00:00:00+00:00",
-        "amount": 1.4
+        "amount": 1.3
       },
       {
         "start": "2026-12-19T00:00:00+00:00",
         "end": "2026-12-19T01:00:00+00:00",
-        "amount": 1.3
+        "amount": 1.2
       },
       {
         "start": "2026-12-19T01:00:00+00:00",
@@ -384,12 +264,12 @@
       {
         "start": "2026-12-19T04:00:00+00:00",
         "end": "2026-12-19T05:00:00+00:00",
-        "amount": 0.5
+        "amount": 0.6
       },
       {
         "start": "2026-12-19T05:00:00+00:00",
         "end": "2026-12-19T06:00:00+00:00",
-        "amount": 0.3
+        "amount": 0.4
       },
       {
         "start": "2026-12-19T06:00:00+00:00",
@@ -454,7 +334,7 @@
       {
         "start": "2026-12-19T18:00:00+00:00",
         "end": "2026-12-19T19:00:00+00:00",
-        "amount": 1.2
+        "amount": 1.1
       },
       {
         "start": "2026-12-19T19:00:00+00:00",
@@ -469,12 +349,12 @@
       {
         "start": "2026-12-19T21:00:00+00:00",
         "end": "2026-12-19T22:00:00+00:00",
-        "amount": 1.7
+        "amount": 1.6
       },
       {
         "start": "2026-12-19T22:00:00+00:00",
         "end": "2026-12-19T23:00:00+00:00",
-        "amount": 1.5
+        "amount": 1.4
       },
       {
         "start": "2026-12-19T23:00:00+00:00",
@@ -1200,10 +1080,130 @@
         "start": "2026-12-25T23:00:00+00:00",
         "end": "2026-12-26T00:00:00+00:00",
         "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T00:00:00+00:00",
+        "end": "2026-12-26T01:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T01:00:00+00:00",
+        "end": "2026-12-26T02:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T02:00:00+00:00",
+        "end": "2026-12-26T03:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T03:00:00+00:00",
+        "end": "2026-12-26T04:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T04:00:00+00:00",
+        "end": "2026-12-26T05:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T05:00:00+00:00",
+        "end": "2026-12-26T06:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T06:00:00+00:00",
+        "end": "2026-12-26T07:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T07:00:00+00:00",
+        "end": "2026-12-26T08:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T08:00:00+00:00",
+        "end": "2026-12-26T09:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T09:00:00+00:00",
+        "end": "2026-12-26T10:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T10:00:00+00:00",
+        "end": "2026-12-26T11:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T11:00:00+00:00",
+        "end": "2026-12-26T12:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T12:00:00+00:00",
+        "end": "2026-12-26T13:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T13:00:00+00:00",
+        "end": "2026-12-26T14:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T14:00:00+00:00",
+        "end": "2026-12-26T15:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T15:00:00+00:00",
+        "end": "2026-12-26T16:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T16:00:00+00:00",
+        "end": "2026-12-26T17:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T17:00:00+00:00",
+        "end": "2026-12-26T18:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T18:00:00+00:00",
+        "end": "2026-12-26T19:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T19:00:00+00:00",
+        "end": "2026-12-26T20:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T20:00:00+00:00",
+        "end": "2026-12-26T21:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T21:00:00+00:00",
+        "end": "2026-12-26T22:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T22:00:00+00:00",
+        "end": "2026-12-26T23:00:00+00:00",
+        "amount": 0.0
+      },
+      {
+        "start": "2026-12-26T23:00:00+00:00",
+        "end": "2026-12-27T00:00:00+00:00",
+        "amount": 0.0
       }
     ],
-    "model": "202612172300",
-    "updatedAt": "2026-12-17T23:31:27.333511+00:00"
+    "model": "202612180200",
+    "updatedAt": "2026-12-18T02:40:19.491355+00:00"
   },
   "weekError": false,
   "news": {
@@ -1233,7 +1233,7 @@
         "image": "https://media.tio.ch/files/domains/tio.ch/images/4cc4/1p4vu.jpg?v=1"
       }
     ],
-    "updatedAt": "2026-12-17T23:31:27.220036+00:00",
+    "updatedAt": "2026-12-18T02:40:19.340492+00:00",
     "scope": "ticino",
     "provider": "tio"
   },
@@ -1252,7 +1252,7 @@
         "coord_y": "1152444",
         "location_id": "100300",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
@@ -1316,6 +1316,15 @@
             "weekday": "giovedì",
             "temp_low": 2,
             "weather_symbol_id": 2
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_2",
+            "temp_high": 6,
+            "weekday": "venerdì",
+            "temp_low": 2,
+            "weather_symbol_id": 2
           }
         ]
       },
@@ -1332,13 +1341,13 @@
         "coord_y": "1118423",
         "location_id": "120100",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_17",
-            "temp_high": 7,
+            "temp_high": 8,
             "weekday": "Heute",
             "temp_low": 3,
             "weather_symbol_id": 17
@@ -1396,6 +1405,15 @@
             "weekday": "giovedì",
             "temp_low": 1,
             "weather_symbol_id": 3
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_2",
+            "temp_high": 6,
+            "weekday": "venerdì",
+            "temp_low": 0,
+            "weather_symbol_id": 2
           }
         ]
       },
@@ -1412,7 +1430,7 @@
         "coord_y": "1119910",
         "location_id": "195000",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
@@ -1476,6 +1494,15 @@
             "weekday": "giovedì",
             "temp_low": -3,
             "weather_symbol_id": 2
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_1",
+            "temp_high": 5,
+            "weekday": "venerdì",
+            "temp_low": -3,
+            "weather_symbol_id": 1
           }
         ]
       },
@@ -1492,7 +1519,7 @@
         "coord_y": "1202399",
         "location_id": "300400",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
@@ -1556,6 +1583,15 @@
             "weekday": "giovedì",
             "temp_low": 0,
             "weather_symbol_id": 3
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_3",
+            "temp_high": 6,
+            "weekday": "venerdì",
+            "temp_low": 0,
+            "weather_symbol_id": 3
           }
         ]
       },
@@ -1572,7 +1608,7 @@
         "coord_y": "1267348",
         "location_id": "400100",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
@@ -1595,11 +1631,11 @@
           {
             "date": "20 dicembre 2026",
             "date_iso": "2026-12-20",
-            "weather_description": "symbol_id_3",
+            "weather_description": "symbol_id_6",
             "temp_high": 9,
             "weekday": "domenica",
             "temp_low": 5,
-            "weather_symbol_id": 3
+            "weather_symbol_id": 6
           },
           {
             "date": "21 dicembre 2026",
@@ -1636,6 +1672,15 @@
             "weekday": "giovedì",
             "temp_low": 2,
             "weather_symbol_id": 3
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_3",
+            "temp_high": 7,
+            "weekday": "venerdì",
+            "temp_low": 2,
+            "weather_symbol_id": 3
           }
         ]
       },
@@ -1652,7 +1697,7 @@
         "coord_y": "1211120",
         "location_id": "600300",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
@@ -1660,7 +1705,7 @@
             "weather_description": "symbol_id_3",
             "temp_high": 7,
             "weekday": "Heute",
-            "temp_low": 1,
+            "temp_low": 2,
             "weather_symbol_id": 3
           },
           {
@@ -1716,6 +1761,15 @@
             "weekday": "giovedì",
             "temp_low": 1,
             "weather_symbol_id": 3
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_3",
+            "temp_high": 6,
+            "weekday": "venerdì",
+            "temp_low": 1,
+            "weather_symbol_id": 3
           }
         ]
       },
@@ -1732,7 +1786,7 @@
         "coord_y": "1096327",
         "location_id": "690000",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
@@ -1796,6 +1850,15 @@
             "weekday": "giovedì",
             "temp_low": 3,
             "weather_symbol_id": 1
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_1",
+            "temp_high": 9,
+            "weekday": "venerdì",
+            "temp_low": 3,
+            "weather_symbol_id": 1
           }
         ]
       },
@@ -1812,13 +1875,13 @@
         "coord_y": "1191534",
         "location_id": "700000",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_3",
-            "temp_high": 11,
+            "temp_high": 12,
             "weekday": "Heute",
             "temp_low": 6,
             "weather_symbol_id": 3
@@ -1876,6 +1939,15 @@
             "weekday": "giovedì",
             "temp_low": -1,
             "weather_symbol_id": 3
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_2",
+            "temp_high": 6,
+            "weekday": "venerdì",
+            "temp_low": -1,
+            "weather_symbol_id": 2
           }
         ]
       },
@@ -1892,13 +1964,13 @@
         "coord_y": "1247414",
         "location_id": "800100",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_3",
-            "temp_high": 6,
+            "temp_high": 7,
             "weekday": "Heute",
             "temp_low": 2,
             "weather_symbol_id": 3
@@ -1956,6 +2028,15 @@
             "weekday": "giovedì",
             "temp_low": 1,
             "weather_symbol_id": 3
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_3",
+            "temp_high": 6,
+            "weekday": "venerdì",
+            "temp_low": 1,
+            "weather_symbol_id": 3
           }
         ]
       },
@@ -1972,24 +2053,24 @@
         "coord_y": "1254370",
         "location_id": "900000",
         "location_type": "city",
-        "timestamp": 1797549007,
+        "timestamp": 1797559807,
         "forecasts": [
           {
             "date": "18 dicembre 2026",
             "date_iso": "2026-12-18",
             "weather_description": "symbol_id_3",
-            "temp_high": 10,
+            "temp_high": 9,
             "weekday": "Heute",
-            "temp_low": 3,
+            "temp_low": 2,
             "weather_symbol_id": 3
           },
           {
             "date": "19 dicembre 2026",
             "date_iso": "2026-12-19",
             "weather_description": "symbol_id_3",
-            "temp_high": 7,
+            "temp_high": 8,
             "weekday": "sabato",
-            "temp_low": 2,
+            "temp_low": 1,
             "weather_symbol_id": 3
           },
           {
@@ -2036,12 +2117,21 @@
             "weekday": "giovedì",
             "temp_low": 1,
             "weather_symbol_id": 3
+          },
+          {
+            "date": "25 dicembre 2026",
+            "date_iso": "2026-12-25",
+            "weather_description": "symbol_id_2",
+            "temp_high": 6,
+            "weekday": "venerdì",
+            "temp_low": 1,
+            "weather_symbol_id": 2
           }
         ]
       }
     ],
-    "updatedAt": "2026-12-17T23:31:27.220036+00:00",
-    "version": "20261217_2310"
+    "updatedAt": "2026-12-18T02:40:19.340492+00:00",
+    "version": "20261218_0210"
   },
   "swissWeatherError": false,
   "traffic": {
@@ -2156,7 +2246,7 @@
       }
     ],
     "total": 34,
-    "updatedAt": "2026-12-17T23:31:27.220036+00:00",
+    "updatedAt": "2026-12-18T02:40:19.340492+00:00",
     "source": "Viasuisse"
   }
 }
