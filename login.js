@@ -1,4 +1,4 @@
-const APP_SOURCE="./app.js?v=20261218-rotazione";
+const APP_SOURCE="./app.js?v=20261224-auguri";
 
 function enableIdleCursor(){
  const page=document.documentElement;
