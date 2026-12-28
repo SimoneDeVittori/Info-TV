@@ -1,4 +1,4 @@
-const APP_SOURCE="./app.js?v=20261228-capodanno";
+const APP_SOURCE="./app.js?v=20261228-capodanno-bianco";
 
 function enableIdleCursor(){
  const page=document.documentElement;
